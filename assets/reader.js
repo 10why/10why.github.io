@@ -178,6 +178,29 @@
     return keepTemperatures(out);
   }
 
+  // Formula runs are compiled from the reviewed text at build time. Indices
+  // count Unicode characters, just like figure anchors, not UTF-16 units.
+  function renderTypeset(text, py, runs, offset) {
+    if (!runs) return renderRuby(text, py);
+    var chars = Array.from(text), syllables = (py || '').split(' ');
+    var pos = 0, syllable = 0, out = '';
+    function take(end, formula) {
+      var part = chars.slice(pos, end);
+      var count = part.filter(function (ch) { return HAN_RE.test(ch); }).length;
+      out += formula || renderRuby(part.join(''), syllables.slice(syllable, syllable + count).join(' '));
+      syllable += count;
+      pos = end;
+    }
+    runs.forEach(function (run) {
+      if (run[0] >= offset && run[1] <= offset + chars.length) {
+        take(run[0] - offset);
+        take(run[1] - offset, run[2]);
+      }
+    });
+    take(chars.length);
+    return out;
+  }
+
   function illustrationURL(it) {
     var book = MANIFEST.offline && MANIFEST.offline[state.vol];
     return it.src + '?v=' + (book ? book.rev : '6');
@@ -492,7 +515,7 @@
         if (state.filter === 'revised' && row[5] !== 'revised') return;
         if (state.filter === 'bookmark' && !bookmarks[key]) return;
         if (q && !(index ? matched[key] : row[1].toLowerCase().includes(q))) return;
-        items.push({ v: code, vn: cat.vol_name, n: row[0], t: row[1] });
+        items.push({ v: code, vn: cat.vol_name, n: row[0], t: row[1], math: row[6] });
       });
     });
     var total = items.length;
@@ -528,7 +551,7 @@
       // The number belongs to the article, even in a filtered list.
       btn.innerHTML =
         '<span class="toc-number">' + it.n + '.</span> ' +
-        '<span class="toc-item-main">' + esc(it.t) +
+        '<span class="toc-item-main">' + renderTypeset(it.t, '', it.math, 0) +
           (state.searchScope === 'all' ? '<span class="toc-item-sub">' + esc(it.vn) + '</span>' : '') +
         '</span>' + marker;
 
@@ -599,7 +622,7 @@
 
     // Article Heading
     html += '<div class="art-header">';
-    html += '<h1 class="art-title">' + renderRuby(art.title, art.title_py) + '</h1>';
+    html += '<h1 class="art-title">' + renderTypeset(art.title, art.title_py, art.math && art.math.title, 0) + '</h1>';
     if (art.author) html += '<p class="art-byline">' + esc(art.author) + '</p>';
     html += '</div>';
 
@@ -642,7 +665,7 @@
           var chunk = chars.slice(start, end).join('');
           var hanCount = Array.from(chunk).filter(function (ch) { return HAN_RE.test(ch); }).length;
           html += '<p' + (start ? ' class="prose-continuation"' : '') + '>' +
-            renderRuby(chunk, syls.slice(pyIndex, pyIndex + hanCount).join(' ')) + '</p>';
+            renderTypeset(chunk, syls.slice(pyIndex, pyIndex + hanCount).join(' '), art.math && art.math[i], start) + '</p>';
           pyIndex += hanCount;
           start = end;
         }

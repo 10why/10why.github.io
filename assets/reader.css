@@ -1269,3 +1269,65 @@ html[data-theme="dark"] #btn-night .sun { display: block; }
 }
 
 .partial-remove { margin: 0 auto 8px; padding: 5px; font-size: 12px; }
+
+/* Equations keep the paper edition's fractions, scripts and separate working lines. */
+.eq-group, .eq-inline {
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 1.45;
+  text-indent: 0;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.eq-inline { display: inline-block; vertical-align: baseline; margin-inline: .08em; }
+.eq-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: .75em 0 .95em;
+  padding-inline: min(2em, 6%);
+  gap: .72em 1em;
+  font-size: 1.04em;
+  break-inside: avoid;
+}
+.eq-group math, .eq-inline math {
+  font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "DejaVu Math TeX Gyre", math;
+  color: inherit;
+  text-indent: 0;
+  white-space: nowrap;
+}
+.eq-group math { flex: none; }
+.eq-group mtext, .eq-inline mtext { font-family: var(--font-serif); }
+.eq-row { display: flex; flex-wrap: wrap; gap: .25em .7em; align-items: center; min-width: 0; }
+.eq-steps { display: grid; gap: .6em; width: 100%; min-width: 0; }
+.eq-numbered { display: flex; align-items: center; min-width: 0; }
+.eq-numbered > .eq-line { flex: 1; }
+.eq-numbered math { font-size: min(1em, max(18px, 9.5cqi)); }
+.eq-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0;
+  gap: .62em .18em;
+  padding-block: .15em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  container-type: inline-size;
+}
+.eq-line .eq-long { font-size: min(1em, max(16px, 6.25cqi)); }
+.eq-line .eq-wide { font-size: min(1em, max(14px, 5.55cqi)); }
+.eq-line + .eq-line, .eq-line + .eq-numbered { padding-left: min(1.2em, 5%); }
+.eq-tag { margin-left: auto; font-size: .85em; letter-spacing: -.06em; white-space: nowrap; }
+.eq-pair { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); }
+.eq-exercise { border-inline-start: 2px solid var(--guide-border); gap: .35em; }
+@media (max-width: 700px) {
+  .eq-group { padding-inline: .25em; font-size: 1em; }
+  .eq-exercise { padding-left: 1em; }
+}
+@media print {
+  .eq-line { overflow: visible; }
+}

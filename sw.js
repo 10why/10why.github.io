@@ -1,9 +1,9 @@
 /* Public reader only. The exporter versions the shell independently of downloaded books. */
-const SHELL = 'swhy-shell-12aa25d720ec63e1';
-const HOME = 'index.html?build=12aa25d720ec63e1';
+const SHELL = 'swhy-shell-318e0f88032809dc';
+const HOME = 'index.html?build=318e0f88032809dc';
 const ROOT = self.registration.scope;
 const FILES = [
-  HOME, 'assets/reader.css?v=10', 'assets/reader.js?v=10', 'assets/library.js?v=10',
+  HOME, 'assets/reader.css?v=11', 'assets/reader.js?v=11', 'assets/library.js?v=10',
   'assets/printed-glyphs.woff?v=5', 'manifest.webmanifest',
   'assets/icon-180.png', 'assets/icon-192.png', 'assets/icon-512.png'
 ];
