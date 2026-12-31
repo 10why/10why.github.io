@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "十万个为什么 · 1980 年版",
+  "short_name": "十万个为什么",
+  "description": "阅读 1980 年第四版全套 14 册，支持拼音、少儿版和分册离线阅读。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe4",
+  "theme_color": "#1b5e3f",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

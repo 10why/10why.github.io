@@ -18,6 +18,11 @@
   var STORAGE_MARKS = 'swhy1980_bookmarks_v1';
   var STORAGE_READ = 'swhy1980_read_v1';
 
+  var STORAGE_POSITION = 'swhy1980_position_v1';
+  var positions = loadJson(STORAGE_POSITION, {});
+  if (!positions || typeof positions !== 'object' || Array.isArray(positions)) positions = {};
+  var positionTimer;
+
   var THEMES = [
     { id: 'paper', label: '纸感' },
     { id: 'white', label: '纯白' },
@@ -54,6 +59,68 @@
   }
   function saveJson(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+  }
+
+  // Each volume remembers one place. Never change it while a new article is loading.
+  function lastPlace(vol) {
+    var meta = getVolMeta(vol);
+    var place = positions[vol];
+    if (meta && place && Number.isInteger(place.n) && place.n > 0 && place.n <= meta.article_count) {
+      return place;
+    }
+  }
+
+  var placeBlocks = '.art-header, .prose > *, .modern-card, .related-reading, .kids-intro, .illus-gallery';
+  function capturePlace() {
+    var pane = $('reader-scroll');
+    var y = Math.max(0, pane.scrollTop);
+    var place = { n: state.n, y: y, kids: state.kids };
+    if (!y) return place;
+    // Anchor to a paragraph or figure as well as the pixel offset for changes of width or font.
+    var top = pane.getBoundingClientRect().top;
+    var blocks = $('article-content').querySelectorAll(placeBlocks);
+    for (var i = 0; i < blocks.length; i++) {
+      var rect = blocks[i].getBoundingClientRect();
+      if (rect.bottom > top && rect.height) {
+        place.block = i;
+        place.fraction = (top - rect.top) / rect.height;
+        break;
+      }
+    }
+    place.end = pane.scrollHeight - pane.clientHeight - y < 2;
+    return place;
+  }
+
+  function savePlace() {
+    clearTimeout(positionTimer);
+    if (!currentVolume) return;
+    positions.last = state.vol;
+    positions[state.vol] = capturePlace();
+    saveJson(STORAGE_POSITION, positions);
+  }
+
+  function restorePlace(place) {
+    var pane = $('reader-scroll');
+    var y = 0;
+    if (place && place.n === state.n && place.kids === state.kids) {
+      y = Number.isFinite(place.y) ? place.y : 0;
+      if (place.end) y = pane.scrollHeight;
+      else if (Number.isInteger(place.block) && Number.isFinite(place.fraction)) {
+        var target = $('article-content').querySelectorAll(placeBlocks)[place.block];
+        if (target) {
+          var rect = target.getBoundingClientRect();
+          y = pane.scrollTop + rect.top - pane.getBoundingClientRect().top + place.fraction * rect.height;
+        }
+      }
+    }
+    pane.scrollTop = y;
+    savePlace();
+  }
+
+  function openVolume(code) {
+    var place = lastPlace(code);
+    state.historyStack = [];
+    navigateTo(code, place ? place.n : 1, place);
   }
 
   function loadPrefs() {
@@ -112,7 +179,8 @@
   }
 
   function illustrationURL(it) {
-    return it.src + '?v=6';
+    var book = MANIFEST.offline && MANIFEST.offline[state.vol];
+    return it.src + '?v=' + (book ? book.rev : '6');
   }
 
   function illustrationCaption(it) {
@@ -135,11 +203,11 @@
 
   // One request for concurrent navigations. Keep data, not script elements.
   var pending = Object.create(null);
-  function loadScript(path) {
+  function loadScript(path, revision) {
     if (pending[path]) return pending[path];
     pending[path] = new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = 'data/' + path + '.js?v=' + (MANIFEST.data_version || '6');
+      s.src = 'data/' + path + '.js?v=' + (revision || MANIFEST.data_version || '6');
       s.onload = function () { finish(); };
       s.onerror = function () { finish(new Error('数据下载失败')); };
       function finish(err) {
@@ -155,7 +223,8 @@
   function loadPart(vol, name) {
     var key = vol + '/' + name;
     if (PARTS[key]) return Promise.resolve(PARTS[key]);
-    return loadScript('reader/' + encodeURIComponent(vol) + '/' + name).then(function () {
+    var book = MANIFEST.offline && MANIFEST.offline[vol];
+    return loadScript('reader/' + encodeURIComponent(vol) + '/' + name, book && book.rev).then(function () {
       if (!PARTS[key]) throw new Error('篇目数据为空');
       return PARTS[key];
     });
@@ -223,9 +292,10 @@
     if (!h) return;
     var parts = h.split('/');
     if (parts.length >= 2 && getVolMeta(parts[0])) {
-      state.vol = parts[0];
-      var num = parseInt(parts[1], 10);
-      if (!isNaN(num) && num >= 1) state.n = num;
+      var num = Number(parts[1]);
+      if (Number.isInteger(num) && num >= 1 && num <= getVolMeta(parts[0]).article_count) {
+        return { vol: parts[0], n: num };
+      }
     }
   }
 
@@ -308,22 +378,43 @@
     var grid = $('shelf-grid');
     grid.innerHTML = '';
     (MANIFEST.volumes || []).forEach(function (v) {
+      var code = v.vol_code;
+      var book = MANIFEST.offline && MANIFEST.offline[code];
+      var place = lastPlace(code);
+      var tile = document.createElement('div');
+      tile.className = 'shelf-book' + (code === state.vol ? ' current' : '');
+      tile.dataset.vol = code;
       var btn = document.createElement('button');
-      btn.className = 'book-tile' + (v.vol_code === state.vol ? ' current' : '');
+      btn.className = 'book-tile';
+      var label = place ? '续读 · 第 ' + place.n + ' 篇' : v.article_count + ' 篇 · ' + v.total_pages + ' 页';
+      btn.setAttribute('aria-label', v.vol_name + '，' + label);
       btn.innerHTML =
-        '<div class="book-cover-wrap">' +
-          '<img src="' + esc(v.cover) + '" alt="' + esc(v.vol_name) + '封面" loading="lazy">' +
-        '</div>' +
-        '<div class="book-tile-name">' + esc(v.vol_name) + '</div>' +
-        '<div class="book-tile-meta">' + v.article_count + ' 篇 · ' + v.total_pages + ' 页</div>';
+        '<span class="book-cover-wrap"><span aria-hidden="true">' + esc(v.vol_name) + '</span>' +
+          '<img src="' + esc(v.cover + (book ? '?v=' + book.rev : '')) + '" alt="" loading="lazy">' +
+        '</span>' +
+        '<span class="book-tile-name">' + esc(v.vol_name) + '</span>' +
+        '<span class="book-tile-meta' + (place ? ' resume' : '') + '">' + label + '</span>';
+      var image = btn.querySelector('img');
+      image.onerror = function () { image.classList.add('hidden'); };
       btn.onclick = function () {
-        $('shelf-modal').classList.add('hidden');
-        if (v.vol_code !== state.vol) {
-          navigateTo(v.vol_code, 1, false);
+        closeShelf();
+        if (window.innerWidth <= 980) {
+          state.tocOpen = false;
+          syncControlsUI();
         }
+        if (code !== state.vol || !currentVolume) openVolume(code);
       };
-      grid.appendChild(btn);
+      tile.appendChild(btn);
+      grid.appendChild(tile);
     });
+    if (window.WhyLibrary) window.WhyLibrary.refresh();
+  }
+
+  var shelfTrigger;
+  function closeShelf() {
+    $('shelf-modal').classList.add('hidden');
+    $('app').removeAttribute('inert');
+    if (shelfTrigger) shelfTrigger.focus({ preventScroll: true });
   }
 
   var tocRequest = 0;
@@ -442,7 +533,7 @@
         '</span>' + marker;
 
       btn.onclick = function () {
-        navigateTo(it.v, it.n, false);
+        navigateTo(it.v, it.n);
         if (window.innerWidth <= 980) {
           state.tocOpen = false;
           syncControlsUI();
@@ -490,7 +581,7 @@
     return '<details class="related-reading"><summary>延伸阅读</summary>' + list + '</details>';
   }
 
-  function renderArticle(volData) {
+  function renderArticle(volData, place) {
     var arts = volData.articles || [];
     var idx = arts.findIndex(function (a) { return a.n === state.n; });
     if (idx < 0) throw new Error('未找到该篇目');
@@ -612,8 +703,8 @@
       el.onclick = function () {
         var lk = art.cross_links[parseInt(el.dataset.linkIdx, 10)];
         if (!lk) return;
-        state.historyStack.push({ vol: state.vol, volName: volData.vol_name, n: art.n, title: art.title });
-        navigateTo(lk.target_vol, lk.target_n, true);
+        state.historyStack.push({ vol: state.vol, volName: volData.vol_name, n: art.n, title: art.title, place: capturePlace() });
+        navigateTo(lk.target_vol, lk.target_n);
       };
     });
 
@@ -647,8 +738,8 @@
       footHtml += '<button class="foot-nav-btn" id="foot-next">下一篇：' + esc(next[1]) + ' →</button>';
     }
     $('sheet-footer').innerHTML = footHtml;
-    if (prev) $('foot-prev').onclick = function () { navigateTo(state.vol, prev[0], false); };
-    if (next) $('foot-next').onclick = function () { navigateTo(state.vol, next[0], false); };
+    if (prev) $('foot-prev').onclick = function () { navigateTo(state.vol, prev[0]); };
+    if (next) $('foot-next').onclick = function () { navigateTo(state.vol, next[0]); };
     prepareNextBatch(next && next[0]);
     if ($('foot-scan')) $('foot-scan').onclick = function () {
       state.scanOpen = true;
@@ -663,7 +754,7 @@
 
     // Sync active TOC item and ensure it is visible in the sidebar
     syncToc();
-    $('reader-scroll').scrollTop = 0;
+    restorePlace(place);
   }
 
   function showBookmark(saved) {
@@ -733,9 +824,10 @@
     }
   }
 
-  function navigateTo(volCode, articleN, keepReturnCrumb) {
+  function navigateTo(volCode, articleN, place) {
     var meta = getVolMeta(volCode);
     if (!meta) return;
+    savePlace();
     var request = ++navigationId;
     state.vol = volCode;
     state.n = articleN >= 1 && articleN <= meta.article_count ? articleN : 1;
@@ -748,17 +840,38 @@
     loadReading(volCode, state.n).then(function (volData) {
       if (request !== navigationId) return;
       currentVolume = volData;
-      renderArticle(volData);
+      renderArticle(volData, place);
       syncControlsUI();
     }).catch(function () {
       if (request !== navigationId) return;
-      $('article-content').innerHTML = '<div class="loading-state">暂时无法加载这一篇。' +
-          '<button class="text-link" id="retry-reading">重新加载</button></div>';
-      $('retry-reading').onclick = function () { navigateTo(volCode, articleN, keepReturnCrumb); };
+      currentVolume = null;
+      var msg = navigator.onLine === false ? '这篇文章尚未离线保存。' : '暂时无法加载这一篇。';
+      $('article-content').innerHTML = '<div class="loading-state">' + msg +
+          '<p><button class="nav-chip" id="retry-reading">重新加载</button> ' +
+          '<button class="nav-chip" id="choose-book">打开书架</button></p></div>';
+      $('retry-reading').onclick = function () { navigateTo(volCode, articleN, place); };
+      $('choose-book').onclick = function () { $('btn-shelf').click(); };
     });
   }
 
   function bindGlobalEvents() {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    $('reader-scroll').addEventListener('scroll', function () {
+      clearTimeout(positionTimer);
+      positionTimer = setTimeout(savePlace, 180);
+    }, { passive: true });
+    var pageWidth = window.innerWidth;
+    window.addEventListener('resize', function () {
+      if (pageWidth === window.innerWidth) return;
+      pageWidth = window.innerWidth;
+      var place = lastPlace(state.vol);
+      if (currentVolume && place && place.n === state.n) restorePlace(place);
+    });
+    window.addEventListener('pagehide', savePlace);
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) savePlace();
+    });
+
     $('btn-bookmark').onclick = function () {
       var k = keyOf(state.vol, state.n);
       if (bookmarks[k]) { delete bookmarks[k]; toast('已移除书签'); }
@@ -769,12 +882,16 @@
     };
 
     $('btn-shelf').onclick = function () {
+      savePlace();
+      shelfTrigger = this;
       renderShelf();
+      $('app').setAttribute('inert', '');
       $('shelf-modal').classList.remove('hidden');
+      $('btn-shelf-close').focus({ preventScroll: true });
     };
     $('btn-open-shelf-side').onclick = $('btn-shelf').onclick;
-    $('btn-shelf-close').onclick = function () { $('shelf-modal').classList.add('hidden'); };
-    $('shelf-modal').onclick = function (e) { if (e.target === $('shelf-modal')) $('shelf-modal').classList.add('hidden'); };
+    $('btn-shelf-close').onclick = closeShelf;
+    $('shelf-modal').onclick = function (e) { if (e.target === $('shelf-modal')) closeShelf(); };
 
     $('lightbox-img').onclick = function () {
       this.setAttribute('aria-pressed', String(this.getAttribute('aria-pressed') !== 'true'));
@@ -789,8 +906,7 @@
     $('lightbox-modal').onclick = function (e) { if (e.target === $('lightbox-modal')) $('lightbox-modal').classList.add('hidden'); };
 
     $('vol-select').onchange = function () {
-      state.historyStack = [];
-      navigateTo(this.value, 1, false);
+      openVolume(this.value);
     };
 
     $('btn-toc').onclick = function () {
@@ -799,17 +915,20 @@
     };
 
     $('btn-pinyin').onclick = function () {
+      var place = currentVolume && capturePlace();
       state.pinyin = !state.pinyin;
       savePrefs();
       syncControlsUI();
-      if (currentVolume) renderArticle(currentVolume);
+      if (currentVolume) renderArticle(currentVolume, place);
     };
 
     document.querySelectorAll('.seg-btn').forEach(function (b) {
       b.onclick = function () {
+        var place = currentVolume && capturePlace();
         state.size = b.dataset.size;
         savePrefs();
         syncControlsUI();
+        if (place) restorePlace(place);
       };
     });
 
@@ -867,7 +986,7 @@
 
     $('btn-return-prev').onclick = function () {
       var prev = state.historyStack.pop();
-      if (prev) navigateTo(prev.vol, prev.n, true);
+      if (prev) navigateTo(prev.vol, prev.n, prev.place);
     };
 
     $('search-input').addEventListener('input', function () {
@@ -898,8 +1017,8 @@
     $('btn-jump-current').onclick = scrollTocToActive;
 
     window.addEventListener('hashchange', function () {
-      parseHash();
-      navigateTo(state.vol, state.n, true);
+      var target = parseHash();
+      if (target) navigateTo(target.vol, target.n);
     });
 
     window.addEventListener('keydown', function (e) {
@@ -907,7 +1026,10 @@
       if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
       var modal = document.querySelector('.modal-backdrop:not(.hidden)');
       if (modal) {
-        if (e.key === 'Escape') modal.classList.add('hidden');
+        if (e.key === 'Escape') {
+          if (modal.id === 'shelf-modal') closeShelf();
+          else modal.classList.add('hidden');
+        }
         return;
       }
       if (e.key === 't' || e.key === 'T' || (e.key === 'Escape' && state.tocOpen)) {
@@ -946,10 +1068,20 @@
     }
     loadPrefs();
     populateVolSelect();
-    parseHash();
+    var target = parseHash();
+    var code = target ? target.vol : lastPlace(positions.last) ? positions.last : state.vol;
+    var place = lastPlace(code);
+    var n = target ? target.n : place ? place.n : state.n;
     bindGlobalEvents();
-    syncControlsUI();
-    navigateTo(state.vol, state.n, false);
+    navigateTo(code, n, place);
+    // Start the optional offline library after the reading UI is ready.
+    if (MANIFEST.offline && location.protocol !== 'file:') {
+      window.addEventListener('load', function () {
+        var script = document.createElement('script');
+        script.src = 'assets/library.js?v=10';
+        document.head.appendChild(script);
+      }, { once: true });
+    }
   }
 
   init();
