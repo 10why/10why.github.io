@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1040" viewBox="0 0 512 520">
+<title>南京、苏州、上海和杭州之间的五条一级路</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M256 65L400 299V453H72" stroke-width="8" fill="none"/>
+<path style="stroke:white" d="M256 65L400 299V453H72" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M256 65L72 453L400 299" stroke-width="3" fill="none"/>
+<text x="151" y="215" font-size="24">航空</text>
+<text x="388" y="179" font-size="24">铁路</text>
+<text x="211" y="361" font-size="24">轮船</text>
+<circle cx="256" cy="65" r="8" fill="white"/>
+<text x="256" y="45" font-size="27" font-weight="bold">南京</text>
+<circle cx="400" cy="299" r="8" fill="white"/>
+<text x="454" y="308" font-size="27" font-weight="bold">苏州</text>
+<circle cx="400" cy="453" r="8" fill="white"/>
+<text x="454" y="462" font-size="27" font-weight="bold">上海</text>
+<circle cx="72" cy="453" r="8" fill="white"/>
+<text x="72" y="496" font-size="27" font-weight="bold">杭州</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="992" viewBox="0 0 840 496">
+<title>并联电阻图算法，120° 角两边的 7.5 和 5 连线交角平分线于 3</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M420 456L59.7334 248" stroke-width="3" fill="none"/>
+<path d="M397.483 443L391.483 453" stroke-width="2" fill="none"/>
+<path d="M374.967 430L364.967 447" stroke-width="2" fill="none"/>
+<text x="355.967" y="472" font-size="22">1</text>
+<path d="M352.45 417L346.45 427" stroke-width="2" fill="none"/>
+<path d="M329.933 404L319.933 421" stroke-width="2" fill="none"/>
+<text x="310.933" y="446" font-size="22">2</text>
+<path d="M307.417 391L301.417 401" stroke-width="2" fill="none"/>
+<path d="M284.9 378L274.9 395" stroke-width="2" fill="none"/>
+<text x="265.9" y="420" font-size="22">3</text>
+<path d="M262.383 365L256.383 375" stroke-width="2" fill="none"/>
+<path d="M239.867 352L229.867 369" stroke-width="2" fill="none"/>
+<text x="220.867" y="394" font-size="22">4</text>
+<path d="M217.35 339L211.35 349" stroke-width="2" fill="none"/>
+<path d="M194.833 326L184.833 343" stroke-width="2" fill="none"/>
+<text x="175.833" y="368" font-size="22">5</text>
+<path d="M172.317 313L166.317 323" stroke-width="2" fill="none"/>
+<path d="M149.8 300L139.8 317" stroke-width="2" fill="none"/>
+<text x="130.8" y="342" font-size="22">6</text>
+<path d="M127.283 287L121.283 297" stroke-width="2" fill="none"/>
+<path d="M104.767 274L94.7668 291" stroke-width="2" fill="none"/>
+<text x="85.7668" y="316" font-size="22">7</text>
+<path d="M82.2501 261L76.2501 271" stroke-width="2" fill="none"/>
+<path d="M59.7334 248L49.7334 265" stroke-width="2" fill="none"/>
+<text x="40.7334" y="290" font-size="22">8</text>
+<path d="M420 456L780.267 248" stroke-width="3" fill="none"/>
+<path d="M442.517 443L448.517 453" stroke-width="2" fill="none"/>
+<path d="M465.033 430L475.033 447" stroke-width="2" fill="none"/>
+<text x="484.033" y="472" font-size="22">1</text>
+<path d="M487.55 417L493.55 427" stroke-width="2" fill="none"/>
+<path d="M510.067 404L520.067 421" stroke-width="2" fill="none"/>
+<text x="529.067" y="446" font-size="22">2</text>
+<path d="M532.583 391L538.583 401" stroke-width="2" fill="none"/>
+<path d="M555.1 378L565.1 395" stroke-width="2" fill="none"/>
+<text x="574.1" y="420" font-size="22">3</text>
+<path d="M577.617 365L583.617 375" stroke-width="2" fill="none"/>
+<path d="M600.133 352L610.133 369" stroke-width="2" fill="none"/>
+<text x="619.133" y="394" font-size="22">4</text>
+<path d="M622.65 339L628.65 349" stroke-width="2" fill="none"/>
+<path d="M645.167 326L655.167 343" stroke-width="2" fill="none"/>
+<text x="664.167" y="368" font-size="22">5</text>
+<path d="M667.683 313L673.683 323" stroke-width="2" fill="none"/>
+<path d="M690.2 300L700.2 317" stroke-width="2" fill="none"/>
+<text x="709.2" y="342" font-size="22">6</text>
+<path d="M712.717 287L718.717 297" stroke-width="2" fill="none"/>
+<path d="M735.233 274L745.233 291" stroke-width="2" fill="none"/>
+<text x="754.233" y="316" font-size="22">7</text>
+<path d="M757.75 261L763.75 271" stroke-width="2" fill="none"/>
+<path d="M780.267 248L790.267 265" stroke-width="2" fill="none"/>
+<text x="799.267" y="290" font-size="22">8</text>
+<path d="M420 456L420 196" stroke-width="3" fill="none"/>
+<path d="M420 404L430 404" stroke-width="2" fill="none"/>
+<text x="447" y="411" font-size="23">1</text>
+<path d="M420 352L430 352" stroke-width="2" fill="none"/>
+<text x="447" y="359" font-size="23">2</text>
+<path d="M420 300L430 300" stroke-width="2" fill="none"/>
+<text x="447" y="290" font-size="23" font-weight="bold">3</text>
+<path d="M420 248L430 248" stroke-width="2" fill="none"/>
+<text x="447" y="255" font-size="23">4</text>
+<path d="M420 196L430 196" stroke-width="2" fill="none"/>
+<text x="447" y="203" font-size="23">5</text>
+<path d="M82.2501 261L645.167 326" stroke-width="2.4" fill="none"/>
+<circle cx="82.2501" cy="261" r="5" fill="black"/>
+<circle cx="645.167" cy="326" r="5" fill="black"/>
+<circle cx="420" cy="300" r="5" fill="black"/>
+<text x="82.2501" y="242" font-size="26" font-weight="bold">7.5</text>
+<text x="645.167" y="307" font-size="26" font-weight="bold">5</text>
+<path d="M285 155V60H360M480 60H555V155M285 128H360M480 128H555" stroke-width="3" fill="none"/>
+<text x="420" y="38" font-size="24">5 千欧</text>
+<text x="420" y="106" font-size="24">7.5 千欧</text>
+<path d="M360 60l6 -10 12 20 12 -20 12 20 12 -20 12 20 12 -20 12 20 12 -20 12 20 6 -10" stroke-width="3" fill="none"/>
+<circle cx="285" cy="60" r="5" fill="black"/>
+<circle cx="555" cy="60" r="5" fill="black"/>
+<path d="M360 128l6 -10 12 20 12 -20 12 20 12 -20 12 20 12 -20 12 20 12 -20 12 20 6 -10" stroke-width="3" fill="none"/>
+<circle cx="285" cy="128" r="5" fill="black"/>
+<circle cx="555" cy="128" r="5" fill="black"/>
+</svg>

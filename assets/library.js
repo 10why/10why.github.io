@@ -244,7 +244,12 @@
         const response = await fetchFile(url, signal);
         const bytes = await response.arrayBuffer();
         if (bytes.byteLength !== size || await hash(bytes) !== checksum) throw new Error('文件校验失败');
-        const mime = url.pathname.endsWith('.js') ? 'text/javascript; charset=utf-8' : 'image/jpeg';
+        // Rebuilding the response discards the server's content type. In
+        // particular, an SVG served as JPEG cannot be decoded offline.
+        const mime = url.pathname.endsWith('.js') ? 'text/javascript; charset=utf-8'
+          : url.pathname.endsWith('.svg') ? 'image/svg+xml'
+          : url.pathname.endsWith('.webp') ? 'image/webp'
+          : 'image/jpeg';
         await cache.put(url, new Response(bytes, { headers: { 'Content-Type': mime } }));
         done += size;
         const percent = Math.min(99, Math.floor(100 * done / book.bytes));

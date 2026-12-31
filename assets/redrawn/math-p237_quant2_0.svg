@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="972" viewBox="0 0 590 486">
+<title>棱柱与圆柱的三个截面</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M50 74L50 404" stroke-width="3.6" fill="none"/>
+<path d="M250 74L250 404" stroke-width="3.6" fill="none"/>
+<path d="M175 112L175 442" stroke-width="3" fill="none"/>
+<path d="M125 36L125 366" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<path d="M50.0 404L125.0 366.0L250.0 404" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M50.0 404L175.0 442.0L250.0 404" stroke-width="3" fill="none"/>
+<text x="28" y="390" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">1</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M39 395L44 404" stroke-width="1.6" fill="none"/>
+<path d="M50.0 239L125.0 201.0L250.0 239" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M50.0 239L175.0 277.0L250.0 239" stroke-width="3" fill="none"/>
+<text x="28" y="225" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">2</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M39 230L44 239" stroke-width="1.6" fill="none"/>
+<path d="M50.0 74L125.0 36.0L250.0 74" stroke-width="2.6" fill="none"/>
+<path d="M50.0 74L175.0 112.0L250.0 74" stroke-width="3" fill="none"/>
+<text x="28" y="60" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">3</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M39 65L44 74" stroke-width="1.6" fill="none"/>
+<path d="M340 74L340 404" stroke-width="3.6" fill="none"/>
+<path d="M540 74L540 404" stroke-width="3.6" fill="none"/>
+<path d="M340.0 404A100.0 38.0 0 0 1 540.0 404" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M340.0 404A100.0 38.0 0 0 0 540.0 404" stroke-width="3" fill="none"/>
+<text x="318" y="390" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">1</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M329 395L334 404" stroke-width="1.6" fill="none"/>
+<path d="M340.0 239A100.0 38.0 0 0 1 540.0 239" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M340.0 239A100.0 38.0 0 0 0 540.0 239" stroke-width="3" fill="none"/>
+<text x="318" y="225" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">2</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M329 230L334 239" stroke-width="1.6" fill="none"/>
+<path d="M340.0 74A100.0 38.0 0 0 1 540.0 74" stroke-width="2.6" fill="none"/>
+<path d="M340.0 74A100.0 38.0 0 0 0 540.0 74" stroke-width="3" fill="none"/>
+<text x="318" y="60" font-size="28" font-style="italic">b<tspan dy="6" font-size="20">3</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M329 65L334 74" stroke-width="1.6" fill="none"/>
+</svg>

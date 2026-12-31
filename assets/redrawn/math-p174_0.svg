@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="860" viewBox="0 0 790 430">
+<title>凸透镜成像光路，物距 7.5 厘米，焦距 3 厘米，像距 5 厘米</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M34 188L754 188" stroke-width="1.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M446 40Q396 188 446 336Q496 188 446 40Z" stroke-width="3" fill="#f5f5f5"/>
+<path d="M446 49L446 328" stroke-width="1.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M86 68H446L686 268M86 68L686 268" stroke-width="2.5" fill="none"/>
+<path d="M86 68V188M76 83L86 68L96 83M686 188V268M676 253L686 268L696 253" stroke-width="4" fill="none"/>
+<path d="M686 50L686 320" stroke-width="1.6" stroke-dasharray="7 7" fill="none"/>
+<text x="86" y="45" font-size="25">物</text>
+<text x="647" y="310" font-size="25">倒像</text>
+<text x="446" y="28" font-size="22">凸透镜</text>
+<circle cx="590" cy="188" r="5" fill="black"/>
+<text x="590" y="168" font-size="25" font-style="italic">F</text>
+<text x="518" y="270" font-size="24" font-style="italic">f = 3</text>
+<path d="M446 286L590 286" stroke-width="1.5" fill="none"/>
+<path d="M590 277L590 295" stroke-width="2" fill="none"/>
+<path d="M86 369L686 369" stroke-width="2" fill="none"/>
+<text x="266" y="406" font-size="25">u = 7.5 厘米</text>
+<text x="566" y="406" font-size="25">v = 5 厘米</text>
+<path d="M86 356L86 382" stroke-width="3" fill="none"/>
+<path d="M446 356L446 382" stroke-width="3" fill="none"/>
+<path d="M686 356L686 382" stroke-width="3" fill="none"/>
+</svg>

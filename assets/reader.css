@@ -997,6 +997,16 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
   height: min(680px, 68vh, calc(135vw - 54px));
   height: min(680px, 68dvh, calc(135vw - 54px));
 }
+.lightbox-inner.has-diagram .lightbox-view {
+  --frame-width: min(1080px, 90vw - 36px, max(350px, 80vh / var(--diagram-scale)));
+  width: var(--frame-width);
+  height: clamp(140px, var(--frame-width) * var(--diagram-scale), 70vh);
+  height: clamp(140px, var(--frame-width) * var(--diagram-scale), 70dvh);
+}
+.lightbox-inner.has-diagram img[aria-pressed="true"] {
+  width: var(--diagram-zoom);
+  min-width: 0;
+}
 .lightbox-inner.has-redraw img[aria-pressed="false"] {
   width: 100%;
   height: 100%;

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1524" viewBox="0 0 490 762">
+<title>平行四边形、梯形和三角形的高、底边和中位线</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M52 220L142 68H432L342 220Z" stroke-width="3.6" fill="none"/>
+<path d="M97 144L387 144" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M142 68L142 220" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<text x="124" y="192" font-size="26" font-style="italic">h</text>
+<text x="213" y="211" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">1</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="256" y="133" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">2</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="287" y="54" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">3</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M52 468L119 316H328L388 468Z" stroke-width="3.6" fill="none"/>
+<path d="M85.5 392L358 392" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M119 316L119 468" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<text x="101" y="440" font-size="26" font-style="italic">h</text>
+<text x="236" y="459" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">1</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="235.75" y="381" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">2</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="223.5" y="302" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">3</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M52 716L130 564H130L389 716Z" stroke-width="3.6" fill="none"/>
+<path d="M91 640L259.5 640" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M130 564L130 716" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<text x="112" y="688" font-size="26" font-style="italic">h</text>
+<text x="236.5" y="707" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">1</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="189.25" y="629" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">2</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="130" y="550" font-size="26" font-style="italic">b<tspan dy="6" font-size="18">3</tspan><tspan dy="-6">&#8203;</tspan></text>
+</svg>

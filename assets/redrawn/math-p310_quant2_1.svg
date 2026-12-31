@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2372" height="462" viewBox="0 0 1186 231">
+<title>2 的非负整数次幂，23 = 16 + 4 + 2 + 1</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M22 73h1071v132H22Z" stroke-width="4" fill="none"/>
+<path d="M22 139L1093 139" stroke-width="2" fill="none"/>
+<text x="84.5" y="117" font-size="29">2<tspan dy="-12" font-size="20">n</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="84.5" y="183" font-size="29">十进数</text>
+<path d="M147 73L147 205" stroke-width="2" fill="none"/>
+<text x="178" y="117" font-size="29">…</text>
+<text x="178" y="183" font-size="29">…</text>
+<path d="M209 73L209 205" stroke-width="2" fill="none"/>
+<text x="256.5" y="55" font-size="35">0</text>
+<text x="256.5" y="117" font-size="29">2<tspan dy="-12" font-size="20">10</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="256.5" y="183" font-size="29">1024</text>
+<path d="M304 73L304 205" stroke-width="2" fill="none"/>
+<text x="351.5" y="55" font-size="35">0</text>
+<text x="351.5" y="117" font-size="29">2<tspan dy="-12" font-size="20">9</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="351.5" y="183" font-size="29">512</text>
+<path d="M399 73L399 205" stroke-width="2" fill="none"/>
+<text x="446.5" y="55" font-size="35">0</text>
+<text x="446.5" y="117" font-size="29">2<tspan dy="-12" font-size="20">8</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="446.5" y="183" font-size="29">256</text>
+<path d="M494 73L494 205" stroke-width="2" fill="none"/>
+<text x="541.5" y="55" font-size="35">0</text>
+<text x="541.5" y="117" font-size="29">2<tspan dy="-12" font-size="20">7</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="541.5" y="183" font-size="29">128</text>
+<path d="M589 73L589 205" stroke-width="2" fill="none"/>
+<text x="625" y="55" font-size="35">0</text>
+<text x="625" y="117" font-size="29">2<tspan dy="-12" font-size="20">6</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="625" y="183" font-size="29">64</text>
+<path d="M661 73L661 205" stroke-width="2" fill="none"/>
+<text x="697" y="55" font-size="35">0</text>
+<text x="697" y="117" font-size="29">2<tspan dy="-12" font-size="20">5</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="697" y="183" font-size="29">32</text>
+<path d="M733 73L733 205" stroke-width="2" fill="none"/>
+<text x="769" y="55" font-size="35" font-weight="bold">1</text>
+<text x="769" y="117" font-size="29">2<tspan dy="-12" font-size="20">4</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="769" y="183" font-size="29">16</text>
+<path d="M805 73L805 205" stroke-width="2" fill="none"/>
+<text x="841" y="55" font-size="35">0</text>
+<text x="841" y="117" font-size="29">2<tspan dy="-12" font-size="20">3</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="841" y="183" font-size="29">8</text>
+<path d="M877 73L877 205" stroke-width="2" fill="none"/>
+<text x="913" y="55" font-size="35" font-weight="bold">1</text>
+<text x="913" y="117" font-size="29">2<tspan dy="-12" font-size="20">2</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="913" y="183" font-size="29">4</text>
+<path d="M949 73L949 205" stroke-width="2" fill="none"/>
+<text x="985" y="55" font-size="35" font-weight="bold">1</text>
+<text x="985" y="117" font-size="29">2<tspan dy="-12" font-size="20">1</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="985" y="183" font-size="29">2</text>
+<path d="M1021 73L1021 205" stroke-width="2" fill="none"/>
+<text x="1057" y="55" font-size="35" font-weight="bold">1</text>
+<text x="1057" y="117" font-size="29">2<tspan dy="-12" font-size="20">0</tspan><tspan dy="12">&#8203;</tspan></text>
+<text x="1057" y="183" font-size="29">1</text>
+<text x="1133" y="55" font-size="32">= 23</text>
+</svg>

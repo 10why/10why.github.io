@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1648" height="432" viewBox="0 0 824 216">
+<title>浮点数的阶符、阶数、数符、尾数</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M42 27H782V112H42Z" stroke-width="4" fill="none"/>
+<path d="M79 124L79 151" stroke-width="2.5" fill="none"/>
+<text x="79" y="188" font-size="28">阶符</text>
+<path d="M127.0 124v11H217.0l10 12 10 -12H327.0v-11" stroke-width="2.5" fill="none"/>
+<text x="227" y="188" font-size="28">阶数</text>
+<path d="M375 124L375 151" stroke-width="2.5" fill="none"/>
+<text x="375" y="188" font-size="28">数符</text>
+<path d="M423.0 124v11H587.0l10 12 10 -12H771.0v-11" stroke-width="2.5" fill="none"/>
+<text x="597" y="188" font-size="28">尾数</text>
+<text x="79" y="80" font-size="34" font-weight="bold">±</text>
+<path d="M116 27L116 112" stroke-width="2" fill="none"/>
+<text x="153" y="80" font-size="34" font-weight="bold">p<tspan dy="7" font-size="24">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M190 27L190 112" stroke-width="2" fill="none"/>
+<text x="227" y="80" font-size="34" font-weight="bold">p<tspan dy="7" font-size="24">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M264 27L264 112" stroke-width="2" fill="none"/>
+<text x="301" y="80" font-size="34" font-weight="bold">p<tspan dy="7" font-size="24">3</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M338 27L338 112" stroke-width="2" fill="none"/>
+<text x="375" y="80" font-size="34" font-weight="bold">±</text>
+<path d="M412 27L412 112" stroke-width="2" fill="none"/>
+<text x="449" y="80" font-size="34" font-weight="bold">q<tspan dy="7" font-size="24">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M486 27L486 112" stroke-width="2" fill="none"/>
+<text x="523" y="80" font-size="34" font-weight="bold">q<tspan dy="7" font-size="24">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M560 27L560 112" stroke-width="2" fill="none"/>
+<text x="597" y="80" font-size="34" font-weight="bold">q<tspan dy="7" font-size="24">3</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M634 27L634 112" stroke-width="2" fill="none"/>
+<text x="671" y="80" font-size="34" font-weight="bold">q<tspan dy="7" font-size="24">4</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M708 27L708 112" stroke-width="2" fill="none"/>
+<text x="745" y="80" font-size="34" font-weight="bold">q<tspan dy="7" font-size="24">5</tspan><tspan dy="-7">&#8203;</tspan></text>
+</svg>

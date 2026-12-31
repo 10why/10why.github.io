@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="810" viewBox="0 0 665 405">
+<title>重差术，等高标竿和日影形成相似直角三角形</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M46 346L606 346" stroke-width="3" fill="none"/>
+<path d="M606 346L606 66" stroke-width="3" fill="none"/>
+<path d="M158 290L606 290" stroke-width="2" fill="none"/>
+<text x="158" y="381" font-size="26" font-style="italic">B</text>
+<text x="382" y="381" font-size="26" font-style="italic">A</text>
+<text x="102" y="372" font-size="24" font-style="italic">n</text>
+<text x="354" y="372" font-size="24" font-style="italic">m</text>
+<text x="494" y="372" font-size="24" font-style="italic">d</text>
+<text x="630" y="184" font-size="26" font-style="italic">h</text>
+<text x="630" y="326" font-size="26" font-style="italic">P</text>
+<path d="M158 346L158 290" stroke-width="7" fill="none"/>
+<path d="M606 66L46 346" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M382 346L382 290" stroke-width="7" fill="none"/>
+<path d="M606 66L326 346" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<circle cx="606" cy="66" r="13" fill="white"/>
+<path d="M628 66L640 66" stroke-width="2.5" fill="none"/>
+<path d="M626.325 74.419L637.412 79.0112" stroke-width="2.5" fill="none"/>
+<path d="M621.556 81.5563L630.042 90.0416" stroke-width="2.5" fill="none"/>
+<path d="M614.419 86.3253L619.011 97.4119" stroke-width="2.5" fill="none"/>
+<path d="M606 88L606 100" stroke-width="2.5" fill="none"/>
+<path d="M597.581 86.3253L592.989 97.4119" stroke-width="2.5" fill="none"/>
+<path d="M590.444 81.5563L581.958 90.0416" stroke-width="2.5" fill="none"/>
+<path d="M585.675 74.419L574.588 79.0112" stroke-width="2.5" fill="none"/>
+<path d="M584 66L572 66" stroke-width="2.5" fill="none"/>
+<path d="M585.675 57.581L574.588 52.9888" stroke-width="2.5" fill="none"/>
+<path d="M590.444 50.4437L581.958 41.9584" stroke-width="2.5" fill="none"/>
+<path d="M597.581 45.6747L592.989 34.5881" stroke-width="2.5" fill="none"/>
+<path d="M606 44L606 32" stroke-width="2.5" fill="none"/>
+<path d="M614.419 45.6747L619.011 34.5881" stroke-width="2.5" fill="none"/>
+<path d="M621.556 50.4437L630.042 41.9584" stroke-width="2.5" fill="none"/>
+<path d="M626.325 57.581L637.412 52.9888" stroke-width="2.5" fill="none"/>
+</svg>

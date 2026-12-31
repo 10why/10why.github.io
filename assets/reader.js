@@ -210,6 +210,14 @@
     return '（原书第 ' + it.page + ' 页）';
   }
 
+  function isDiagram(it) {
+    return !!it.redraw && it.redraw.endsWith('.svg');
+  }
+
+  function redrawLabel(it) {
+    return isDiagram(it) ? '矢量图' : 'AI 重绘';
+  }
+
   function illustrationFigure(it, index, inline, title) {
     var wide = inline && it.display === 'wide';
     var dimensions = '';
@@ -222,7 +230,7 @@
     return '<figure class="illus-figure' + (inline ? ' illus-inline' : '') + (wide ? ' illus-wide' : '') + '" data-illus-idx="' + index + '">' +
       '<img src="' + esc(illustrationURL(it)) + '" alt="' + esc(it.caption || title) + '"' + dimensions + ' loading="lazy" tabindex="0" role="button" aria-haspopup="dialog">' +
       '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) +
-      (it.redraw ? '<button type="button" class="illus-compare" aria-haspopup="dialog">看 AI 重绘</button>' : '') +
+      (it.redraw ? '<button type="button" class="illus-compare" aria-haspopup="dialog">' + (isDiagram(it) ? '看矢量图' : '看 AI 重绘') + '</button>' : '') +
       '</figcaption></figure>';
   }
 
@@ -236,7 +244,7 @@
         button.setAttribute('aria-pressed', String(button.dataset.version === version));
       });
       img.dataset.version = version;
-      img.alt = (version === 'redraw' ? 'AI 重绘 · ' : '') + (it.caption || title);
+      img.alt = (version === 'redraw' ? redrawLabel(it) + ' · ' : '') + (it.caption || title);
       img.setAttribute('aria-pressed', 'false');
       var url = illustrationURL(it, version);
       if (img.getAttribute('src') !== url) img.src = url;
@@ -248,10 +256,19 @@
         toast('重绘图暂时不可用，已显示增强版。');
       }
     };
-    panel.querySelector('.lightbox-inner').classList.toggle('has-redraw', !!it.redraw);
+    var inner = panel.querySelector('.lightbox-inner');
+    inner.classList.toggle('has-redraw', !!it.redraw);
+    inner.classList.toggle('has-diagram', isDiagram(it));
+    if (isDiagram(it)) {
+      // Use a stable frame when switching between scan and vector.
+      var scan = trigger.closest('figure').querySelector('img');
+      var ratio = it.height / it.width || scan.naturalHeight / scan.naturalWidth || 1;
+      inner.style.setProperty('--diagram-scale', String(ratio));
+    }
     $('lightbox-caption').textContent = illustrationCaption(it);
     buttons.forEach(function (button) {
       button.hidden = button.dataset.version === 'redraw' && !it.redraw;
+      if (button.dataset.version === 'redraw') button.textContent = redrawLabel(it);
       button.onclick = function () { select(button.dataset.version); };
     });
     select(initial);
@@ -961,8 +978,25 @@
     $('btn-shelf-close').onclick = closeShelf;
     $('shelf-modal').onclick = function (e) { if (e.target === $('shelf-modal')) closeShelf(); };
 
-    $('lightbox-img').onclick = function () {
-      this.setAttribute('aria-pressed', String(this.getAttribute('aria-pressed') !== 'true'));
+    $('lightbox-img').onclick = function (event) {
+      var zoom = this.getAttribute('aria-pressed') !== 'true';
+      var view = $('lightbox-view');
+      if (!zoom || !this.naturalWidth) {
+        this.setAttribute('aria-pressed', 'false');
+        view.scrollLeft = view.scrollTop = 0;
+        return;
+      }
+      // Hit-test the contained picture, excluding letterboxing. Keyboard
+      // activation zooms around the centre of the picture.
+      var rect = this.getBoundingClientRect();
+      var scale = Math.min(rect.width / this.naturalWidth, rect.height / this.naturalHeight);
+      var w = this.naturalWidth * scale, h = this.naturalHeight * scale;
+      var x = event.detail ? .5 + (event.clientX - rect.left - rect.width / 2) / w : .5;
+      var y = event.detail ? .5 + (event.clientY - rect.top - rect.height / 2) / h : .5;
+      this.style.setProperty('--diagram-zoom', Math.max(2 * w, this.naturalWidth * .32) + 'px');
+      this.setAttribute('aria-pressed', 'true');
+      view.scrollLeft = x * this.offsetWidth - view.clientWidth / 2;
+      view.scrollTop = y * this.offsetHeight - view.clientHeight / 2;
     };
     $('lightbox-img').onkeydown = function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
@@ -1147,7 +1181,7 @@
     if (MANIFEST.offline && location.protocol !== 'file:') {
       window.addEventListener('load', function () {
         var script = document.createElement('script');
-        script.src = 'assets/library.js?v=10';
+        script.src = 'assets/library.js?v=13';
         document.head.appendChild(script);
       }, { once: true });
     }

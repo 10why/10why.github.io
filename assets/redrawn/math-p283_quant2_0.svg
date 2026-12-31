@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1364" height="730" viewBox="0 0 682 365">
+<title>两组路线图，左图 B、C 间有两条路，右图 C、D 间没有直接的路</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M264 78L50 275Q157 202 264 275Q157 348 50 275" stroke-width="3" fill="none"/>
+<path d="M498 78L366 291H630L498 78V214L366 291" stroke-width="3" fill="none"/>
+<circle cx="264" cy="78" r="8" fill="white"/>
+<text x="264" y="57" font-size="29" font-style="italic">A</text>
+<circle cx="50" cy="275" r="8" fill="white"/>
+<text x="50" y="317" font-size="29" font-style="italic">B</text>
+<circle cx="264" cy="275" r="8" fill="white"/>
+<text x="264" y="317" font-size="29" font-style="italic">C</text>
+<circle cx="498" cy="78" r="8" fill="white"/>
+<text x="498" y="57" font-size="29" font-style="italic">A</text>
+<circle cx="366" cy="291" r="8" fill="white"/>
+<text x="366" y="333" font-size="29" font-style="italic">B</text>
+<circle cx="498" cy="214" r="8" fill="white"/>
+<text x="529" y="224" font-size="29" font-style="italic">C</text>
+<circle cx="630" cy="291" r="8" fill="white"/>
+<text x="630" y="333" font-size="29" font-style="italic">D</text>
+</svg>

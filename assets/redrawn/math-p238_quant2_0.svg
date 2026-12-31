@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="972" viewBox="0 0 590 486">
+<title>棱台与圆台</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M98 74L50 404" stroke-width="3.6" fill="none"/>
+<path d="M202 74L250 404" stroke-width="3.6" fill="none"/>
+<path d="M163 93.76L175 442" stroke-width="3" fill="none"/>
+<path d="M137 54.24L125 366" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<path d="M50.0 404L125.0 366.0L250.0 404" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M50.0 404L175.0 442.0L250.0 404" stroke-width="3" fill="none"/>
+<path d="M98.0 74L137.0 54.239999999999995L202.0 74" stroke-width="2.6" fill="none"/>
+<path d="M98.0 74L163.0 93.76L202.0 74" stroke-width="3" fill="none"/>
+<path d="M388 74L340 404" stroke-width="3.6" fill="none"/>
+<path d="M492 74L540 404" stroke-width="3.6" fill="none"/>
+<path d="M340.0 404A100.0 38.0 0 0 1 540.0 404" stroke-width="2.6" stroke-dasharray="7 7" fill="none"/>
+<path d="M340.0 404A100.0 38.0 0 0 0 540.0 404" stroke-width="3" fill="none"/>
+<path d="M388.0 74A52.0 19.76 0 0 1 492.0 74" stroke-width="2.6" fill="none"/>
+<path d="M388.0 74A52.0 19.76 0 0 0 492.0 74" stroke-width="3" fill="none"/>
+</svg>
