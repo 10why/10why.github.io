@@ -237,7 +237,8 @@
   var imageTrigger;
   function showIllustration(it, title, trigger, initial) {
     var img = $('lightbox-img'), panel = $('lightbox-modal');
-    var buttons = $('image-versions').querySelectorAll('button');
+    var versions = $('image-versions');
+    var buttons = versions.querySelectorAll('button');
     imageTrigger = trigger;
     function select(version) {
       buttons.forEach(function (button) {
@@ -253,7 +254,7 @@
     img.onerror = function () {
       if (img.dataset.version === 'redraw') {
         select('ink');
-        toast('重绘图暂时不可用，已显示增强版。');
+        toast('重绘图暂时不可用，已显示原图。');
       }
     };
     var inner = panel.querySelector('.lightbox-inner');
@@ -266,8 +267,8 @@
       inner.style.setProperty('--diagram-scale', String(ratio));
     }
     $('lightbox-caption').textContent = illustrationCaption(it);
+    versions.classList.toggle('hidden', !it.redraw);
     buttons.forEach(function (button) {
-      button.hidden = button.dataset.version === 'redraw' && !it.redraw;
       if (button.dataset.version === 'redraw') button.textContent = redrawLabel(it);
       button.onclick = function () { select(button.dataset.version); };
     });
