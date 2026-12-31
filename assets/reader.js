@@ -109,12 +109,8 @@
     return out;
   }
 
-  function illustrationCaption(it, fallback) {
-    var caption = it.caption || fallback;
-    var page = '第 ' + it.page + ' 页';
-    if (!caption) return '原书' + page + '插图';
-    if (caption.replace(/\s/g, '').includes('第' + it.page + '页')) return caption;
-    return caption + '（' + (fallback ? '1980 ' : '') + '原书' + page + '）';
+  function illustrationCaption(it) {
+    return '（原书第 ' + it.page + ' 页）';
   }
 
   function illustrationFigure(it, index, inline, title) {
@@ -241,9 +237,6 @@
       btn.innerHTML =
         '<div class="book-cover-wrap">' +
           '<img src="' + esc(v.cover) + '" alt="' + esc(v.vol_name) + '封面" loading="lazy">' +
-          '<span class="book-ribbon' + (v.enriched ? '' : ' base') + '">' +
-            (v.enriched ? 'AI 精编全册' : '基础电子版') +
-          '</span>' +
         '</div>' +
         '<div class="book-tile-name">' + esc(v.vol_name) + '</div>' +
         '<div class="book-tile-meta">' + v.article_count + ' 篇 · ' + v.total_pages + ' 页</div>';
@@ -360,12 +353,6 @@
     if (act) act.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
 
-  function statusMeta(st) {
-    if (st === 'revised') return { label: '知识更新 · 1980→今', cls: 'badge-revised', cardCls: 'status-revised' };
-    if (st === 'expanded') return { label: '前沿拓展 · 1980→今', cls: 'badge-expanded', cardCls: 'status-expanded' };
-    return { label: '结论延续 · 1980→今', cls: 'badge-confirmed', cardCls: 'status-confirmed' };
-  }
-
   function relatedReading(art) {
     if (state.noteMode !== 'layered' || !art.cross_links || !art.cross_links.length) return '';
     var links = art.cross_links.map(function (lk, i) {
@@ -474,15 +461,11 @@
               '</section>';
     }
 
-    // Modern Science Progress Card (当代科学进展 1980 → 今)
+    // Contemporary knowledge update
     if (art.enriched && art.modern_science && state.noteMode !== 'off') {
       var m = art.modern_science;
-      var sm2 = statusMeta(m.status);
-      html += '<section class="modern-card ' + sm2.cardCls + '">' +
-                '<div class="modern-head">' +
-                  '<span class="modern-eyebrow">当代科学进展（1980 → 今）</span>' +
-                  '<span class="badge ' + sm2.cls + '">' + esc(sm2.label) + '</span>' +
-                '</div>' +
+      html += '<section class="modern-card status-' + esc(m.status) + '">' +
+                '<h2 class="modern-eyebrow">当代知识更新</h2>' +
                 '<h3 class="modern-headline">' + esc(m.headline) + '</h3>' +
                 '<p class="modern-text">' + esc(m.update_text) + '</p>' +
                 '<div class="modern-milestone">参考学科 / 里程碑：' + esc(m.milestone) + '</div>' +
@@ -490,19 +473,6 @@
     }
 
     html += relatedReading(art);
-
-    // Proofread Audit Trail
-    if (art.enriched && (art.proof_notes && art.proof_notes.length || art.raw_title !== art.title)) {
-      var cnt = (art.proof_notes ? art.proof_notes.length : 0) + (art.raw_title !== art.title ? 1 : 0);
-      html += '<details class="proof-details"><summary>精校记录：已修正 ' + cnt + ' 处扫描 OCR 误差（保留 1980 原书用字习惯）</summary><ul class="proof-list">';
-      if (art.raw_title !== art.title) {
-        html += '<li>标题对照原书目录修订：<code>' + esc(art.raw_title) + '</code> → <code>' + esc(art.title) + '</code></li>';
-      }
-      (art.proof_notes || []).forEach(function (fx) {
-        html += '<li><code>' + esc(fx.from) + '</code> → <code>' + esc(fx.to) + '</code>' + (fx.why ? '（' + esc(fx.why) + '）' : '') + '</li>';
-      });
-      html += '</ul></details>';
-    }
 
     $('article-content').innerHTML = html;
 
@@ -530,9 +500,11 @@
       fig.onclick = function () {
         var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
+        $('lightbox-img').alt = it.caption || art.title;
         $('lightbox-img').src = it.src;
-        $('lightbox-caption').textContent = illustrationCaption(it, art.title);
+        $('lightbox-caption').textContent = illustrationCaption(it);
         $('lightbox-modal').classList.remove('hidden');
+        $('lightbox-view').scrollTop = 0;
       };
     });
 

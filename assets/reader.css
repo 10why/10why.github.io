@@ -25,9 +25,6 @@
   --accent-ink: #165437;
   --bookmark: #b9382c;
   --amber: #b45309;
-  --amber-soft: #fef0d9;
-  --teal: #0f766e;
-  --teal-soft: #e0f2f1;
   --shadow-sheet: 0 2px 14px rgba(56, 48, 30, 0.06);
   --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
   --font-kai: "Kaiti SC", "STKaiti", "KaiTi", "楷体", var(--font-serif);
@@ -71,9 +68,6 @@ html[data-theme="dark"] {
   --accent-ink: #7bd6a8;
   --bookmark: #ff9485;
   --amber: #f59e0b;
-  --amber-soft: #3a2b14;
-  --teal: #2dd4bf;
-  --teal-soft: #173535;
   --shadow-sheet: 0 2px 18px rgba(0, 0, 0, 0.35);
 }
 
@@ -542,16 +536,6 @@ body {
 }
 .related-reading .ext-list { margin-top: 8px; }
 
-.badge {
-  font-size: 11.5px;
-  font-weight: 600;
-  padding: 2px 9px;
-  border-radius: 99px;
-  white-space: nowrap;
-}
-.badge-revised { background: var(--amber-soft); color: var(--amber); }
-.badge-expanded { background: var(--teal-soft); color: var(--teal); }
-.badge-confirmed { background: var(--accent-soft); color: var(--accent-ink); }
 .ext-list {
   display: flex;
   flex-direction: column;
@@ -666,7 +650,7 @@ rt {
 .illus-gallery {
   margin: 22px 0 26px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 .illus-figure {
@@ -681,21 +665,23 @@ rt {
 .illus-figure.illus-inline {
   float: right;
   clear: right;
-  width: min(44%, 250px);
+  width: fit-content;
+  max-width: min(44%, 280px);
   margin: 0.2em 0 1em 1em;
   padding: 7px;
 }
-.illus-figure.illus-inline img { max-height: 240px; }
 .illus-figure.illus-inline.illus-wide {
   float: none;
   clear: both;
   width: min(100%, 600px);
+  max-width: 100%;
   margin: 1em auto;
 }
 .illus-figure.illus-inline.illus-wide img { max-height: none; }
 .illus-figure img {
   max-width: 100%;
-  max-height: 290px;
+  /* Leave room for vertical sequences and their printed labels. */
+  max-height: 920px;
   width: auto;
   height: auto;
   border-radius: 4px;
@@ -711,9 +697,10 @@ html[data-theme="dark"] .illus-figure img {
   border-radius: 6px;
 }
 .illus-caption {
-  margin-top: 8px;
+  margin-top: 6px;
   font-size: 12.5px;
   color: var(--ink-soft);
+  letter-spacing: normal;
   line-height: 1.5;
 }
 
@@ -765,7 +752,7 @@ html[data-theme="dark"] .illus-figure img {
   color: var(--ink);
 }
 
-/* Modern Science Progress Card (当代科学进展 1980 → 今) */
+/* 当代知识更新 */
 .modern-card {
   margin: 26px 0 18px;
   border-radius: 12px;
@@ -786,16 +773,9 @@ html[data-theme="dark"] .illus-figure img {
 }
 html[data-theme="dark"] .modern-card { border-color: var(--border); }
 
-.modern-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
-}
 .modern-eyebrow {
-  font-size: 12.5px;
+  margin: 0 0 8px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.03em;
   color: var(--ink-soft);
@@ -815,21 +795,6 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
 .modern-milestone {
   font-size: 12px;
   color: var(--ink-mute);
-}
-
-/* Proofread Audit Trail */
-.proof-details {
-  margin-top: 18px;
-  font-size: 12px;
-  color: var(--ink-mute);
-  border-top: 1px solid var(--border-soft);
-  padding-top: 10px;
-}
-.proof-details summary { cursor: pointer; }
-.proof-list {
-  margin: 8px 0 0;
-  padding-left: 18px;
-  line-height: 1.7;
 }
 
 /* Sheet Footer */
@@ -970,40 +935,32 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
 .book-tile:hover { transform: translateY(-2px); border-color: var(--accent); }
 .book-tile.current { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
 .book-cover-wrap {
-  position: relative;
   aspect-ratio: 2 / 2.85;
   background: #232220;
   border-radius: 6px;
   overflow: hidden;
 }
 .book-cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.book-ribbon {
-  position: absolute;
-  top: 6px;
-  right: 6px;
-  font-size: 10.5px;
-  font-weight: 700;
-  padding: 2px 7px;
-  border-radius: 99px;
-  background: var(--accent);
-  color: #ffffff;
-}
-.book-ribbon.base { background: rgba(30, 30, 30, 0.78); color: #e5e5e5; }
 .book-tile-name { font-weight: 700; font-size: 13.5px; color: var(--ink); }
 .book-tile-meta { font-size: 11.5px; color: var(--ink-mute); }
 
 .lightbox-inner {
   position: relative;
+  min-width: 0;
   max-width: 90vw;
   max-height: 90vh;
+  max-height: 90dvh;
+  display: flex;
+  flex-direction: column;
   background: var(--bg-sheet);
   padding: 18px;
   border-radius: 12px;
   text-align: center;
 }
-.lightbox-inner img { max-width: 82vw; max-height: 74vh; display: block; margin: 0 auto; }
+.lightbox-view { overflow: auto; overscroll-behavior: contain; }
+.lightbox-inner img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 .lightbox-inner p { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-soft); }
-.lightbox-close { position: absolute; top: 10px; right: 10px; }
+.lightbox-close { position: absolute; top: -12px; right: -12px; }
 
 /* Toast */
 .toast {
@@ -1158,7 +1115,7 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
 
 /* Print Single Article */
 @media print {
-  .topbar, .sidebar, .scan-pane, .bookmark-action, .sheet-footer, .return-crumb, .proof-details {
+  .topbar, .sidebar, .scan-pane, .bookmark-action, .sheet-footer, .return-crumb {
     display: none !important;
   }
   .app-shell, .workspace, .reader-stage, .reader-scroll {
