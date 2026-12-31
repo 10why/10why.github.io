@@ -700,7 +700,6 @@ rt {
   max-width: 100%;
   /* Leave room for vertical sequences and their printed labels. */
   max-height: 920px;
-  width: auto;
   height: auto;
   border-radius: 4px;
   display: block;
@@ -1012,6 +1011,8 @@ html[data-theme="dark"] #btn-night .sun { display: block; }
 @media (max-width: 980px) {
   .hide-sm { display: none; }
   #btn-night { display: inline-flex; }
+  /* Keep the drawer offscreen even before the deferred reader starts. */
+  .sidebar[inert] { margin-left: calc(var(--sidebar-w) * -1); }
   .sidebar {
     position: absolute;
     left: 0;
