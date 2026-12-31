@@ -623,6 +623,15 @@ body {
   margin: 0 0 1.05em;
   text-indent: 2em;
   text-align: justify;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.temperature {
+  display: inline-block;
+  white-space: nowrap;
+  text-indent: 0;
+  text-align: left;
+  letter-spacing: normal;
 }
 .prose { display: flow-root; }
 .prose p.prose-continuation { text-indent: 0; }

@@ -92,8 +92,13 @@
     toast._t = setTimeout(function () { el.classList.remove('show'); }, 2100);
   }
 
+  // Only wrap numeric text after escaping. Keep the sign and unit on one line.
+  function keepTemperatures(html) {
+    return html.replace(/[+−-]?\d+(?:\.\d+)?℃/g, '<span class="temperature">$&</span>');
+  }
+
   function renderRuby(text, pyStr) {
-    if (!state.pinyin || !pyStr) return esc(text);
+    if (!state.pinyin || !pyStr) return keepTemperatures(esc(text));
     var syls = pyStr.split(' ');
     var idx = 0;
     var out = '';
@@ -105,11 +110,11 @@
         out += esc(ch);
       }
     }
-    return out;
+    return keepTemperatures(out);
   }
 
   function illustrationURL(it) {
-    return it.src + '?v=5';
+    return it.src + '?v=6';
   }
 
   function illustrationCaption(it) {
@@ -126,7 +131,7 @@
     if (VOL_CACHE[volCode]) return Promise.resolve(VOL_CACHE[volCode]);
     return new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js?v=5';
+      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js?v=6';
       s.onload = function () {
         VOL_CACHE = window.SWHY_VOL || {};
         if (VOL_CACHE[volCode]) resolve(VOL_CACHE[volCode]);
@@ -255,7 +260,7 @@
 
   function renderToc() {
     var listEl = $('toc-list');
-    var q = state.searchQuery.trim().toLowerCase();
+    var q = state.searchQuery.trim().replace(/°\s*c/gi, '℃').toLowerCase();
     var items = [];
 
     if (state.searchScope === 'all') {
@@ -363,9 +368,9 @@
       return '<button class="ext-link" data-link-idx="' + i + '">' +
                '<div class="ext-link-top">' +
                  '<span class="ext-link-title">' + esc(lk.target_title) + '</span>' +
-                 '<span class="ext-link-meta">另见《' + esc(lk.target_vol_name) + '》 · 第 ' + location + ' · 关联「' + esc(lk.bridge_topic) + '」</span>' +
+                 '<span class="ext-link-meta">另见《' + esc(lk.target_vol_name) + '》 · 第 ' + location + ' · 关联「' + keepTemperatures(esc(lk.bridge_topic)) + '」</span>' +
                '</div>' +
-               '<div class="ext-link-reason">' + esc(lk.reason) + '</div>' +
+               '<div class="ext-link-reason">' + keepTemperatures(esc(lk.reason)) + '</div>' +
              '</button>';
     }).join('');
     var list = '<div class="ext-list">' + links + '</div>';
@@ -460,7 +465,7 @@
     if (useKids && art.kids_edition.fun_question) {
       html += '<section class="fun-question-card">' +
                 '<div class="fun-q-title">💡 亲子小思考</div>' +
-                '<p class="fun-q-text">' + esc(art.kids_edition.fun_question) + '</p>' +
+                '<p class="fun-q-text">' + keepTemperatures(esc(art.kids_edition.fun_question)) + '</p>' +
               '</section>';
     }
 
@@ -469,9 +474,9 @@
       var m = art.modern_science;
       html += '<section class="modern-card status-' + esc(m.status) + '">' +
                 '<h2 class="modern-eyebrow">当代知识更新</h2>' +
-                '<h3 class="modern-headline">' + esc(m.headline) + '</h3>' +
-                '<p class="modern-text">' + esc(m.update_text) + '</p>' +
-                '<div class="modern-milestone">参考学科 / 里程碑：' + esc(m.milestone) + '</div>' +
+                '<h3 class="modern-headline">' + keepTemperatures(esc(m.headline)) + '</h3>' +
+                '<p class="modern-text">' + keepTemperatures(esc(m.update_text)) + '</p>' +
+                '<div class="modern-milestone">参考学科 / 里程碑：' + keepTemperatures(esc(m.milestone)) + '</div>' +
               '</section>';
     }
 
