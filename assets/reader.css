@@ -696,6 +696,9 @@ rt {
   margin: 1em auto;
 }
 .illus-figure.illus-inline.illus-wide img { max-height: none; }
+.illus-figure img, #lightbox-img[data-version="ink"] {
+  filter: var(--scan-contrast);
+}
 .illus-figure img {
   max-width: 100%;
   /* Leave room for vertical sequences and their printed labels. */
@@ -709,9 +712,21 @@ html[data-theme="paper"] .illus-figure img,
 html[data-theme="white"] .illus-figure img {
   mix-blend-mode: multiply;
 }
-html[data-theme="dark"] .illus-figure img {
-  filter: invert(0.88) contrast(1.05);
+html[data-theme="dark"] .illus-figure img,
+html[data-theme="dark"] #lightbox-img[data-version="ink"] {
+  filter: var(--scan-contrast) invert(0.88) contrast(1.05);
   border-radius: 6px;
+}
+html[data-theme="dark"] #lightbox-img[data-version="redraw"] { filter: invert(.88); }
+.illus-compare {
+  color: var(--accent-ink);
+  font: 500 13px var(--font-ui);
+  background: transparent;
+  border: 0;
+  padding: 5px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .illus-caption {
   margin-top: 6px;
@@ -977,6 +992,43 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
 .lightbox-view { overflow: auto; overscroll-behavior: contain; }
 .lightbox-inner img { max-width: 100%; height: auto; display: block; margin: 0 auto; cursor: zoom-in; }
 .lightbox-inner img[aria-pressed="true"] { max-width: none; min-width: 150%; cursor: zoom-out; }
+.lightbox-inner.has-redraw .lightbox-view {
+  width: min(490px, calc(90vw - 36px));
+  height: min(680px, 68vh, calc(135vw - 54px));
+  height: min(680px, 68dvh, calc(135vw - 54px));
+}
+.lightbox-inner.has-redraw img[aria-pressed="false"] {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+#image-versions {
+  display: flex;
+  flex: none;
+  align-self: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 14px;
+}
+#image-versions button {
+  color: var(--ink-soft);
+  background: transparent;
+  font: 14px var(--font-ui);
+  border: none;
+  padding: 9px min(3vw, 15px);
+  white-space: nowrap;
+  cursor: pointer;
+}
+#image-versions button:focus-visible { outline-offset: -3px; }
+#image-versions button[aria-pressed="true"] {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+@media print {
+  .illus-compare { display: none; }
+}
 .lightbox-inner p { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-soft); }
 .lightbox-close { position: absolute; top: -12px; right: -12px; }
 

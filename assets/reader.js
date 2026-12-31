@@ -201,9 +201,9 @@
     return out;
   }
 
-  function illustrationURL(it) {
+  function illustrationURL(it, version) {
     var book = MANIFEST.offline && MANIFEST.offline[state.vol];
-    return it.src + '?v=' + (book ? book.rev : '6');
+    return (version === 'redraw' ? it.redraw : it.src) + '?v=' + (book ? book.rev : '6');
   }
 
   function illustrationCaption(it) {
@@ -220,8 +220,51 @@
       dimensions = ' width="' + width + '" height="' + height + '"';
     }
     return '<figure class="illus-figure' + (inline ? ' illus-inline' : '') + (wide ? ' illus-wide' : '') + '" data-illus-idx="' + index + '">' +
-      '<img src="' + esc(illustrationURL(it)) + '" alt="' + esc(it.caption || title) + '"' + dimensions + ' loading="lazy">' +
-      '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) + '</figcaption></figure>';
+      '<img src="' + esc(illustrationURL(it)) + '" alt="' + esc(it.caption || title) + '"' + dimensions + ' loading="lazy" tabindex="0" role="button" aria-haspopup="dialog">' +
+      '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) +
+      (it.redraw ? '<button type="button" class="illus-compare" aria-haspopup="dialog">看 AI 重绘</button>' : '') +
+      '</figcaption></figure>';
+  }
+
+  var imageTrigger;
+  function showIllustration(it, title, trigger, initial) {
+    var img = $('lightbox-img'), panel = $('lightbox-modal');
+    var buttons = $('image-versions').querySelectorAll('button');
+    imageTrigger = trigger;
+    function select(version) {
+      buttons.forEach(function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.version === version));
+      });
+      img.dataset.version = version;
+      img.alt = (version === 'redraw' ? 'AI 重绘 · ' : '') + (it.caption || title);
+      img.setAttribute('aria-pressed', 'false');
+      var url = illustrationURL(it, version);
+      if (img.getAttribute('src') !== url) img.src = url;
+      $('lightbox-view').scrollTop = $('lightbox-view').scrollLeft = 0;
+    }
+    img.onerror = function () {
+      if (img.dataset.version === 'redraw') {
+        select('ink');
+        toast('重绘图暂时不可用，已显示增强版。');
+      }
+    };
+    panel.querySelector('.lightbox-inner').classList.toggle('has-redraw', !!it.redraw);
+    $('lightbox-caption').textContent = illustrationCaption(it);
+    buttons.forEach(function (button) {
+      button.hidden = button.dataset.version === 'redraw' && !it.redraw;
+      button.onclick = function () { select(button.dataset.version); };
+    });
+    select(initial);
+    $('app').setAttribute('inert', '');
+    panel.classList.remove('hidden');
+    $('btn-lightbox-close').focus({ preventScroll: true });
+  }
+
+  function closeIllustration() {
+    $('lightbox-modal').classList.add('hidden');
+    $('app').removeAttribute('inert');
+    if (imageTrigger) imageTrigger.focus({ preventScroll: true });
+    imageTrigger = null;
   }
 
   // One request for concurrent navigations. Keep data, not script elements.
@@ -732,16 +775,18 @@
     });
 
     $('article-content').querySelectorAll('.illus-figure').forEach(function (fig) {
-      fig.onclick = function () {
+      var image = fig.querySelector('img');
+      image.onkeydown = function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          image.click();
+        }
+      };
+      fig.onclick = function (e) {
         var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
-        $('lightbox-img').alt = it.caption || art.title;
-        $('lightbox-img').setAttribute('aria-pressed', 'false');
-        $('lightbox-img').src = illustrationURL(it);
-        $('lightbox-caption').textContent = illustrationCaption(it);
-        $('lightbox-modal').classList.remove('hidden');
-        $('lightbox-view').scrollTop = 0;
-        $('lightbox-view').scrollLeft = 0;
+        var compare = e.target.closest('.illus-compare');
+        showIllustration(it, art.title, compare || image, compare ? 'redraw' : 'ink');
       };
     });
 
@@ -925,8 +970,8 @@
         this.click();
       }
     };
-    $('btn-lightbox-close').onclick = function () { $('lightbox-modal').classList.add('hidden'); };
-    $('lightbox-modal').onclick = function (e) { if (e.target === $('lightbox-modal')) $('lightbox-modal').classList.add('hidden'); };
+    $('btn-lightbox-close').onclick = closeIllustration;
+    $('lightbox-modal').onclick = function (e) { if (e.target === $('lightbox-modal')) closeIllustration(); };
 
     $('vol-select').onchange = function () {
       openVolume(this.value);
@@ -1051,6 +1096,7 @@
       if (modal) {
         if (e.key === 'Escape') {
           if (modal.id === 'shelf-modal') closeShelf();
+          else if (modal.id === 'lightbox-modal') closeIllustration();
           else modal.classList.add('hidden');
         }
         return;

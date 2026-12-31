@@ -1,9 +1,9 @@
 /* Public reader only. The exporter versions the shell independently of downloaded books. */
-const SHELL = 'swhy-shell-318e0f88032809dc';
-const HOME = 'index.html?build=318e0f88032809dc';
+const SHELL = 'swhy-shell-cb4461abb428c929';
+const HOME = 'index.html?build=cb4461abb428c929';
 const ROOT = self.registration.scope;
 const FILES = [
-  HOME, 'assets/reader.css?v=11', 'assets/reader.js?v=11', 'assets/library.js?v=10',
+  HOME, 'assets/reader.css?v=12', 'assets/reader.js?v=12', 'assets/library.js?v=10',
   'assets/printed-glyphs.woff?v=5', 'manifest.webmanifest',
   'assets/icon-180.png', 'assets/icon-192.png', 'assets/icon-512.png'
 ];
@@ -64,7 +64,7 @@ self.addEventListener('fetch', event => {
   const path = request.url.slice(ROOT.length).split('?')[0];
   if (request.mode === 'navigate' && (path === '' || path === 'index.html')) {
     event.respondWith(openReader(request));
-  } else if (/^(data\/reader|assets\/(illus|covers))\//.test(path)) {
+  } else if (/^(data\/reader|assets\/(illus|covers|redrawn))\//.test(path)) {
     event.respondWith(resource(request, true));
   } else if (FILES.includes(request.url.slice(ROOT.length))) {
     event.respondWith(resource(request, false));
