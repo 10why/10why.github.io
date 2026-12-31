@@ -2,6 +2,14 @@
  * 致敬 1980 纸书美学与原微博高清截图（松针绿 + 暖米纸感 + 精致注音排印）
  */
 
+/* Preserve rare printed characters even when the system font lacks them. */
+@font-face {
+  font-family: "Why Print Glyphs";
+  src: url("printed-glyphs.woff?v=5") format("woff");
+  font-display: swap;
+  unicode-range: U+3617, U+41F2, U+45B3, U+4C9F, U+9CC0, U+9CDA, U+29F7E, U+29F8C, U+2B689, U+2B699, U+2B6A5, U+2EB1C;
+}
+
 :root {
   --bg-canvas: #f4efe4;
   --bg-sheet: #fffdf8;
@@ -26,9 +34,9 @@
   --bookmark: #b9382c;
   --amber: #b45309;
   --shadow-sheet: 0 2px 14px rgba(56, 48, 30, 0.06);
-  --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
-  --font-kai: "Kaiti SC", "STKaiti", "KaiTi", "楷体", var(--font-serif);
-  --font-ui: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Why Print Glyphs", "Songti SC", "STSong", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  --font-kai: "Why Print Glyphs", "Kaiti SC", "STKaiti", "KaiTi", "KaiTi_GB2312", "楷体", var(--font-serif);
+  --font-ui: "Why Print Glyphs", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --body-size: 19px;
   --body-lh: 2.05;
   --ruby-lh: 2.7;
@@ -958,7 +966,8 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
   text-align: center;
 }
 .lightbox-view { overflow: auto; overscroll-behavior: contain; }
-.lightbox-inner img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.lightbox-inner img { max-width: 100%; height: auto; display: block; margin: 0 auto; cursor: zoom-in; }
+.lightbox-inner img[aria-pressed="true"] { max-width: none; min-width: 150%; cursor: zoom-out; }
 .lightbox-inner p { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-soft); }
 .lightbox-close { position: absolute; top: -12px; right: -12px; }
 
@@ -1132,4 +1141,14 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
     padding: 0 !important;
   }
   .modern-card, .fun-question-card { break-inside: avoid; }
+}
+
+/* Let large scanned figures use the whole reading column on narrow displays. */
+@media (max-width: 540px) {
+  .illus-figure.illus-inline {
+    float: none;
+    clear: both;
+    max-width: 100%;
+    margin: 1em auto;
+  }
 }

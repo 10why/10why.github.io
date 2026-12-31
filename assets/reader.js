@@ -10,7 +10,7 @@
   var VOL_CACHE = window.SWHY_VOL || {};
 
   var $ = function (id) { return document.getElementById(id); };
-  var HAN_RE = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
+  var HAN_RE = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff𫚥𩽾𩾌𮬜𫚙𫚉]/u;
 
   var STORAGE_PREFS = 'swhy1980_prefs_v1';
   var STORAGE_MARKS = 'swhy1980_bookmarks_v1';
@@ -97,8 +97,7 @@
     var syls = pyStr.split(' ');
     var idx = 0;
     var out = '';
-    for (var i = 0; i < text.length; i++) {
-      var ch = text.charAt(i);
+    for (var ch of text) {
       if (HAN_RE.test(ch)) {
         var py = idx < syls.length ? syls[idx++] : '';
         out += '<ruby>' + esc(ch) + '<rt>' + esc(py) + '</rt></ruby>';
@@ -109,13 +108,17 @@
     return out;
   }
 
+  function illustrationURL(it) {
+    return it.src + '?v=5';
+  }
+
   function illustrationCaption(it) {
     return '（原书第 ' + it.page + ' 页）';
   }
 
   function illustrationFigure(it, index, inline, title) {
     return '<figure class="illus-figure' + (inline ? ' illus-inline' : '') + (inline && it.display === 'wide' ? ' illus-wide' : '') + '" data-illus-idx="' + index + '">' +
-      '<img src="' + esc(it.src) + '" alt="' + esc(it.caption || title) + '" loading="lazy">' +
+      '<img src="' + esc(illustrationURL(it)) + '" alt="' + esc(it.caption || title) + '" loading="lazy">' +
       '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) + '</figcaption></figure>';
   }
 
@@ -123,7 +126,7 @@
     if (VOL_CACHE[volCode]) return Promise.resolve(VOL_CACHE[volCode]);
     return new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js?v=2';
+      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js?v=5';
       s.onload = function () {
         VOL_CACHE = window.SWHY_VOL || {};
         if (VOL_CACHE[volCode]) resolve(VOL_CACHE[volCode]);
@@ -501,10 +504,12 @@
         var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
         $('lightbox-img').alt = it.caption || art.title;
-        $('lightbox-img').src = it.src;
+        $('lightbox-img').setAttribute('aria-pressed', 'false');
+        $('lightbox-img').src = illustrationURL(it);
         $('lightbox-caption').textContent = illustrationCaption(it);
         $('lightbox-modal').classList.remove('hidden');
         $('lightbox-view').scrollTop = 0;
+        $('lightbox-view').scrollLeft = 0;
       };
     });
 
@@ -651,6 +656,15 @@
     $('btn-shelf-close').onclick = function () { $('shelf-modal').classList.add('hidden'); };
     $('shelf-modal').onclick = function (e) { if (e.target === $('shelf-modal')) $('shelf-modal').classList.add('hidden'); };
 
+    $('lightbox-img').onclick = function () {
+      this.setAttribute('aria-pressed', String(this.getAttribute('aria-pressed') !== 'true'));
+    };
+    $('lightbox-img').onkeydown = function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        this.click();
+      }
+    };
     $('btn-lightbox-close').onclick = function () { $('lightbox-modal').classList.add('hidden'); };
     $('lightbox-modal').onclick = function (e) { if (e.target === $('lightbox-modal')) $('lightbox-modal').classList.add('hidden'); };
 
