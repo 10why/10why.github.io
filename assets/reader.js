@@ -109,11 +109,18 @@
     return out;
   }
 
+  function illustrationCaption(it, fallback) {
+    var caption = it.caption || fallback;
+    var page = '第 ' + it.page + ' 页';
+    if (!caption) return '原书' + page + '插图';
+    if (caption.replace(/\s/g, '').includes('第' + it.page + '页')) return caption;
+    return caption + '（' + (fallback ? '1980 ' : '') + '原书' + page + '）';
+  }
+
   function illustrationFigure(it, index, inline, title) {
     return '<figure class="illus-figure' + (inline ? ' illus-inline' : '') + (inline && it.display === 'wide' ? ' illus-wide' : '') + '" data-illus-idx="' + index + '">' +
       '<img src="' + esc(it.src) + '" alt="' + esc(it.caption || title) + '" loading="lazy">' +
-      (it.caption ? '<figcaption class="illus-caption">' + esc(it.caption) + '（原书第 ' + it.page + ' 页）</figcaption>' :
-        '<figcaption class="illus-caption">原书第 ' + it.page + ' 页插图</figcaption>') + '</figure>';
+      '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) + '</figcaption></figure>';
   }
 
   function loadVolScript(volCode) {
@@ -524,7 +531,7 @@
         var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
         $('lightbox-img').src = it.src;
-        $('lightbox-caption').textContent = (it.caption || art.title) + '（1980 原书第 ' + it.page + ' 页）';
+        $('lightbox-caption').textContent = illustrationCaption(it, art.title);
         $('lightbox-modal').classList.remove('hidden');
       };
     });
