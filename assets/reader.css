@@ -54,6 +54,7 @@ html[data-theme="white"] {
 }
 
 html[data-theme="dark"] {
+  color-scheme: dark;
   --bg-canvas: #161816;
   --bg-sheet: #1e211e;
   --bg-sidebar: #191c19;
@@ -1005,8 +1006,12 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
 }
 
 /* Responsive */
+#btn-night, #btn-night .sun { display: none; }
+html[data-theme="dark"] #btn-night .moon { display: none; }
+html[data-theme="dark"] #btn-night .sun { display: block; }
 @media (max-width: 980px) {
   .hide-sm { display: none; }
+  #btn-night { display: inline-flex; }
   .sidebar {
     position: absolute;
     left: 0;
@@ -1047,6 +1052,13 @@ html[data-theme="dark"] .modern-card { border-color: var(--border); }
     scrollbar-width: thin;
   }
   .topbar-left > *, .topbar-right > * { flex-shrink: 0; }
+  .topbar-right .tool-btn, .seg-group { min-height: 36px; }
+  #btn-night { margin-inline-start: auto; }
+}
+@media (max-width: 360px) {
+  .topbar-right { gap: 5px; }
+  .topbar-right .tool-btn { padding-inline: 8px; }
+  .seg-btn { padding-inline: 7px; }
 }
 
 /* The toolbar control stays at the left on narrow screens, clear of the text. */

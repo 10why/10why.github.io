@@ -16,11 +16,6 @@
   var STORAGE_MARKS = 'swhy1980_bookmarks_v1';
   var STORAGE_READ = 'swhy1980_read_v1';
 
-  var NOTE_MODES = [
-    { id: 'layered', label: '注记:分层' },
-    { id: 'minimal', label: '注记:精简' },
-    { id: 'off', label: '纯正文' }
-  ];
   var THEMES = [
     { id: 'paper', label: '纸感' },
     { id: 'white', label: '纯白' },
@@ -32,12 +27,12 @@
     n: MANIFEST ? MANIFEST.default_article : 1,
     pinyin: false,
     size: 'md',
-    noteMode: 'layered',
     kids: false,
     tocOpen: window.innerWidth > 980,
     scanOpen: false,
     scanPage: 1,
     theme: 'paper',
+    dayTheme: 'paper',
     searchScope: 'vol',
     searchQuery: '',
     filter: 'all',
@@ -64,17 +59,18 @@
     if (!p) return;
     if (typeof p.pinyin === 'boolean') state.pinyin = p.pinyin;
     if (p.size) state.size = p.size;
-    if (p.noteMode) state.noteMode = p.noteMode;
     if (typeof p.kids === 'boolean') state.kids = p.kids;
-    if (p.theme) state.theme = p.theme;
+    if (THEMES.some(function (t) { return t.id === p.theme; })) state.theme = p.theme;
+    if (p.dayTheme === 'white') state.dayTheme = 'white';
+    if (state.theme !== 'dark') state.dayTheme = state.theme;
   }
   function savePrefs() {
     saveJson(STORAGE_PREFS, {
       pinyin: state.pinyin,
       size: state.size,
-      noteMode: state.noteMode,
       kids: state.kids,
-      theme: state.theme
+      theme: state.theme,
+      dayTheme: state.dayTheme
     });
   }
 
@@ -190,12 +186,6 @@
       b.classList.toggle('active', b.dataset.size === state.size);
     });
 
-    var nm = NOTE_MODES.find(function (m) { return m.id === state.noteMode; }) || NOTE_MODES[0];
-    var btnNotes = $('btn-notes');
-    btnNotes.textContent = nm.label;
-    btnNotes.classList.toggle('active', state.noteMode !== 'off');
-    btnNotes.setAttribute('aria-pressed', String(state.noteMode !== 'off'));
-
     var btnKids = $('btn-kids');
     btnKids.classList.toggle('kids-active', state.kids);
     btnKids.setAttribute('aria-pressed', String(state.kids));
@@ -212,6 +202,9 @@
 
     var th = THEMES.find(function (t) { return t.id === state.theme; }) || THEMES[0];
     $('btn-theme').textContent = th.label;
+    var nextMode = state.theme === 'dark' ? '日间' : '夜间';
+    $('btn-night').querySelector('span').textContent = nextMode;
+    $('btn-night').setAttribute('aria-label', '切换到' + nextMode + '模式');
 
     $('vol-select').value = state.vol;
 
@@ -362,7 +355,7 @@
   }
 
   function relatedReading(art) {
-    if (state.noteMode !== 'layered' || !art.cross_links || !art.cross_links.length) return '';
+    if (!art.cross_links || !art.cross_links.length) return '';
     var links = art.cross_links.map(function (lk, i) {
       var location = lk.target_n + ' 篇';
       return '<button class="ext-link" data-link-idx="' + i + '">' +
@@ -470,7 +463,7 @@
     }
 
     // Contemporary knowledge update
-    if (art.enriched && art.modern_science && state.noteMode !== 'off') {
+    if (art.enriched && art.modern_science) {
       var m = art.modern_science;
       html += '<section class="modern-card status-' + esc(m.status) + '">' +
                 '<h2 class="modern-eyebrow">当代知识更新</h2>' +
@@ -698,14 +691,6 @@
       };
     });
 
-    $('btn-notes').onclick = function () {
-      var i = NOTE_MODES.findIndex(function (m) { return m.id === state.noteMode; });
-      state.noteMode = NOTE_MODES[(i + 1) % NOTE_MODES.length].id;
-      savePrefs();
-      syncControlsUI();
-      if (VOL_CACHE[state.vol]) renderArticle(VOL_CACHE[state.vol]);
-    };
-
     $('btn-kids').onclick = function () {
       state.kids = !state.kids;
       savePrefs();
@@ -731,11 +716,20 @@
       if (VOL_CACHE[state.vol]) renderScanPane(VOL_CACHE[state.vol]);
     };
 
-    $('btn-theme').onclick = function () {
-      var i = THEMES.findIndex(function (t) { return t.id === state.theme; });
-      state.theme = THEMES[(i + 1) % THEMES.length].id;
+    function setTheme(theme) {
+      state.theme = theme;
+      if (theme !== 'dark') state.dayTheme = theme;
       savePrefs();
       syncControlsUI();
+    }
+
+    $('btn-night').onclick = function () {
+      setTheme(state.theme === 'dark' ? state.dayTheme : 'dark');
+    };
+
+    $('btn-theme').onclick = function () {
+      var i = THEMES.findIndex(function (t) { return t.id === state.theme; });
+      setTheme(THEMES[(i + 1) % THEMES.length].id);
     };
 
     $('btn-print').onclick = function () { window.print(); };
