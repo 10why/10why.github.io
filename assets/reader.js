@@ -29,7 +29,7 @@
 
   var state = {
     vol: MANIFEST ? MANIFEST.default_vol : '动物_1',
-    n: MANIFEST ? MANIFEST.default_article : 22,
+    n: MANIFEST ? MANIFEST.default_article : 1,
     pinyin: false,
     size: 'md',
     noteMode: 'layered',
@@ -120,7 +120,7 @@
     if (VOL_CACHE[volCode]) return Promise.resolve(VOL_CACHE[volCode]);
     return new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js';
+      s.src = 'data/vols/' + encodeURIComponent(volCode) + '.js?v=2';
       s.onload = function () {
         VOL_CACHE = window.SWHY_VOL || {};
         if (VOL_CACHE[volCode]) resolve(VOL_CACHE[volCode]);
@@ -161,7 +161,15 @@
 
     var ws = $('workspace');
     ws.classList.toggle('toc-closed', !state.tocOpen);
-    $('btn-toc').setAttribute('aria-pressed', String(state.tocOpen));
+    var toggle = $('btn-toc');
+    var sidebar = $('sidebar');
+    var action = state.tocOpen ? '收起' : '展开';
+    toggle.setAttribute('aria-expanded', String(state.tocOpen));
+    toggle.setAttribute('aria-label', action + '目录');
+    toggle.title = action + '目录 (T)';
+    toggle.querySelector('.panel-action').textContent = action;
+    if (!state.tocOpen && sidebar.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+    sidebar.inert = !state.tocOpen;
 
     var btnPy = $('btn-pinyin');
     btnPy.classList.toggle('active', state.pinyin);
@@ -175,6 +183,7 @@
     var btnNotes = $('btn-notes');
     btnNotes.textContent = nm.label;
     btnNotes.classList.toggle('active', state.noteMode !== 'off');
+    btnNotes.setAttribute('aria-pressed', String(state.noteMode !== 'off'));
 
     var btnKids = $('btn-kids');
     btnKids.classList.toggle('kids-active', state.kids);
@@ -211,7 +220,7 @@
     (MANIFEST.volumes || []).forEach(function (v) {
       var opt = document.createElement('option');
       opt.value = v.vol_code;
-      opt.textContent = v.vol_name + (v.enriched ? ' ★精编' : '（基础）');
+      opt.textContent = v.vol_name;
       sel.appendChild(opt);
     });
   }
@@ -246,19 +255,15 @@
     var q = state.searchQuery.trim().toLowerCase();
     var items = [];
 
-    if (state.searchScope === 'all' && q) {
+    if (state.searchScope === 'all') {
       items = SEARCH.filter(function (e) {
-        return (e.t + ' ' + e.c + ' ' + e.s + ' ' + e.b + ' ' + e.vn).toLowerCase().indexOf(q) !== -1;
-      }).slice(0, 200);
-      $('toc-count').textContent = '命中 ' + items.length + ' 篇（全套）';
-    } else if (state.searchScope === 'all' && !q) {
-      items = SEARCH.filter(function (e) {
+        if (q && (e.t + ' ' + e.c + ' ' + e.s + ' ' + e.b + ' ' + e.vn).toLowerCase().indexOf(q) === -1) return false;
         if (state.filter === 'kid') return e.lvl === '低龄友好';
         if (state.filter === 'revised') return e.ms === 'revised';
         if (state.filter === 'bookmark') return !!bookmarks[keyOf(e.v, e.n)];
         return true;
-      }).slice(0, 250);
-      $('toc-count').textContent = '全套显示 ' + items.length + ' / ' + SEARCH.length + ' 篇';
+      }).slice(0, q ? 200 : 250);
+      $('toc-count').textContent = q ? '命中 ' + items.length + ' 篇（全套）' : '全套显示 ' + items.length + ' / ' + SEARCH.length + ' 篇';
     } else {
       var cat = CATALOG[state.vol];
       var toc = (cat && cat.toc) || [];
@@ -279,14 +284,19 @@
         }
         return true;
       }).map(function (row) {
-        return { v: state.vol, vn: cat.vol_name, n: row[0], t: row[1], p: row[2], e: row[3], lvl: row[4], ms: row[5] };
+        return { v: state.vol, vn: cat.vol_name, n: row[0], t: row[1] };
       });
       $('toc-count').textContent = items.length + ' 篇';
     }
 
     listEl.innerHTML = '';
     if (!items.length) {
-      listEl.innerHTML = '<div style="padding:24px 16px;text-align:center;color:var(--ink-mute);font-size:13px;">没有匹配的篇目</div>';
+      var empty = document.createElement('div');
+      empty.className = 'toc-empty';
+      empty.textContent = state.filter === 'bookmark' && !q
+        ? '还没有书签。点击正文右上角的书签图标，就能把文章收在这里。'
+        : '没有匹配的篇目';
+      listEl.appendChild(empty);
       updateProgress();
       return;
     }
@@ -299,19 +309,16 @@
       btn.dataset.vol = it.v;
       btn.dataset.n = String(it.n);
 
-      var dots = '';
-      if (bookmarks[keyOf(it.v, it.n)]) dots += '<span class="dot-star" title="已收藏">★</span>';
-      if (it.ms === 'revised') dots += '<span class="dot-rev" title="当代认知有更新"></span>';
-      else if (readSet[keyOf(it.v, it.n)]) dots += '<span class="dot-read" title="已读"></span>';
-
+      if (isAct) btn.setAttribute('aria-current', 'true');
+      var marker = bookmarks[keyOf(it.v, it.n)]
+        ? '<svg class="bookmark-icon toc-bookmark" width="12" height="16" role="img" aria-label="已加书签"><use href="#bookmark-shape"/></svg>'
+        : '';
+      // The number belongs to the article, even in a filtered list.
       btn.innerHTML =
+        '<span class="toc-number">' + it.n + '.</span> ' +
         '<span class="toc-item-main">' + esc(it.t) +
-          (state.searchScope === 'all' ? '<span class="toc-item-sub">' + esc(it.vn) + ' · 第 ' + it.n + ' 篇</span>' : '') +
-        '</span>' +
-        '<span class="toc-item-right">' +
-          '<span class="toc-page">' + it.p + '</span>' +
-          (dots ? '<span class="toc-dot-row">' + dots + '</span>' : '') +
-        '</span>';
+          (state.searchScope === 'all' ? '<span class="toc-item-sub">' + esc(it.vn) + '</span>' : '') +
+        '</span>' + marker;
 
       btn.onclick = function () {
         navigateTo(it.v, it.n, false);
@@ -347,9 +354,25 @@
   }
 
   function statusMeta(st) {
-    if (st === 'revised') return { label: '认知更新 · 1980→今', cls: 'badge-revised', cardCls: 'status-revised' };
+    if (st === 'revised') return { label: '知识更新 · 1980→今', cls: 'badge-revised', cardCls: 'status-revised' };
     if (st === 'expanded') return { label: '前沿拓展 · 1980→今', cls: 'badge-expanded', cardCls: 'status-expanded' };
     return { label: '结论延续 · 1980→今', cls: 'badge-confirmed', cardCls: 'status-confirmed' };
+  }
+
+  function relatedReading(art) {
+    if (state.noteMode !== 'layered' || !art.cross_links || !art.cross_links.length) return '';
+    var links = art.cross_links.map(function (lk, i) {
+      var location = lk.target_n + ' 篇';
+      return '<button class="ext-link" data-link-idx="' + i + '">' +
+               '<div class="ext-link-top">' +
+                 '<span class="ext-link-title">' + esc(lk.target_title) + '</span>' +
+                 '<span class="ext-link-meta">另见《' + esc(lk.target_vol_name) + '》 · 第 ' + location + ' · 关联「' + esc(lk.bridge_topic) + '」</span>' +
+               '</div>' +
+               '<div class="ext-link-reason">' + esc(lk.reason) + '</div>' +
+             '</button>';
+    }).join('');
+    var list = '<div class="ext-list">' + links + '</div>';
+    return '<details class="related-reading"><summary>延伸阅读</summary>' + list + '</details>';
   }
 
   function renderArticle(volData) {
@@ -364,70 +387,17 @@
     updateHash();
 
     document.title = art.title + ' · ' + volData.vol_name + ' · 1980《十万个为什么》';
-    $('bar-title').textContent = art.title;
-    $('page-input').value = String(art.page);
-    $('page-total').textContent = '/ ' + volData.total_pages;
-    $('btn-prev').disabled = idx <= 0;
-    $('btn-next').disabled = idx >= arts.length - 1;
-
     var html = '';
-    var starred = !!bookmarks[keyOf(state.vol, art.n)];
+    $('btn-bookmark').disabled = false;
+    showBookmark(!!bookmarks[keyOf(state.vol, art.n)]);
 
-    // 1. Knowledge Guide Card (知识导读 + 核心概念 + 跨学科延伸阅读)
-    if (art.enriched && art.guide && state.noteMode !== 'off') {
-      var sm = art.modern_science ? statusMeta(art.modern_science.status) : null;
-      html += '<section class="guide-card">';
-      html += '<div class="guide-head">';
-      html += '<div class="guide-head-left">' +
-                '<span class="guide-label">知识导读</span>' +
-                '<span class="guide-sub">第 ' + art.n + ' 篇 · ' + esc(art.title) + '</span>' +
-              '</div>';
-      html += '<div class="guide-badges">' +
-                '<span class="badge badge-kid">' + esc(art.guide.reading_level || '低龄友好') + '</span>' +
-                (sm ? '<span class="badge ' + sm.cls + '">' + esc(sm.label.split(' · ')[0]) + '</span>' : '') +
-                '<button class="star-btn' + (starred ? ' starred' : '') + '" id="btn-bookmark" title="收藏本篇">' + (starred ? '★' : '☆') + '</button>' +
-              '</div>';
-      html += '</div>';
-
-      html += '<p class="guide-summary">' + esc(art.guide.summary) + '</p>';
-
-      if (art.guide.concepts && art.guide.concepts.length) {
-        html += '<div class="concept-row"><span class="concept-label">核心概念</span>';
-        art.guide.concepts.forEach(function (c) {
-          html += '<button class="concept-chip" data-concept="' + esc(c) + '">' + esc(c) + '</button>';
-        });
-        html += '</div>';
-      }
-
-      if (state.noteMode === 'layered' && art.cross_links && art.cross_links.length) {
-        html += '<div class="ext-section"><div class="ext-label">延伸阅读 · 跨学科关联</div><div class="ext-list">';
-        art.cross_links.forEach(function (lk, i) {
-          html += '<button class="ext-link" data-link-idx="' + i + '">' +
-                    '<div class="ext-link-top">' +
-                      '<span class="ext-link-title">' + esc(lk.target_title) + '</span>' +
-                      '<span class="ext-link-meta">另见《' + esc(lk.target_vol_name) + '》· 第 ' + lk.target_page + ' 页 · 关联「' + esc(lk.bridge_topic) + '」</span>' +
-                    '</div>' +
-                    '<div class="ext-link-reason">' + esc(lk.reason) + '</div>' +
-                  '</button>';
-        });
-        html += '</div></div>';
-      }
-      html += '</section>';
-    } else if (!art.enriched) {
-      html += '<div class="base-notice">' +
-                '<strong>基础电子版提示：</strong>《' + esc(volData.vol_name) + '》当前为 1980 扫描 OCR 基础电子版（支持逐字拼音、目录检索与原书 PDF 对照）。《动物（上）》全册 144 篇已完成 AI 精校、跨学科语义关联、当代科学进展与少儿版精编；其余 13 册可使用项目内置流水线一键扩展。' +
-              '</div>';
-    }
-
-    // 2. Article Heading
+    // Article Heading
     html += '<div class="art-header">';
     html += '<h1 class="art-title">' + renderRuby(art.title, art.title_py) + '</h1>';
-    html += '<div class="art-meta-line">1980 年第四版《' + esc(volData.vol_name) + '》· 第 ' + art.page + (art.end_page && art.end_page !== art.page ? '–' + art.end_page : '') + ' 页' +
-              (art.author ? ' · 作者：' + esc(art.author) : '') +
-              ' · 约 ' + art.char_count + ' 字</div>';
+    if (art.author) html += '<p class="art-byline">' + esc(art.author) + '</p>';
     html += '</div>';
 
-    // 3. Body Text: Kids Edition OR 1980 Original Edition
+    // Body Text: Kids Edition OR 1980 Original Edition
     var useKids = state.kids && art.kids_edition;
     var placedIllustrations = {};
     if (state.kids && !art.kids_edition) {
@@ -478,12 +448,9 @@
         addText(chars.length);
       });
       html += '</div>';
-      if (art.author) {
-        html += '<div class="author-sign">（' + esc(art.author) + '）</div>';
-      }
     }
 
-    // 4. Original 1980 Illustrations
+    // Original 1980 Illustrations
     if (art.illustrations && art.illustrations.some(function (_, i) { return !placedIllustrations[i]; })) {
       html += '<div class="illus-gallery">';
       art.illustrations.forEach(function (it, i) {
@@ -492,7 +459,7 @@
       html += '</div>';
     }
 
-    // 5. Kids Fun Question
+    // Kids Fun Question
     if (useKids && art.kids_edition.fun_question) {
       html += '<section class="fun-question-card">' +
                 '<div class="fun-q-title">💡 亲子小思考</div>' +
@@ -500,7 +467,7 @@
               '</section>';
     }
 
-    // 6. Modern Science Progress Card (当代科学进展 1980 → 今)
+    // Modern Science Progress Card (当代科学进展 1980 → 今)
     if (art.enriched && art.modern_science && state.noteMode !== 'off') {
       var m = art.modern_science;
       var sm2 = statusMeta(m.status);
@@ -515,7 +482,9 @@
               '</section>';
     }
 
-    // 7. Proofread Audit Trail
+    html += relatedReading(art);
+
+    // Proofread Audit Trail
     if (art.enriched && (art.proof_notes && art.proof_notes.length || art.raw_title !== art.title)) {
       var cnt = (art.proof_notes ? art.proof_notes.length : 0) + (art.raw_title !== art.title ? 1 : 0);
       html += '<details class="proof-details"><summary>精校记录：已修正 ' + cnt + ' 处扫描 OCR 误差（保留 1980 原书用字习惯）</summary><ul class="proof-list">';
@@ -531,18 +500,6 @@
     $('article-content').innerHTML = html;
 
     // Bind dynamic handlers inside article
-    var bmBtn = $('btn-bookmark');
-    if (bmBtn) {
-      bmBtn.onclick = function () {
-        var k = keyOf(state.vol, art.n);
-        if (bookmarks[k]) { delete bookmarks[k]; toast('已取消收藏'); }
-        else { bookmarks[k] = 1; toast('已加入书签收藏'); }
-        saveJson(STORAGE_MARKS, bookmarks);
-        renderArticle(volData);
-        renderToc();
-      };
-    }
-
     var swOrig = $('btn-switch-orig');
     if (swOrig) {
       swOrig.onclick = function () {
@@ -552,20 +509,6 @@
         renderArticle(volData);
       };
     }
-
-    $('article-content').querySelectorAll('.concept-chip').forEach(function (chip) {
-      chip.onclick = function () {
-        state.searchQuery = chip.dataset.concept || '';
-        state.searchScope = 'all';
-        $('search-input').value = state.searchQuery;
-        document.querySelectorAll('.scope-tab').forEach(function (t) {
-          t.classList.toggle('active', t.dataset.scope === 'all');
-        });
-        state.tocOpen = true;
-        syncControlsUI();
-        renderToc();
-      };
-    });
 
     $('article-content').querySelectorAll('.ext-link').forEach(function (el) {
       el.onclick = function () {
@@ -622,6 +565,13 @@
     var actEl = $('toc-list').querySelector('.toc-item.active');
     if (actEl) actEl.scrollIntoView({ block: 'nearest' });
     $('reader-scroll').scrollTop = 0;
+  }
+
+  function showBookmark(saved) {
+    var btn = $('btn-bookmark');
+    btn.setAttribute('aria-pressed', String(saved));
+    btn.title = saved ? '移除书签' : '添加书签';
+    btn.setAttribute('aria-label', btn.title);
   }
 
   function pad3(num) {
@@ -690,17 +640,30 @@
     }
     state.vol = volCode;
     state.n = articleN;
+    $('btn-bookmark').disabled = true;
+    $('sheet-footer').textContent = '';
     syncControlsUI();
     $('article-content').innerHTML = '<div class="loading-state">正在加载《' + esc((getVolMeta(volCode) || {}).vol_name || volCode) + '》…</div>';
     loadVolScript(volCode).then(function (volData) {
+      if (state.vol !== volCode) return;
       renderArticle(volData);
       syncControlsUI();
     }).catch(function (err) {
+      if (state.vol !== volCode) return;
       $('article-content').innerHTML = '<div class="loading-state">加载失败：' + esc(err.message) + '</div>';
     });
   }
 
   function bindGlobalEvents() {
+    $('btn-bookmark').onclick = function () {
+      var k = keyOf(state.vol, state.n);
+      if (bookmarks[k]) { delete bookmarks[k]; toast('已移除书签'); }
+      else { bookmarks[k] = 1; toast('已添加书签'); }
+      saveJson(STORAGE_MARKS, bookmarks);
+      showBookmark(!!bookmarks[k]);
+      renderToc();
+    };
+
     $('btn-shelf').onclick = function () {
       renderShelf();
       $('shelf-modal').classList.remove('hidden');
@@ -788,31 +751,6 @@
       }
     };
 
-    $('btn-prev').onclick = function () {
-      var vd = VOL_CACHE[state.vol];
-      if (!vd) return;
-      var i = vd.articles.findIndex(function (a) { return a.n === state.n; });
-      if (i > 0) navigateTo(state.vol, vd.articles[i - 1].n, false);
-    };
-    $('btn-next').onclick = function () {
-      var vd = VOL_CACHE[state.vol];
-      if (!vd) return;
-      var i = vd.articles.findIndex(function (a) { return a.n === state.n; });
-      if (i >= 0 && i < vd.articles.length - 1) navigateTo(state.vol, vd.articles[i + 1].n, false);
-    };
-
-    $('page-input').addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter') return;
-      var targetP = parseInt(this.value, 10);
-      var vd = VOL_CACHE[state.vol];
-      if (isNaN(targetP) || !vd) return;
-      var found = vd.articles.find(function (a) { return targetP >= a.page && targetP <= a.end_page; }) ||
-                  vd.articles.reduce(function (best, a) {
-                    return Math.abs(a.page - targetP) < Math.abs(best.page - targetP) ? a : best;
-                  }, vd.articles[0]);
-      if (found) navigateTo(state.vol, found.n, false);
-    });
-
     $('btn-return-prev').onclick = function () {
       var prev = state.historyStack.pop();
       if (prev) navigateTo(prev.vol, prev.n, true);
@@ -851,14 +789,21 @@
     });
 
     window.addEventListener('keydown', function (e) {
-      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA')) return;
-      if (e.key === 'Escape') {
-        $('shelf-modal').classList.add('hidden');
-        $('lightbox-modal').classList.add('hidden');
-      } else if (e.key === 'ArrowLeft') {
-        $('btn-prev').click();
-      } else if (e.key === 'ArrowRight') {
-        $('btn-next').click();
+      if (e.defaultPrevented || e.isComposing || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+      var modal = document.querySelector('.modal-backdrop:not(.hidden)');
+      if (modal) {
+        if (e.key === 'Escape') modal.classList.add('hidden');
+        return;
+      }
+      if (e.key === 't' || e.key === 'T' || (e.key === 'Escape' && state.tocOpen)) {
+        if (e.repeat) return;
+        e.preventDefault();
+        $('btn-toc').click();
+        $('btn-toc').focus({ preventScroll: true });
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        var link = $(e.key === 'ArrowLeft' ? 'foot-prev' : 'foot-next');
+        if (link) link.click();
       } else if (e.key === 'p' || e.key === 'P') {
         $('btn-pinyin').click();
       } else if (e.key === 'k' || e.key === 'K') {
@@ -886,8 +831,8 @@
       }
     }
     loadPrefs();
-    parseHash();
     populateVolSelect();
+    parseHash();
     bindGlobalEvents();
     syncControlsUI();
     navigateTo(state.vol, state.n, false);
