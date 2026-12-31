@@ -8,34 +8,34 @@
 <text x="324" y="137" font-size="30">×</text>
 <text x="457" y="137" font-size="32">2</text>
 <path d="M294 150L495 150" stroke-width="2" fill="none"/>
-<text x="382" y="190" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="382" y="190" font-size="32" font-weight="bold">1</text>
 <text x="431" y="190" font-size="32">.6250</text>
 <path d="M354 179H88V516" stroke-width="2.5" fill="none"/>
 <path d="M88 521l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="88" y="571" font-size="37" font-weight="bold">1</text>
+<text style="fill:#b52239" x="88" y="571" font-size="37" font-weight="bold">1</text>
 <text x="324" y="225" font-size="30">×</text>
 <text x="457" y="225" font-size="32">2</text>
 <path d="M294 238L495 238" stroke-width="2" fill="none"/>
-<text x="382" y="278" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="382" y="278" font-size="32" font-weight="bold">1</text>
 <text x="431" y="278" font-size="32">.2500</text>
 <path d="M354 267H132V516" stroke-width="2.5" fill="none"/>
 <path d="M132 521l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="132" y="571" font-size="37" font-weight="bold">1</text>
+<text style="fill:#b52239" x="132" y="571" font-size="37" font-weight="bold">1</text>
 <text x="324" y="313" font-size="30">×</text>
 <text x="457" y="313" font-size="32">2</text>
 <path d="M294 326L495 326" stroke-width="2" fill="none"/>
-<text x="382" y="366" font-size="32" font-weight="bold">0</text>
+<text style="fill:#135faa" x="382" y="366" font-size="32" font-weight="bold">0</text>
 <text x="431" y="366" font-size="32">.5000</text>
 <path d="M354 355H176V516" stroke-width="2.5" fill="none"/>
 <path d="M176 521l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="176" y="571" font-size="37" font-weight="bold">0</text>
+<text style="fill:#135faa" x="176" y="571" font-size="37" font-weight="bold">0</text>
 <text x="324" y="401" font-size="30">×</text>
 <text x="457" y="401" font-size="32">2</text>
 <path d="M294 414L495 414" stroke-width="2" fill="none"/>
-<text x="382" y="454" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="382" y="454" font-size="32" font-weight="bold">1</text>
 <text x="431" y="454" font-size="32">.0000</text>
 <path d="M354 443H220V516" stroke-width="2.5" fill="none"/>
 <path d="M220 521l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="220" y="571" font-size="37" font-weight="bold">1</text>
+<text style="fill:#b52239" x="220" y="571" font-size="37" font-weight="bold">1</text>
 <text x="291" y="634" font-size="32">∴  0.8125<tspan dy="7" font-size="22">10</tspan><tspan dy="-7">&#8203;</tspan> = 0.1101<tspan dy="7" font-size="22">2</tspan><tspan dy="-7">&#8203;</tspan></text>
 </svg>

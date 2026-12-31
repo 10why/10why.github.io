@@ -1,97 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="1220" viewBox="0 0 690 610">
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="1348" viewBox="0 0 690 674">
 <title>筛法找素数，1 至 100 中留下 25 个素数</title>
 <rect width="100%" height="100%" fill="white"/>
 <style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
 <path d="M15 15H675V595H15Z" stroke-width="3" fill="none"/>
 <text style="fill:#666" x="48" y="55" font-size="32">1</text><path d="M27 27L69 61" stroke-width="2.4" fill="none"/>
-<text x="114" y="55" font-size="32" font-weight="bold">2</text>
-<text x="180" y="55" font-size="32" font-weight="bold">3</text>
+<path d="M88 21h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="114" y="55" font-size="32" font-weight="bold">2</text>
+<path d="M154 21h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="55" font-size="32" font-weight="bold">3</text>
 <text style="fill:#666" x="246" y="55" font-size="32">4</text><path d="M225 27L267 61" stroke-width="2.4" fill="none"/>
-<text x="312" y="55" font-size="32" font-weight="bold">5</text>
+<path d="M286 21h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="312" y="55" font-size="32" font-weight="bold">5</text>
 <text style="fill:#666" x="378" y="55" font-size="32">6</text><path d="M357 27L399 61" stroke-width="2.4" fill="none"/>
-<text x="444" y="55" font-size="32" font-weight="bold">7</text>
+<path d="M418 21h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="55" font-size="32" font-weight="bold">7</text>
 <text style="fill:#666" x="510" y="55" font-size="32">8</text><path d="M489 27L531 61" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="576" y="55" font-size="32">9</text><path d="M555 27L597 61" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="642" y="55" font-size="32">10</text><path d="M621 27L663 61" stroke-width="2.4" fill="none"/>
-<text x="48" y="113" font-size="32" font-weight="bold">11</text>
+<path d="M22 79h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="48" y="113" font-size="32" font-weight="bold">11</text>
 <text style="fill:#666" x="114" y="113" font-size="32">12</text><path d="M93 85L135 119" stroke-width="2.4" fill="none"/>
-<text x="180" y="113" font-size="32" font-weight="bold">13</text>
+<path d="M154 79h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="113" font-size="32" font-weight="bold">13</text>
 <text style="fill:#666" x="246" y="113" font-size="32">14</text><path d="M225 85L267 119" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="113" font-size="32">15</text><path d="M291 85L333 119" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="113" font-size="32">16</text><path d="M357 85L399 119" stroke-width="2.4" fill="none"/>
-<text x="444" y="113" font-size="32" font-weight="bold">17</text>
+<path d="M418 79h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="113" font-size="32" font-weight="bold">17</text>
 <text style="fill:#666" x="510" y="113" font-size="32">18</text><path d="M489 85L531 119" stroke-width="2.4" fill="none"/>
-<text x="576" y="113" font-size="32" font-weight="bold">19</text>
+<path d="M550 79h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="576" y="113" font-size="32" font-weight="bold">19</text>
 <text style="fill:#666" x="642" y="113" font-size="32">20</text><path d="M621 85L663 119" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="48" y="171" font-size="32">21</text><path d="M27 143L69 177" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="114" y="171" font-size="32">22</text><path d="M93 143L135 177" stroke-width="2.4" fill="none"/>
-<text x="180" y="171" font-size="32" font-weight="bold">23</text>
+<path d="M154 137h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="171" font-size="32" font-weight="bold">23</text>
 <text style="fill:#666" x="246" y="171" font-size="32">24</text><path d="M225 143L267 177" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="171" font-size="32">25</text><path d="M291 143L333 177" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="171" font-size="32">26</text><path d="M357 143L399 177" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="444" y="171" font-size="32">27</text><path d="M423 143L465 177" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="510" y="171" font-size="32">28</text><path d="M489 143L531 177" stroke-width="2.4" fill="none"/>
-<text x="576" y="171" font-size="32" font-weight="bold">29</text>
+<path d="M550 137h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="576" y="171" font-size="32" font-weight="bold">29</text>
 <text style="fill:#666" x="642" y="171" font-size="32">30</text><path d="M621 143L663 177" stroke-width="2.4" fill="none"/>
-<text x="48" y="229" font-size="32" font-weight="bold">31</text>
+<path d="M22 195h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="48" y="229" font-size="32" font-weight="bold">31</text>
 <text style="fill:#666" x="114" y="229" font-size="32">32</text><path d="M93 201L135 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="180" y="229" font-size="32">33</text><path d="M159 201L201 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="246" y="229" font-size="32">34</text><path d="M225 201L267 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="229" font-size="32">35</text><path d="M291 201L333 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="229" font-size="32">36</text><path d="M357 201L399 235" stroke-width="2.4" fill="none"/>
-<text x="444" y="229" font-size="32" font-weight="bold">37</text>
+<path d="M418 195h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="229" font-size="32" font-weight="bold">37</text>
 <text style="fill:#666" x="510" y="229" font-size="32">38</text><path d="M489 201L531 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="576" y="229" font-size="32">39</text><path d="M555 201L597 235" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="642" y="229" font-size="32">40</text><path d="M621 201L663 235" stroke-width="2.4" fill="none"/>
-<text x="48" y="287" font-size="32" font-weight="bold">41</text>
+<path d="M22 253h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="48" y="287" font-size="32" font-weight="bold">41</text>
 <text style="fill:#666" x="114" y="287" font-size="32">42</text><path d="M93 259L135 293" stroke-width="2.4" fill="none"/>
-<text x="180" y="287" font-size="32" font-weight="bold">43</text>
+<path d="M154 253h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="287" font-size="32" font-weight="bold">43</text>
 <text style="fill:#666" x="246" y="287" font-size="32">44</text><path d="M225 259L267 293" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="287" font-size="32">45</text><path d="M291 259L333 293" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="287" font-size="32">46</text><path d="M357 259L399 293" stroke-width="2.4" fill="none"/>
-<text x="444" y="287" font-size="32" font-weight="bold">47</text>
+<path d="M418 253h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="287" font-size="32" font-weight="bold">47</text>
 <text style="fill:#666" x="510" y="287" font-size="32">48</text><path d="M489 259L531 293" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="576" y="287" font-size="32">49</text><path d="M555 259L597 293" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="642" y="287" font-size="32">50</text><path d="M621 259L663 293" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="48" y="345" font-size="32">51</text><path d="M27 317L69 351" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="114" y="345" font-size="32">52</text><path d="M93 317L135 351" stroke-width="2.4" fill="none"/>
-<text x="180" y="345" font-size="32" font-weight="bold">53</text>
+<path d="M154 311h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="345" font-size="32" font-weight="bold">53</text>
 <text style="fill:#666" x="246" y="345" font-size="32">54</text><path d="M225 317L267 351" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="345" font-size="32">55</text><path d="M291 317L333 351" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="345" font-size="32">56</text><path d="M357 317L399 351" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="444" y="345" font-size="32">57</text><path d="M423 317L465 351" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="510" y="345" font-size="32">58</text><path d="M489 317L531 351" stroke-width="2.4" fill="none"/>
-<text x="576" y="345" font-size="32" font-weight="bold">59</text>
+<path d="M550 311h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="576" y="345" font-size="32" font-weight="bold">59</text>
 <text style="fill:#666" x="642" y="345" font-size="32">60</text><path d="M621 317L663 351" stroke-width="2.4" fill="none"/>
-<text x="48" y="403" font-size="32" font-weight="bold">61</text>
+<path d="M22 369h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="48" y="403" font-size="32" font-weight="bold">61</text>
 <text style="fill:#666" x="114" y="403" font-size="32">62</text><path d="M93 375L135 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="180" y="403" font-size="32">63</text><path d="M159 375L201 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="246" y="403" font-size="32">64</text><path d="M225 375L267 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="403" font-size="32">65</text><path d="M291 375L333 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="403" font-size="32">66</text><path d="M357 375L399 409" stroke-width="2.4" fill="none"/>
-<text x="444" y="403" font-size="32" font-weight="bold">67</text>
+<path d="M418 369h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="403" font-size="32" font-weight="bold">67</text>
 <text style="fill:#666" x="510" y="403" font-size="32">68</text><path d="M489 375L531 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="576" y="403" font-size="32">69</text><path d="M555 375L597 409" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="642" y="403" font-size="32">70</text><path d="M621 375L663 409" stroke-width="2.4" fill="none"/>
-<text x="48" y="461" font-size="32" font-weight="bold">71</text>
+<path d="M22 427h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="48" y="461" font-size="32" font-weight="bold">71</text>
 <text style="fill:#666" x="114" y="461" font-size="32">72</text><path d="M93 433L135 467" stroke-width="2.4" fill="none"/>
-<text x="180" y="461" font-size="32" font-weight="bold">73</text>
+<path d="M154 427h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="461" font-size="32" font-weight="bold">73</text>
 <text style="fill:#666" x="246" y="461" font-size="32">74</text><path d="M225 433L267 467" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="461" font-size="32">75</text><path d="M291 433L333 467" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="461" font-size="32">76</text><path d="M357 433L399 467" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="444" y="461" font-size="32">77</text><path d="M423 433L465 467" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="510" y="461" font-size="32">78</text><path d="M489 433L531 467" stroke-width="2.4" fill="none"/>
-<text x="576" y="461" font-size="32" font-weight="bold">79</text>
+<path d="M550 427h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="576" y="461" font-size="32" font-weight="bold">79</text>
 <text style="fill:#666" x="642" y="461" font-size="32">80</text><path d="M621 433L663 467" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="48" y="519" font-size="32">81</text><path d="M27 491L69 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="114" y="519" font-size="32">82</text><path d="M93 491L135 525" stroke-width="2.4" fill="none"/>
-<text x="180" y="519" font-size="32" font-weight="bold">83</text>
+<path d="M154 485h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="180" y="519" font-size="32" font-weight="bold">83</text>
 <text style="fill:#666" x="246" y="519" font-size="32">84</text><path d="M225 491L267 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="519" font-size="32">85</text><path d="M291 491L333 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="519" font-size="32">86</text><path d="M357 491L399 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="444" y="519" font-size="32">87</text><path d="M423 491L465 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="510" y="519" font-size="32">88</text><path d="M489 491L531 525" stroke-width="2.4" fill="none"/>
-<text x="576" y="519" font-size="32" font-weight="bold">89</text>
+<path d="M550 485h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="576" y="519" font-size="32" font-weight="bold">89</text>
 <text style="fill:#666" x="642" y="519" font-size="32">90</text><path d="M621 491L663 525" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="48" y="577" font-size="32">91</text><path d="M27 549L69 583" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="114" y="577" font-size="32">92</text><path d="M93 549L135 583" stroke-width="2.4" fill="none"/>
@@ -99,8 +99,9 @@
 <text style="fill:#666" x="246" y="577" font-size="32">94</text><path d="M225 549L267 583" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="312" y="577" font-size="32">95</text><path d="M291 549L333 583" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="378" y="577" font-size="32">96</text><path d="M357 549L399 583" stroke-width="2.4" fill="none"/>
-<text x="444" y="577" font-size="32" font-weight="bold">97</text>
+<path d="M418 543h52v46h-52Z" stroke-width="0" fill="#cfeee1"/><text style="fill:#006e65" x="444" y="577" font-size="32" font-weight="bold">97</text>
 <text style="fill:#666" x="510" y="577" font-size="32">98</text><path d="M489 549L531 583" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="576" y="577" font-size="32">99</text><path d="M555 549L597 583" stroke-width="2.4" fill="none"/>
 <text style="fill:#666" x="642" y="577" font-size="32">100</text><path d="M621 549L663 583" stroke-width="2.4" fill="none"/>
+<text x="345" y="645" font-size="31" font-weight="bold">划去 1 和合数，留下 25 个素数</text>
 </svg>

@@ -7,69 +7,69 @@
 <text x="431" y="32" font-size="27">150 cm</text>
 <text x="66" y="104" font-size="27">第一法</text>
 <text x="948" y="104" font-size="29">共 120 根</text>
-<path d="M131 71h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M131 71h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="247" y="104" font-size="26">58 cm</text>
-<path d="M363 71h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M363 71h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="443" y="104" font-size="26">40 cm</text>
-<path d="M523 71h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M523 71h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="587" y="104" font-size="26">32 cm</text>
 <path d="M651 71H731v47H651Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="104" font-size="28">120 根</text>
 <path d="M23 149L1014 149" stroke-width="1.5" fill="none"/>
 <text x="66" y="298" font-size="27">第二法</text>
 <text x="948" y="298" font-size="29">共 115 根</text>
-<path d="M131 181h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M131 181h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="247" y="214" font-size="26">58 cm</text>
-<path d="M363 181h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M363 181h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="479" y="214" font-size="26">58 cm</text>
-<path d="M595 181h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M595 181h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="659" y="214" font-size="26">32 cm</text>
 <path d="M723 181H731v47H723Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="214" font-size="28">60 根</text>
-<path d="M131 265h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M131 265h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="211" y="298" font-size="26">40 cm</text>
-<path d="M291 265h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M291 265h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="371" y="298" font-size="26">40 cm</text>
-<path d="M451 265h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M451 265h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="531" y="298" font-size="26">40 cm</text>
 <path d="M611 265H731v47H611Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="298" font-size="28">40 根</text>
-<path d="M131 349h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M131 349h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="195" y="382" font-size="26">32 cm</text>
-<path d="M259 349h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M259 349h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="323" y="382" font-size="26">32 cm</text>
-<path d="M387 349h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M387 349h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="451" y="382" font-size="26">32 cm</text>
-<path d="M515 349h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M515 349h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="579" y="382" font-size="26">32 cm</text>
 <path d="M643 349H731v47H643Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="382" font-size="28">15 根</text>
 <path d="M23 427L1014 427" stroke-width="1.5" fill="none"/>
 <text x="66" y="576" font-size="27">第三法</text>
 <text x="948" y="576" font-size="29" font-weight="bold">共 108 根</text>
-<path d="M131 459h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M131 459h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="247" y="492" font-size="26">58 cm</text>
-<path d="M363 459h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M363 459h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="479" y="492" font-size="26">58 cm</text>
-<path d="M595 459h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M595 459h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="659" y="492" font-size="26">32 cm</text>
 <path d="M723 459H731v47H723Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="492" font-size="28">48 根</text>
-<path d="M131 543h232v47h-232Z" stroke-width="2" fill="none"/>
+<path d="M131 543h232v47h-232Z" stroke-width="2" fill="#dcefff"/>
 <text x="247" y="576" font-size="26">58 cm</text>
-<path d="M363 543h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M363 543h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="443" y="576" font-size="26">40 cm</text>
-<path d="M523 543h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M523 543h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="603" y="576" font-size="26">40 cm</text>
 <path d="M683 543H731v47H683Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="576" font-size="28">24 根</text>
-<path d="M131 627h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M131 627h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="211" y="660" font-size="26">40 cm</text>
-<path d="M291 627h160v47h-160Z" stroke-width="2" fill="none"/>
+<path d="M291 627h160v47h-160Z" stroke-width="2" fill="#ffe4ad"/>
 <text x="371" y="660" font-size="26">40 cm</text>
-<path d="M451 627h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M451 627h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="515" y="660" font-size="26">32 cm</text>
-<path d="M579 627h128v47h-128Z" stroke-width="2" fill="none"/>
+<path d="M579 627h128v47h-128Z" stroke-width="2" fill="#cfeee1"/>
 <text x="643" y="660" font-size="26">32 cm</text>
 <path d="M707 627H731v47H707Z" stroke-width="2" fill="url(#remains)"/>
 <text x="794" y="660" font-size="28">36 根</text>

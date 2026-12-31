@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1048" viewBox="0 0 648 524">
+<title>1006 乘 995 的速算分解，基准数为 1000</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="324" y="48" font-size="32" font-weight="bold">1006 × 995 = (1000 +6) × (1000 −5)</text>
+<path d="M146 126h265v126h-265Z" stroke-width="2.6" fill="white"/>
+<text x="278.5" y="199" font-size="28">1000 × 1000</text>
+<path d="M411 126h177v126h-177Z" stroke-width="2.6" fill="#ffe0df"/>
+<text x="499.5" y="199" font-size="28">1000 × (−5)</text>
+<path d="M146 252h265v84h-265Z" stroke-width="2.6" fill="#dcefff"/>
+<text x="278.5" y="304" font-size="28">(+6) × 1000</text>
+<path d="M411 252h177v84h-177Z" stroke-width="2.6" fill="#ffe0df"/>
+<text x="499.5" y="304" font-size="28" font-weight="bold">−30</text>
+<text x="278" y="107" font-size="30" font-weight="bold">1000</text>
+<text x="499" y="107" font-size="30" font-weight="bold">−5</text>
+<text x="83" y="199" font-size="30" font-weight="bold">1000</text>
+<text x="83" y="304" font-size="30" font-weight="bold">+6</text>
+<text x="324" y="388" font-size="32">1000 +6 −5 = 1001</text>
+<text x="324" y="447" font-size="36" font-weight="bold">1000 × 1001 −30 = 1000970</text>
+<text x="324" y="499" font-size="24">每格为行、列两数的积，格子大小未按比例</text>
+</svg>

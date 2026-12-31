@@ -226,23 +226,30 @@
     return !!it.redraw && it.redraw.endsWith('.svg');
   }
 
+  function colorPlate(it) {
+    return isDiagram(it) && it.redraw.indexOf('assets/redrawn/science-') === 0;
+  }
+
   function redrawLabel(it) {
     return isDiagram(it) ? '矢量图' : 'AI 重绘';
   }
 
   function illustrationFigure(it, index, inline, title) {
     var wide = inline && it.display === 'wide';
+    var vector = isDiagram(it) && it.vector_size;
     var dimensions = '';
-    if (it.width && it.height) {
+    if (vector) {
+      dimensions = ' class="inline-vector' + (colorPlate(it) ? ' color-plate' : '') + '" width="' + vector[0] + '" height="' + vector[1] + '"';
+    } else if (it.width && it.height) {
       // Respect the existing height limit without stretching tall figures.
       var height = wide ? it.height : Math.min(it.height, 920);
       var width = Math.round(it.width * height / it.height);
       dimensions = ' width="' + width + '" height="' + height + '"';
     }
     return '<figure class="illus-figure' + (inline ? ' illus-inline' : '') + (wide ? ' illus-wide' : '') + '" data-illus-idx="' + index + '">' +
-      '<img src="' + esc(illustrationURL(it)) + '" alt="' + esc(it.caption || title) + '"' + dimensions + ' loading="lazy" tabindex="0" role="button" aria-haspopup="dialog">' +
+      '<img src="' + esc(illustrationURL(it, vector ? 'redraw' : 'ink')) + '" alt="' + esc(it.caption || title) + '"' + dimensions + ' loading="lazy" tabindex="0" role="button" aria-haspopup="dialog">' +
       '<figcaption class="illus-caption">' + esc(illustrationCaption(it)) +
-      (it.redraw ? '<button type="button" class="illus-compare" aria-haspopup="dialog">' + (isDiagram(it) ? '看矢量图' : '看 AI 重绘') + '</button>' : '') +
+      (it.redraw ? '<button type="button" class="illus-compare" aria-haspopup="dialog">' + (vector ? '对照原图' : isDiagram(it) ? '看矢量图' : '看 AI 重绘') + '</button>' : '') +
       '</figcaption></figure>';
   }
 
@@ -255,6 +262,13 @@
     var index = Array.prototype.indexOf.call(figures, fig), it, preferred = initial;
     imageTrigger = trigger;
     ignoreTapUntil = 0;
+    var scanRatio;
+    function fitIllustration() {
+      var ratio = img.dataset.version === 'redraw' && isDiagram(it)
+        ? img.naturalHeight / img.naturalWidth : scanRatio;
+      inner.style.setProperty('--diagram-scale', String(ratio || scanRatio || 1));
+    }
+    img.onload = fitIllustration;
     function select(version) {
       buttons.forEach(function (button) {
         button.setAttribute('aria-pressed', String(button.dataset.version === version));
@@ -264,6 +278,7 @@
       img.setAttribute('aria-pressed', 'false');
       var url = illustrationURL(it, version);
       if (img.getAttribute('src') !== url) img.src = url;
+      if (img.complete) fitIllustration();
       view.scrollTop = view.scrollLeft = 0;
     }
     img.onerror = function () {
@@ -282,8 +297,9 @@
       it = art.illustrations[Number(figure.dataset.illusIdx)];
       inner.classList.toggle('has-redraw', !!it.redraw);
       inner.classList.toggle('has-diagram', isDiagram(it));
-      var ratio = it.height / it.width || scan.naturalHeight / scan.naturalWidth || 1;
-      inner.style.setProperty('--diagram-scale', String(ratio));
+      inner.classList.toggle('color-plate', colorPlate(it));
+      scanRatio = it.height / it.width || scan.naturalHeight / scan.naturalWidth || 1;
+      inner.style.setProperty('--diagram-scale', String(scanRatio));
       $('lightbox-caption').textContent = illustrationCaption(it);
       $('image-counter').textContent = count > 1 ? (index + 1) + ' / ' + count : '';
       prev.disabled = !index;
@@ -310,7 +326,7 @@
     $('app').removeAttribute('inert');
     if (imageTrigger) imageTrigger.focus({ preventScroll: true });
     imageTrigger = moveImage = swipe = null;
-    $('lightbox-img').onerror = $('image-prev').onclick = $('image-next').onclick = null;
+    $('lightbox-img').onload = $('lightbox-img').onerror = $('image-prev').onclick = $('image-next').onclick = null;
     $('image-versions').querySelectorAll('button').forEach(function (b) { b.onclick = null; });
   }
 
@@ -943,6 +959,17 @@
     var figures = $('article-content').querySelectorAll('.illus-figure');
     figures.forEach(function (fig) {
       var image = fig.querySelector('img');
+      var it = art.illustrations[Number(fig.dataset.illusIdx)];
+      if (image.classList.contains('inline-vector')) {
+        image.onerror = function () {
+          image.onerror = null;
+          image.classList.remove('inline-vector', 'color-plate');
+          image.removeAttribute('height');
+          image.removeAttribute('width');
+          image.src = illustrationURL(it);
+          fig.querySelector('.illus-compare').textContent = '看矢量图';
+        };
+      }
       image.onkeydown = function (e) {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
@@ -950,10 +977,10 @@
         }
       };
       fig.onclick = function (e) {
-        var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
         var compare = e.target.closest('.illus-compare');
-        showIllustration(art, figures, fig, compare || image, compare ? 'redraw' : 'ink');
+        var vector = image.classList.contains('inline-vector');
+        showIllustration(art, figures, fig, compare || image, vector !== !!compare ? 'redraw' : 'ink');
       };
     });
 
@@ -1177,7 +1204,7 @@
       var w = this.naturalWidth * scale, h = this.naturalHeight * scale;
       var x = event.detail ? .5 + (event.clientX - rect.left - rect.width / 2) / w : .5;
       var y = event.detail ? .5 + (event.clientY - rect.top - rect.height / 2) / h : .5;
-      this.style.setProperty('--diagram-zoom', Math.max(2 * w, this.naturalWidth * .32) + 'px');
+      this.style.setProperty('--diagram-zoom', Math.max(2 * w, view.clientWidth, this.naturalWidth * .32) + 'px');
       this.setAttribute('aria-pressed', 'true');
       view.scrollLeft = x * this.offsetWidth - view.clientWidth / 2;
       view.scrollTop = y * this.offsetHeight - view.clientHeight / 2;

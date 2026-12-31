@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1048" viewBox="0 0 640 524" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>夜晚的山风的近地面风向与高处的回流</title>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M16 16H624V392H16Z" fill="#dce7f6" stroke="none" stroke-width="3"/>
+<g transform="translate(320 85) "><path d="M4 -31A31 31 0 1 0 29 13Q-9 14 4 -31Z" fill="#ffdf84" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(320 0) scale(1 1)"><path d="M0 358Q82 361 150 299T304 128V392H0Z" fill="#b2d4aa" stroke="none" stroke-width="3"/><path d="M0 358Q82 361 150 299T304 128" fill="none" stroke="#192e40" stroke-width="3"/><path d="M160 375L190 348L213 349L288 257M74 380L138 357" fill="none" stroke="#00765a" stroke-width="2"/><path d="M218 145L92.793 272.035" fill="none" stroke="#125ca4" stroke-width="9"/><path d="M81 284l24.539 -9.51187l-15.3838 -15.1624Z" fill="#125ca4" stroke="#125ca4" stroke-width="1"/><path d="M78 108L191.134 79.7164" fill="none" stroke="#466075" stroke-width="4" stroke-dasharray="8 10"/><path d="M202 77l-17.2685 -3.10446l3.49251 13.9701Z" fill="#466075" stroke="#466075" stroke-width="1"/></g>
+<g transform="translate(320 0) scale(-1 1)"><path d="M0 358Q82 361 150 299T304 128V392H0Z" fill="#b2d4aa" stroke="none" stroke-width="3"/><path d="M0 358Q82 361 150 299T304 128" fill="none" stroke="#192e40" stroke-width="3"/><path d="M160 375L190 348L213 349L288 257M74 380L138 357" fill="none" stroke="#00765a" stroke-width="2"/><path d="M218 145L92.793 272.035" fill="none" stroke="#125ca4" stroke-width="9"/><path d="M81 284l24.539 -9.51187l-15.3838 -15.1624Z" fill="#125ca4" stroke="#125ca4" stroke-width="1"/><path d="M78 108L191.134 79.7164" fill="none" stroke="#466075" stroke-width="4" stroke-dasharray="8 10"/><path d="M202 77l-17.2685 -3.10446l3.49251 13.9701Z" fill="#466075" stroke="#466075" stroke-width="1"/></g>
+<path d="M276 392L320 358L344 358L347 392Z" fill="#99d8ef" stroke="#125ca4" stroke-width="2"/>
+<path d="M320 309L320 174.9" fill="none" stroke="#466075" stroke-width="5" stroke-dasharray="9 9"/><path d="M320 163l-7.65 17l15.3 0Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<text x="320" y="450" fill="#192e40" font-size="34" font-weight="650">夜晚的山风</text>
+<text x="320" y="500" fill="#125ca4" font-size="29" font-weight="600">冷空气沿山坡下沉</text>
+</svg>

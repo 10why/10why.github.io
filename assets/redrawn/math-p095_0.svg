@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 700 560">
+<title>红车和蓝车的发车时刻与候车区间，每格代表一分钟</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="350" y="47" font-size="32" font-weight="bold">两路电车都每隔 10 分钟一班</text>
+<path d="M68 81L304 81" stroke-width="2" fill="none"/>
+<path d="M130 116L92 81" stroke-width="3" fill="none"/>
+<path d="M161 116L123 81" stroke-width="3" fill="none"/>
+<path d="M77 179v-51q0 -12 12 -12h78q12 0 12 12v51Z" stroke-width="2.5" fill="#b52239"/>
+<path d="M84 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M115 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M146 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<circle cx="128" cy="178" r="12" fill="black"/>
+<circle cx="128" cy="178" r="5" fill="white"/>
+<path d="M198 179v-51q0 -12 12 -12h87q12 0 12 12v51Z" stroke-width="2.5" fill="#b52239"/>
+<path d="M205 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M236 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M267 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<circle cx="253.5" cy="178" r="12" fill="black"/>
+<circle cx="253.5" cy="178" r="5" fill="white"/>
+<path d="M179 122h19v52h-19Z" stroke-width="2" fill="#dee2e3"/>
+<path d="M184 125L184 171" stroke-width="1.6" fill="none"/>
+<path d="M189 125L189 171" stroke-width="1.6" fill="none"/>
+<path d="M194 125L194 171" stroke-width="1.6" fill="none"/>
+<circle cx="298" cy="165" r="5" fill="white"/>
+<path d="M382 81L618 81" stroke-width="2" fill="none"/>
+<path d="M444 116L406 81" stroke-width="3" fill="none"/>
+<path d="M475 116L437 81" stroke-width="3" fill="none"/>
+<path d="M391 179v-51q0 -12 12 -12h78q12 0 12 12v51Z" stroke-width="2.5" fill="#135faa"/>
+<path d="M398 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M429 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M460 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<circle cx="442" cy="178" r="12" fill="black"/>
+<circle cx="442" cy="178" r="5" fill="white"/>
+<path d="M512 179v-51q0 -12 12 -12h87q12 0 12 12v51Z" stroke-width="2.5" fill="#135faa"/>
+<path d="M519 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M550 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<path d="M581 124h25v25h-25Z" stroke-width="1.7" fill="white"/>
+<circle cx="567.5" cy="178" r="12" fill="black"/>
+<circle cx="567.5" cy="178" r="5" fill="white"/>
+<path d="M493 122h19v52h-19Z" stroke-width="2" fill="#dee2e3"/>
+<path d="M498 125L498 171" stroke-width="1.6" fill="none"/>
+<path d="M503 125L503 171" stroke-width="1.6" fill="none"/>
+<path d="M508 125L508 171" stroke-width="1.6" fill="none"/>
+<circle cx="612" cy="165" r="5" fill="white"/>
+<text style="fill:#b52239" x="193" y="234" font-size="32" font-weight="bold">红车  6:09</text>
+<text style="fill:#135faa" x="507" y="234" font-size="32" font-weight="bold">蓝车  6:10</text>
+<text x="350" y="302" font-size="29">这十分钟里到站，先等到哪辆车？</text>
+<path d="M55 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M114 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M173 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M232 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M291 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M350 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M409 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M468 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M527 346h59v66h-59Z" stroke-width="2.3" fill="#ffe0df"/>
+<path d="M586 346h59v66h-59Z" stroke-width="2.3" fill="#dcefff"/>
+<path d="M178 356h282v46h-282Z" stroke-width="0" fill="#ffe0df"/>
+<text style="fill:#b52239" x="320" y="390" font-size="31" font-weight="bold">红车先到 · 9 分钟</text>
+<text style="fill:#135faa" x="615" y="390" font-size="30" font-weight="bold">蓝</text>
+<path d="M55 412L55 430" stroke-width="2" fill="none"/>
+<text x="55" y="461" font-size="29">6:00</text>
+<path d="M586 412L559 430" stroke-width="2" fill="none"/>
+<text x="542" y="461" font-size="29">6:09</text>
+<path d="M645 412L653 430" stroke-width="2" fill="none"/>
+<text x="651" y="461" font-size="29">6:10</text>
+<text style="fill:#b52239" x="188" y="527" font-size="30" font-weight="bold">红车  9 / 10 = 90%</text>
+<text style="fill:#135faa" x="509" y="527" font-size="30" font-weight="bold">蓝车  1 / 10 = 10%</text>
+</svg>

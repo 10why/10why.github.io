@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1846" viewBox="0 0 640 923">
+<title>添线后，将线下的黑白颜色互换，所有共边区域颜色都不同</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="320" y="43" font-size="31" font-weight="bold">添一条直线，只交换线下的颜色</text>
+<g transform="translate(30 74)">
+<path d="M0 0L197 0L238.074 136.913L140 173.2L132.558 173.349L0 119Z" stroke-width="0" fill="white"/>
+<path d="M140 173.2L135.897 174.718L132.558 173.349Z" stroke-width="0" fill="#171717"/>
+<path d="M0 176L0 119L132.558 173.349Z" stroke-width="0" fill="#171717"/>
+<path d="M135.897 174.718L0 225L0 176L132.558 173.349Z" stroke-width="0" fill="white"/>
+<path d="M238.074 136.913L248.31 171.034L140 173.2Z" stroke-width="0" fill="#171717"/>
+<path d="M248.31 171.034L265.336 227.788L135.897 174.718L140 173.2Z" stroke-width="0" fill="white"/>
+<path d="M265.336 227.788L268.082 236.939L130.667 340L0 340L0 225L135.897 174.718Z" stroke-width="0" fill="#171717"/>
+<path d="M268.082 236.939L299 340L130.667 340Z" stroke-width="0" fill="white"/>
+<path d="M197 0L580 0L580 3L560.526 17.6053L238.074 136.913Z" stroke-width="0" fill="#171717"/>
+<path d="M580 3L580 10.4L560.526 17.6053Z" stroke-width="0" fill="white"/>
+<path d="M358.904 168.822L248.31 171.034L238.074 136.913L560.526 17.6053Z" stroke-width="0" fill="white"/>
+<path d="M580 10.4L580 164.4L358.904 168.822L560.526 17.6053Z" stroke-width="0" fill="#171717"/>
+<path d="M275 231.75L265.336 227.788L248.31 171.034L358.904 168.822Z" stroke-width="0" fill="#171717"/>
+<path d="M580 164.4L580 340L539.024 340L275 231.75L358.904 168.822Z" stroke-width="0" fill="white"/>
+<path d="M268.082 236.939L265.336 227.788L275 231.75Z" stroke-width="0" fill="white"/>
+<path d="M539.024 340L299 340L268.082 236.939L275 231.75Z" stroke-width="0" fill="#171717"/>
+<path d="M0 0h580v340h-580Z" stroke-width="3" fill="none"/>
+<path style="stroke:#dd5037" d="M0 255L580 255" stroke-width="6" stroke-dasharray="7 7" fill="none"/>
+</g>
+<path style="stroke:#b52239" d="M320 437L320 485" stroke-width="4" fill="none"/><path style="stroke:#b52239" d="M320 485l-5 -13l10 -0Z" stroke-width="1" fill="#b52239"/>
+<g transform="translate(30 504)">
+<path d="M0 0L197 0L238.074 136.913L140 173.2L132.558 173.349L0 119Z" stroke-width="0" fill="white"/>
+<path d="M140 173.2L135.897 174.718L132.558 173.349Z" stroke-width="0" fill="#171717"/>
+<path d="M0 176L0 119L132.558 173.349Z" stroke-width="0" fill="#171717"/>
+<path d="M135.897 174.718L0 225L0 176L132.558 173.349Z" stroke-width="0" fill="white"/>
+<path d="M238.074 136.913L248.31 171.034L140 173.2Z" stroke-width="0" fill="#171717"/>
+<path d="M248.31 171.034L265.336 227.788L135.897 174.718L140 173.2Z" stroke-width="0" fill="white"/>
+<path d="M265.336 227.788L268.082 236.939L244 255L0 255L0 225L135.897 174.718Z" stroke-width="0" fill="#171717"/>
+<path d="M244 255L130.667 340L0 340L0 255Z" stroke-width="0" fill="white"/>
+<path d="M268.082 236.939L273.5 255L244 255Z" stroke-width="0" fill="white"/>
+<path d="M273.5 255L299 340L130.667 340L244 255Z" stroke-width="0" fill="#171717"/>
+<path d="M197 0L580 0L580 3L560.526 17.6053L238.074 136.913Z" stroke-width="0" fill="#171717"/>
+<path d="M580 3L580 10.4L560.526 17.6053Z" stroke-width="0" fill="white"/>
+<path d="M358.904 168.822L248.31 171.034L238.074 136.913L560.526 17.6053Z" stroke-width="0" fill="white"/>
+<path d="M580 10.4L580 164.4L358.904 168.822L560.526 17.6053Z" stroke-width="0" fill="#171717"/>
+<path d="M275 231.75L265.336 227.788L248.31 171.034L358.904 168.822Z" stroke-width="0" fill="#171717"/>
+<path d="M580 164.4L580 255L331.707 255L275 231.75L358.904 168.822Z" stroke-width="0" fill="white"/>
+<path d="M580 255L580 340L539.024 340L331.707 255Z" stroke-width="0" fill="#171717"/>
+<path d="M268.082 236.939L265.336 227.788L275 231.75Z" stroke-width="0" fill="white"/>
+<path d="M273.5 255L268.082 236.939L275 231.75L331.707 255Z" stroke-width="0" fill="#171717"/>
+<path d="M539.024 340L299 340L273.5 255L331.707 255Z" stroke-width="0" fill="white"/>
+<path d="M0 0h580v340h-580Z" stroke-width="3" fill="none"/>
+</g>
+<text x="320" y="897" font-size="34" font-style="italic">n = k + 1</text>
+</svg>

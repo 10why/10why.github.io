@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1334" viewBox="0 0 590 667">
+<title>邮递员从邮局 O 出发，街道全长 14 里，四个奇点 A、C、E、G</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M107 498L107 358" stroke-width="4" fill="none"/>
+<text x="58" y="438" font-size="28">1 里</text>
+<path d="M107 358L107 78" stroke-width="4" fill="none"/>
+<text x="58" y="228" font-size="28">2 里</text>
+<path d="M107 78L293 78" stroke-width="4" fill="none"/>
+<text x="200" y="62" font-size="28">1 里</text>
+<path d="M293 78L479 78" stroke-width="4" fill="none"/>
+<text x="386" y="62" font-size="28">1 里</text>
+<path d="M479 78L479 358" stroke-width="4" fill="none"/>
+<text x="430" y="228" font-size="28">2 里</text>
+<path d="M479 358L479 498" stroke-width="4" fill="none"/>
+<text x="430" y="438" font-size="28">1 里</text>
+<path d="M479 498L107 498" stroke-width="4" fill="none"/>
+<text x="293" y="482" font-size="28">2 里</text>
+<path d="M107 358L293 358" stroke-width="4" fill="none"/>
+<text x="200" y="342" font-size="28">1 里</text>
+<path d="M293 358L479 358" stroke-width="4" fill="none"/>
+<text x="386" y="342" font-size="28">1 里</text>
+<path d="M293 78L293 358" stroke-width="4" fill="none"/>
+<text x="244" y="228" font-size="28">2 里</text>
+<circle style="stroke:#135faa" cx="107" cy="498" r="8" fill="#135faa"/>
+<text style="fill:#135faa" x="133" y="533" font-size="35" font-style="italic" font-weight="bold">O</text>
+<circle style="stroke:#b52239" cx="107" cy="358" r="8" fill="#b52239"/>
+<text style="fill:#b52239" x="133" y="393" font-size="35" font-style="italic" font-weight="bold">A</text>
+<circle style="stroke:#135faa" cx="107" cy="78" r="8" fill="#135faa"/>
+<text style="fill:#135faa" x="133" y="61" font-size="35" font-style="italic" font-weight="bold">B</text>
+<circle style="stroke:#b52239" cx="293" cy="78" r="8" fill="#b52239"/>
+<text style="fill:#b52239" x="319" y="61" font-size="35" font-style="italic" font-weight="bold">C</text>
+<circle style="stroke:#135faa" cx="479" cy="78" r="8" fill="#135faa"/>
+<text style="fill:#135faa" x="505" y="61" font-size="35" font-style="italic" font-weight="bold">D</text>
+<circle style="stroke:#b52239" cx="479" cy="358" r="8" fill="#b52239"/>
+<text style="fill:#b52239" x="505" y="393" font-size="35" font-style="italic" font-weight="bold">E</text>
+<circle style="stroke:#135faa" cx="479" cy="498" r="8" fill="#135faa"/>
+<text style="fill:#135faa" x="505" y="533" font-size="35" font-style="italic" font-weight="bold">F</text>
+<circle style="stroke:#b52239" cx="293" cy="358" r="8" fill="#b52239"/>
+<text style="fill:#b52239" x="268" y="393" font-size="35" font-style="italic" font-weight="bold">G</text>
+<text x="109" y="577" font-size="28">邮局</text>
+<text x="339" y="636" font-size="31" font-weight="bold">奇点为 A、C、E、G</text>
+</svg>

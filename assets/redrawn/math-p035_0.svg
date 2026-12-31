@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="592" viewBox="0 0 690 296">
+<title>整数排队，0 为第一号，依次为负一、正一、负二、正二等</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="345" y="45" font-size="31" font-weight="bold">绝对值相同，负数排在前面</text>
+<text x="53" y="106" font-size="25">1号</text>
+<path d="M53 119L53 143" stroke-width="2" fill="none"/>
+<circle cx="53" cy="178" r="32" fill="white"/>
+<text x="53" y="189" font-size="32" font-weight="bold">0</text>
+<text x="126" y="106" font-size="25">2号</text>
+<path d="M126 119L126 143" stroke-width="2" fill="none"/>
+<circle cx="126" cy="178" r="32" fill="#ffe0df"/>
+<text x="126" y="189" font-size="32" font-weight="bold">−1</text>
+<text x="199" y="106" font-size="25">3号</text>
+<path d="M199 119L199 143" stroke-width="2" fill="none"/>
+<circle cx="199" cy="178" r="32" fill="#dcefff"/>
+<text x="199" y="189" font-size="32" font-weight="bold">1</text>
+<text x="272" y="106" font-size="25">4号</text>
+<path d="M272 119L272 143" stroke-width="2" fill="none"/>
+<circle cx="272" cy="178" r="32" fill="#ffe0df"/>
+<text x="272" y="189" font-size="32" font-weight="bold">−2</text>
+<text x="345" y="106" font-size="25">5号</text>
+<path d="M345 119L345 143" stroke-width="2" fill="none"/>
+<circle cx="345" cy="178" r="32" fill="#dcefff"/>
+<text x="345" y="189" font-size="32" font-weight="bold">2</text>
+<text x="418" y="106" font-size="25">6号</text>
+<path d="M418 119L418 143" stroke-width="2" fill="none"/>
+<circle cx="418" cy="178" r="32" fill="#ffe0df"/>
+<text x="418" y="189" font-size="32" font-weight="bold">−3</text>
+<text x="491" y="106" font-size="25">7号</text>
+<path d="M491 119L491 143" stroke-width="2" fill="none"/>
+<circle cx="491" cy="178" r="32" fill="#dcefff"/>
+<text x="491" y="189" font-size="32" font-weight="bold">3</text>
+<text x="564" y="106" font-size="25">8号</text>
+<path d="M564 119L564 143" stroke-width="2" fill="none"/>
+<circle cx="564" cy="178" r="32" fill="#ffe0df"/>
+<text x="564" y="189" font-size="32" font-weight="bold">−4</text>
+<text x="637" y="106" font-size="25">9号</text>
+<path d="M637 119L637 143" stroke-width="2" fill="none"/>
+<circle cx="637" cy="178" r="32" fill="#dcefff"/>
+<text x="637" y="189" font-size="32" font-weight="bold">4</text>
+<text x="345" y="268" font-size="31">第 2n 号是 −n，第 2n + 1 号是 n</text>
+</svg>

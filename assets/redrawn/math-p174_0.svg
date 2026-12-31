@@ -3,9 +3,14 @@
 <rect width="100%" height="100%" fill="white"/>
 <style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
 <path d="M34 188L754 188" stroke-width="1.5" stroke-dasharray="7 7" fill="none"/>
-<path d="M446 40Q396 188 446 336Q496 188 446 40Z" stroke-width="3" fill="#f5f5f5"/>
+<path d="M446 40Q396 188 446 336Q496 188 446 40Z" stroke-width="3" fill="#dcefff"/>
 <path d="M446 49L446 328" stroke-width="1.5" stroke-dasharray="7 7" fill="none"/>
-<path d="M86 68H446L686 268M86 68L686 268" stroke-width="2.5" fill="none"/>
+<path style="stroke:#b52239" d="M86 68H446L686 268" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M86 68L686 268" stroke-width="3.6" fill="none"/>
+<path style="stroke:#b52239" d="M233 68L269 68" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M269 68l-13 5l0 -10Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#b52239" d="M512 123L548 153" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M548 153l-13.1878 -4.48129l6.40184 -7.68221Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#135faa" d="M302 140L338 152" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M338 152l-13.914 0.632456l3.16228 -9.48683Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M530 216L566 228" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M566 228l-13.914 0.632456l3.16228 -9.48683Z" stroke-width="1" fill="#135faa"/>
 <path d="M86 68V188M76 83L86 68L96 83M686 188V268M676 253L686 268L696 253" stroke-width="4" fill="none"/>
 <path d="M686 50L686 320" stroke-width="1.6" stroke-dasharray="7 7" fill="none"/>
 <text x="86" y="45" font-size="25">物</text>

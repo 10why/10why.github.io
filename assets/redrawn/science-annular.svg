@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="892" viewBox="0 0 640 446" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>日环食与日偏食的可见范围，大小和距离不按比例</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="44" fill="#192e40" font-size="32" font-weight="680">日环食与日偏食</text>
+<circle cx="75" cy="172" r="56" fill="#ffd467" stroke="#9a520c" stroke-width="3"/>
+<text x="75" y="182" fill="#192e40" font-size="28" font-weight="500">太阳</text>
+<path d="M315.98 161.423L447.832 123.77H525V220.23H447.832L315.98 182.577Z" fill="#bec9d8" stroke="none" stroke-width="3"/>
+<path d="M90.377 118.153L447.832 220.23" fill="none" stroke="#466075" stroke-width="2"/>
+<path d="M90.377 225.847L447.832 123.77" fill="none" stroke="#466075" stroke-width="2"/>
+<path d="M321.029 161.189L434.608 182.501H525V161.499H434.608L321.029 182.811Z" fill="#2b374e" stroke="none" stroke-width="3"/>
+<path d="M85.3279 227.039L434.608 161.499" fill="none" stroke="#466075" stroke-width="2"/>
+<path d="M85.3279 116.961L434.608 182.501" fill="none" stroke="#466075" stroke-width="2"/>
+<circle cx="525" cy="172" r="91" fill="#99d8ef" stroke="#125ca4" stroke-width="3"/>
+<text x="551" y="183" fill="#192e40" font-size="27" font-weight="650">地球</text>
+<circle cx="319" cy="172" r="11" fill="#2b374e" stroke="#192e40" stroke-width="3"/>
+<text x="319" y="93" fill="#192e40" font-size="27" font-weight="500">月球</text>
+<path d="M319 104V155" fill="none" stroke="#466075" stroke-width="2"/>
+<circle cx="434.608" cy="161.499" r="4" fill="#c02b31" stroke="none" stroke-width="3"/>
+<path d="M437.608 161.499l22 -5" fill="none" stroke="#c02b31" stroke-width="2"/>
+<text x="471.608" y="165.499" fill="#c02b31" font-size="25" font-weight="700">1</text>
+<circle cx="434.608" cy="182.501" r="4" fill="#c02b31" stroke="none" stroke-width="3"/>
+<path d="M437.608 182.501l22 5" fill="none" stroke="#c02b31" stroke-width="2"/>
+<text x="471.608" y="196.501" fill="#c02b31" font-size="25" font-weight="700">2</text>
+<circle cx="447.832" cy="123.77" r="4" fill="#c02b31" stroke="none" stroke-width="3"/>
+<path d="M450.832 123.77l22 -10" fill="none" stroke="#c02b31" stroke-width="2"/>
+<text x="484.832" y="122.77" fill="#c02b31" font-size="25" font-weight="700">3</text>
+<circle cx="447.832" cy="220.23" r="4" fill="#c02b31" stroke="none" stroke-width="3"/>
+<path d="M450.832 220.23l22 10" fill="none" stroke="#c02b31" stroke-width="2"/>
+<text x="484.832" y="239.23" fill="#c02b31" font-size="25" font-weight="700">4</text>
+<text x="320" y="321" fill="#192e40" font-size="30" font-weight="650">1～2 之间看到日环食</text>
+<text x="320" y="370" fill="#192e40" font-size="28" font-weight="500">3～1 和 2～4 之间看到日偏食</text>
+<text x="320" y="418" fill="#466075" font-size="27" font-weight="500">月球本影未到地面就已收尖</text>
+</svg>

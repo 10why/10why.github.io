@@ -3,14 +3,14 @@
 <rect width="100%" height="100%" fill="white"/>
 <style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
 <path d="M90 61L42 361L442 361L250 61Z" stroke-width="4" fill="none"/>
-<path d="M170 61L242 361" stroke-width="2.5" fill="none"/>
+<path style="stroke:#135faa" d="M170 61L242 361" stroke-width="4" fill="none"/>
 <path d="M42 361L250 61" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
 <path d="M42 361L170 61" stroke-width="2.5" fill="none"/>
 <path d="M250 61L242 361" stroke-width="2.5" fill="none"/>
-<path d="M127.333 161L244.667 261" stroke-width="3" fill="none"/>
+<path style="stroke:#b52239" d="M127.333 161L244.667 261" stroke-width="4" fill="none"/>
 <circle cx="127.333" cy="161" r="3" fill="black"/>
 <circle cx="244.667" cy="261" r="3" fill="black"/>
-<circle cx="211.143" cy="232.429" r="3.5" fill="black"/>
+<circle cx="211.143" cy="232.429" r="5" fill="white"/>
 <text x="84" y="43" font-size="29" font-style="italic">A</text>
 <text x="33" y="400" font-size="29" font-style="italic">B</text>
 <text x="451" y="400" font-size="29" font-style="italic">C</text>

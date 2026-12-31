@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="944" viewBox="0 0 640 472" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>地壳、地幔、地核，地幔与地核的分界在地下约 2900 千米</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="51" fill="#192e40" font-size="34" font-weight="650">从地表到地心</text>
+<path d="M46 383A274 274 0 0 1 594 383Z" fill="#00765a" stroke="#192e40" stroke-width="3"/>
+<path d="M58 383A262 262 0 0 1 582 383Z" fill="#ffd196" stroke="#192e40" stroke-width="3"/>
+<path d="M170 383A150 150 0 0 1 470 383Z" fill="#df764a" stroke="#192e40" stroke-width="3"/>
+<path d="M320 109V233M310 110H330M310 232H330" fill="none" stroke="#192e40" stroke-width="3"/>
+<text x="207" y="213" fill="#192e40" font-size="32" font-weight="650">地幔</text>
+<text x="320" y="332" fill="#192e40" font-size="35" font-weight="650">地核</text>
+<text x="498" y="122" fill="#00765a" font-size="29" font-weight="650">地壳</text>
+<path d="M461 117H399L386 123" fill="none" stroke="#00765a" stroke-width="3"/>
+<text x="407" y="216" fill="#192e40" font-size="24" font-weight="500">约 2900 千米</text>
+<text x="320" y="444" fill="#466075" font-size="25" font-weight="500">为便于辨认，图中地壳已加厚</text>
+</svg>

@@ -6,36 +6,36 @@
 <text x="40" y="49" font-size="29">2</text>
 <text x="104" y="49" font-size="32">23</text>
 <text x="212" y="49" font-size="29">− 22 =</text>
-<text x="283" y="49" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="283" y="49" font-size="32" font-weight="bold">1</text>
 <path d="M311 39H530V310" stroke-width="2.5" fill="none"/>
 <path d="M530 315l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="530" y="359" font-size="38" font-weight="bold">1</text>
+<text style="fill:#b52239" x="530" y="359" font-size="38" font-weight="bold">1</text>
 <path d="M62 74v40h84" stroke-width="2.5" fill="none"/>
 <text x="40" y="103" font-size="29">2</text>
 <text x="104" y="103" font-size="32">11</text>
 <text x="212" y="103" font-size="29">− 10 =</text>
-<text x="283" y="103" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="283" y="103" font-size="32" font-weight="bold">1</text>
 <path d="M311 93H488V310" stroke-width="2.5" fill="none"/>
 <path d="M488 315l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="488" y="359" font-size="38" font-weight="bold">1</text>
+<text style="fill:#b52239" x="488" y="359" font-size="38" font-weight="bold">1</text>
 <path d="M62 128v40h84" stroke-width="2.5" fill="none"/>
 <text x="40" y="157" font-size="29">2</text>
 <text x="104" y="157" font-size="32">5</text>
 <text x="212" y="157" font-size="29">− 4 =</text>
-<text x="283" y="157" font-size="32" font-weight="bold">1</text>
+<text style="fill:#b52239" x="283" y="157" font-size="32" font-weight="bold">1</text>
 <path d="M311 147H446V310" stroke-width="2.5" fill="none"/>
 <path d="M446 315l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="446" y="359" font-size="38" font-weight="bold">1</text>
+<text style="fill:#b52239" x="446" y="359" font-size="38" font-weight="bold">1</text>
 <path d="M62 182v40h84" stroke-width="2.5" fill="none"/>
 <text x="40" y="211" font-size="29">2</text>
 <text x="104" y="211" font-size="32">2</text>
 <text x="212" y="211" font-size="29">− 2 =</text>
-<text x="283" y="211" font-size="32" font-weight="bold">0</text>
+<text style="fill:#135faa" x="283" y="211" font-size="32" font-weight="bold">0</text>
 <path d="M311 201H404V310" stroke-width="2.5" fill="none"/>
 <path d="M404 315l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="404" y="359" font-size="38" font-weight="bold">0</text>
-<text x="104" y="265" font-size="32" font-weight="bold">1</text>
+<text style="fill:#135faa" x="404" y="359" font-size="38" font-weight="bold">0</text>
+<text style="fill:#b52239" x="104" y="265" font-size="32" font-weight="bold">1</text>
 <path d="M135 255H362V310" stroke-width="2.5" fill="none"/>
 <path d="M362 315l-6 -14h12Z" stroke-width="1" fill="black"/>
-<text x="362" y="359" font-size="38" font-weight="bold">1</text>
+<text style="fill:#b52239" x="362" y="359" font-size="38" font-weight="bold">1</text>
 </svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1740" viewBox="0 0 640 870" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>北斗七星指向北极星，仙后座在另一边，星座方向随季节和时刻而变</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="158" fill="#125ca4" font-size="32" font-weight="650">北斗七星</text>
+<path d="M87 177L55 110L137 57L206 106L87 177M206 106L279 96L357 78L425 51" fill="none" stroke="#125ca4" stroke-width="3"/>
+<path d="M277 167L247 512V797" fill="none" stroke="#466075" stroke-width="2" stroke-dasharray="6 10"/>
+<path d="M87 177L241.871 501.262" fill="none" stroke="#c02b31" stroke-width="4" stroke-dasharray="10 10"/><path d="M247 512l-0.423571 -18.6371l-13.8061 6.59398Z" fill="#c02b31" stroke="#c02b31" stroke-width="1"/>
+<text x="444" y="297" fill="#192e40" font-size="29" font-weight="650">从天璇指向天枢</text>
+<text x="444" y="344" fill="#c02b31" font-size="29" font-weight="650">再延长约 5 倍</text>
+<path d="M71 677L149 731L202 681L247 797L337 689" fill="none" stroke="#125ca4" stroke-width="3"/>
+<text x="488" y="785" fill="#125ca4" font-size="32" font-weight="650">仙后座</text>
+<path d="M111 248l16 -8" fill="none" stroke="#c02b31" stroke-width="3"/>
+<path d="M143 315l16 -8" fill="none" stroke="#c02b31" stroke-width="3"/>
+<path d="M175 382l16 -8" fill="none" stroke="#c02b31" stroke-width="3"/>
+<path d="M207 449l16 -8" fill="none" stroke="#c02b31" stroke-width="3"/>
+<circle cx="87" cy="177" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="54" y="220" fill="#192e40" font-size="26" font-weight="500">天枢</text>
+<circle cx="55" cy="110" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="48" y="78" fill="#192e40" font-size="26" font-weight="500">天璇</text>
+<circle cx="137" cy="57" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="137" y="31" fill="#192e40" font-size="26" font-weight="500">天玑</text>
+<circle cx="206" cy="106" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="206" y="152" fill="#192e40" font-size="26" font-weight="500">天权</text>
+<circle cx="279" cy="96" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="291" y="141" fill="#192e40" font-size="26" font-weight="500">玉衡</text>
+<circle cx="357" cy="78" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="365" y="122" fill="#192e40" font-size="26" font-weight="500">开阳</text>
+<circle cx="425" cy="51" r="9" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="483" y="60" fill="#192e40" font-size="26" font-weight="500">摇光</text>
+<circle cx="71" cy="677" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="71" y="641" fill="#192e40" font-size="25" font-weight="500">阁道二</text>
+<circle cx="149" cy="731" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="114" y="780" fill="#192e40" font-size="25" font-weight="500">阁道三</text>
+<circle cx="202" cy="681" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="193" y="652" fill="#192e40" font-size="25" font-weight="500">策</text>
+<circle cx="247" cy="797" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="251" y="844" fill="#192e40" font-size="25" font-weight="500">王良四</text>
+<circle cx="337" cy="689" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="417" y="686" fill="#192e40" font-size="25" font-weight="500">王良一</text>
+<circle cx="247" cy="732" r="8" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<text x="334" y="764" fill="#192e40" font-size="25" font-weight="500">王良二</text>
+<path d="M247 482L253 505L277 512L253 519L247 542L241 519L217 512L241 505Z" fill="#ffd467" stroke="#9a520c" stroke-width="3"/>
+<text x="364" y="523" fill="#9a520c" font-size="34" font-weight="700">北极星</text>
+</svg>

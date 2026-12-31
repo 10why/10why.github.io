@@ -63,10 +63,10 @@
 <text x="447" y="255" font-size="23">4</text>
 <path d="M420 196L430 196" stroke-width="2" fill="none"/>
 <text x="447" y="203" font-size="23">5</text>
-<path d="M82.2501 261L645.167 326" stroke-width="2.4" fill="none"/>
-<circle cx="82.2501" cy="261" r="5" fill="black"/>
-<circle cx="645.167" cy="326" r="5" fill="black"/>
-<circle cx="420" cy="300" r="5" fill="black"/>
+<path style="stroke:#b52239" d="M82.2501 261L645.167 326" stroke-width="4" fill="none"/>
+<circle style="stroke:#b52239" cx="82.2501" cy="261" r="5" fill="#b52239"/>
+<circle style="stroke:#b52239" cx="645.167" cy="326" r="5" fill="#b52239"/>
+<circle style="stroke:#b52239" cx="420" cy="300" r="7" fill="#b52239"/>
 <text x="82.2501" y="242" font-size="26" font-weight="bold">7.5</text>
 <text x="645.167" y="307" font-size="26" font-weight="bold">5</text>
 <path d="M285 155V60H360M480 60H555V155M285 128H360M480 128H555" stroke-width="3" fill="none"/>

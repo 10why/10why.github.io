@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="780" viewBox="0 0 640 390" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>两面同样大小的旗帜，左侧按原书配比，右侧三条色带等宽</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="168" y="49" fill="#192e40" font-size="30" font-weight="600">书中的比例</text>
+<path d="M24 76h86.4v192H24Z" fill="#002654" stroke="none" stroke-width="3"/>
+<text x="67.2" y="311" fill="#192e40" font-size="28" font-weight="500">蓝</text>
+<path d="M110.4 76h95.04v192H110.4Z" fill="white" stroke="none" stroke-width="3"/>
+<text x="157.92" y="311" fill="#192e40" font-size="28" font-weight="500">白</text>
+<path d="M205.44 76h106.56v192H205.44Z" fill="#ce1126" stroke="none" stroke-width="3"/>
+<text x="258.72" y="311" fill="#192e40" font-size="28" font-weight="500">红</text>
+<path d="M24 76h288v192h-288Z" fill="none" stroke="#192e40" stroke-width="2"/>
+<text x="472" y="49" fill="#192e40" font-size="30" font-weight="600">等宽的三色带</text>
+<path d="M328 76h96v192H328Z" fill="#002654" stroke="none" stroke-width="3"/>
+<text x="376" y="311" fill="#192e40" font-size="28" font-weight="500">蓝</text>
+<path d="M424 76h96v192H424Z" fill="white" stroke="none" stroke-width="3"/>
+<text x="472" y="311" fill="#192e40" font-size="28" font-weight="500">白</text>
+<path d="M520 76h96v192H520Z" fill="#ce1126" stroke="none" stroke-width="3"/>
+<text x="568" y="311" fill="#192e40" font-size="28" font-weight="500">红</text>
+<path d="M328 76h288v192h-288Z" fill="none" stroke="#192e40" stroke-width="2"/>
+<text x="168" y="361" fill="#125ca4" font-size="31" font-weight="650">30 ∶ 33 ∶ 37</text>
+<text x="472" y="361" fill="#125ca4" font-size="31" font-weight="650">1 ∶ 1 ∶ 1</text>
+</svg>

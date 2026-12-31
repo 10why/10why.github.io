@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1076" viewBox="0 0 640 538" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>暖气片加热窗边的空气，暖空气上升，较冷的空气从下方补充</title>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M30 197L320 38L610 197" fill="none" stroke="#192e40" stroke-width="10"/>
+<path d="M80 171L320 45L560 171V459H80Z" fill="#edf6fd" stroke="#192e40" stroke-width="3"/>
+<path d="M56 202H110V318H56Z" fill="#99d8ef" stroke="#192e40" stroke-width="3"/>
+<path d="M56 257H110M83 202V318" fill="none" stroke="#192e40" stroke-width="3"/>
+<path d="M420 381H521V395H420ZM433 395V458H445V395M499 395V458H511V395" fill="#d4ab7a" stroke="#192e40" stroke-width="3"/>
+<path d="M476 378L449 362L439 368L466 381" fill="white" stroke="#192e40" stroke-width="3"/>
+<path d="M105 352h15v78h-15Z" fill="#edaf76" stroke="#192e40" stroke-width="3"/>
+<path d="M127 352h15v78h-15Z" fill="#edaf76" stroke="#192e40" stroke-width="3"/>
+<path d="M149 352h15v78h-15Z" fill="#edaf76" stroke="#192e40" stroke-width="3"/>
+<path d="M171 352h15v78h-15Z" fill="#edaf76" stroke="#192e40" stroke-width="3"/>
+<path d="M193 352h15v78h-15Z" fill="#edaf76" stroke="#192e40" stroke-width="3"/>
+<path d="M115 433v25M196 433v25" fill="none" stroke="#192e40" stroke-width="4"/>
+<text x="302" y="136" fill="#c02b31" font-size="30" font-weight="650">暖空气上升</text>
+<path d="M163 324L163 216.4" fill="none" stroke="#c02b31" stroke-width="8"/><path d="M163 201l-9.9 22l19.8 0Z" fill="#c02b31" stroke="#c02b31" stroke-width="1"/>
+<path d="M196 181L425.6 181" fill="none" stroke="#c02b31" stroke-width="8"/><path d="M441 181l-22 -9.9l-0 19.8Z" fill="#c02b31" stroke="#c02b31" stroke-width="1"/>
+<path d="M469 204L469 311.6" fill="none" stroke="#125ca4" stroke-width="8"/><path d="M469 327l9.9 -22l-19.8 0Z" fill="#125ca4" stroke="#125ca4" stroke-width="1"/>
+<path d="M405 401L260.4 401" fill="none" stroke="#125ca4" stroke-width="8"/><path d="M245 401l22 9.9l-0 -19.8Z" fill="#125ca4" stroke="#125ca4" stroke-width="1"/>
+<text x="321" y="281" fill="#125ca4" font-size="30" font-weight="650">冷空气下沉</text>
+<text x="165" y="509" fill="#192e40" font-size="28" font-weight="500">窗下的暖气片</text>
+</svg>

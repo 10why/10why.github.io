@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1164" viewBox="0 0 640 582" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>淡水湖冬季可能出现的温度分层，冰下接近零摄氏度，深处约四摄氏度</title>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M20 72H620V492H20Z" fill="#edf6fd" stroke="none" stroke-width="3"/>
+<path d="M20 194H620V492H20Z" fill="#99d8ef" stroke="none" stroke-width="3"/>
+<path d="M20 194H620V259H530L494 245L351 262L270 249L174 263L20 254Z" fill="#e4f7ff" stroke="#125ca4" stroke-width="3"/>
+<path d="M20 194Q92 174 174 191Q274 179 356 194H620" fill="white" stroke="#125ca4" stroke-width="3"/>
+<path d="M88 205h93M101 214h55M374 233h98M371 241h54" fill="none" stroke="#8ebcce" stroke-width="3"/>
+<path d="M20 171L128 97L197 143L271 116L404 192H20Z" fill="#bbd5e9" stroke="#466075" stroke-width="3"/>
+<path d="M82 127L128 97L183 134L129 122L109 135Z" fill="white" stroke="#466075" stroke-width="2"/>
+<path d="M20 165Q118 153 231 194H20Z" fill="white" stroke="#466075" stroke-width="3"/>
+<g transform="translate(60 131) "><path d="M0 0V32" fill="none" stroke="#192e40" stroke-width="5"/><path d="M0 -48L-16 -18H-9L-26 11H26L9 -18H16Z" fill="#b2d4aa" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(89 142) "><path d="M0 0V32" fill="none" stroke="#192e40" stroke-width="5"/><path d="M0 -48L-16 -18H-9L-26 11H26L9 -18H16Z" fill="#b2d4aa" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(174 158) "><path d="M0 0V32" fill="none" stroke="#192e40" stroke-width="5"/><path d="M0 -48L-16 -18H-9L-26 11H26L9 -18H16Z" fill="#b2d4aa" stroke="#192e40" stroke-width="3"/></g>
+<text x="320" y="48" fill="#192e40" font-size="34" font-weight="650">冬季的淡水湖</text>
+<text x="238" y="234" fill="#125ca4" font-size="27" font-weight="650">冰层</text>
+<text x="496" y="315" fill="#192e40" font-size="30" font-weight="650">接近 0 ℃</text>
+<path d="M491 284L491 258.7" fill="none" stroke="#125ca4" stroke-width="3"/><path d="M491 251l-4.95 11l9.9 0Z" fill="#125ca4" stroke="#125ca4" stroke-width="1"/>
+<g transform="translate(189 336) "><path d="M-72 0Q-38 -44 12 -22L49 -4L76 -25L68 0L76 25L49 4Q-28 53 -72 0Z" fill="#e0a857" stroke="#192e40" stroke-width="3"/><path d="M-29 -26L-11 -44L24 -18M-17 27L8 38L13 20" fill="#bf613f" stroke="#192e40" stroke-width="3"/><path d="M-34 -20Q-23 0 -34 20M-70 3h16M-23 0l27 -3 -16 13" fill="none" stroke="#192e40" stroke-width="2"/><circle cx="-46" cy="-7" r="6" fill="#192e40" stroke="#192e40" stroke-width="3"/><circle cx="-48" cy="-8" r="1.5" fill="white" stroke="none" stroke-width="3"/><path d="M-10 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M5 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M20 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/></g>
+<g transform="translate(310 408) scale(-.78 .78)"><path d="M-72 0Q-38 -44 12 -22L49 -4L76 -25L68 0L76 25L49 4Q-28 53 -72 0Z" fill="#e0a857" stroke="#192e40" stroke-width="3"/><path d="M-29 -26L-11 -44L24 -18M-17 27L8 38L13 20" fill="#bf613f" stroke="#192e40" stroke-width="3"/><path d="M-34 -20Q-23 0 -34 20M-70 3h16M-23 0l27 -3 -16 13" fill="none" stroke="#192e40" stroke-width="2"/><circle cx="-46" cy="-7" r="6" fill="#192e40" stroke="#192e40" stroke-width="3"/><circle cx="-48" cy="-8" r="1.5" fill="white" stroke="none" stroke-width="3"/><path d="M-10 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M5 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M20 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/></g>
+<g transform="translate(91 414) scale(.55)"><path d="M-72 0Q-38 -44 12 -22L49 -4L76 -25L68 0L76 25L49 4Q-28 53 -72 0Z" fill="#e0a857" stroke="#192e40" stroke-width="3"/><path d="M-29 -26L-11 -44L24 -18M-17 27L8 38L13 20" fill="#bf613f" stroke="#192e40" stroke-width="3"/><path d="M-34 -20Q-23 0 -34 20M-70 3h16M-23 0l27 -3 -16 13" fill="none" stroke="#192e40" stroke-width="2"/><circle cx="-46" cy="-7" r="6" fill="#192e40" stroke="#192e40" stroke-width="3"/><circle cx="-48" cy="-8" r="1.5" fill="white" stroke="none" stroke-width="3"/><path d="M-10 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M5 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/><path d="M20 -11q14 11 0 22" fill="none" stroke="#9a520c" stroke-width="2"/></g>
+<circle cx="119" cy="312" r="5" fill="white" stroke="#125ca4" stroke-width="2"/>
+<circle cx="104" cy="292" r="8" fill="white" stroke="#125ca4" stroke-width="2"/>
+<text x="501" y="428" fill="#192e40" font-size="32" font-weight="650">约 4 ℃</text>
+<path d="M20 448Q96 489 240 460T482 462L620 441V492H20Z" fill="#bcaa81" stroke="#192e40" stroke-width="3"/>
+<text x="320" y="551" fill="#192e40" font-size="29" font-weight="600">水面结冰，深处仍有液态水</text>
+</svg>

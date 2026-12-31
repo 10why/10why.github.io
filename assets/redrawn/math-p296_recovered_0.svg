@@ -25,5 +25,6 @@
 <path d="M582 365L582 209" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
 <circle cx="582" cy="209" r="3" fill="black"/>
 <text x="582" y="404" font-size="31" font-style="italic">1</text>
-<path d="M78 264C144 258 189 243 226 202S323 91 372 91S437 111 462 130S534 203 582 209" stroke-width="4" fill="none"/>
+<path style="stroke:#135faa" d="M78 264C144 258 189 243 226 202S323 91 372 91S437 111 462 130S534 203 582 209" stroke-width="4" fill="none"/>
+<circle style="stroke:#b52239" cx="372" cy="91" r="6" fill="#b52239"/>
 </svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1550" viewBox="0 0 640 775" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>从新月、上弦到满月、下弦，外圈向阳的一半始终有光</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="282" y="43" fill="#192e40" font-size="30" font-weight="600">上弦</text>
+<text x="282" y="584" fill="#192e40" font-size="30" font-weight="600">下弦</text>
+<circle stroke-dasharray="7 9" cx="282" cy="298" r="218" fill="none" stroke="#466075" stroke-width="2"/>
+<circle cx="282" cy="298" r="51" fill="#125ca4" stroke="#192e40" stroke-width="3"/>
+<path d="M282 247A51 51 0 0 1 282 349Z" fill="#99d8ef" stroke="#192e40" stroke-width="3"/>
+<text x="267" y="307" fill="white" font-size="27" font-weight="650">地</text>
+<text x="297" y="307" fill="#192e40" font-size="27" font-weight="650">球</text>
+<g transform="translate(500 298) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(401 298) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M490.728 235.099L484.841 219.104" fill="none" stroke="#466075" stroke-width="3"/><path d="M481.697 210.564l-0.99928 14.2205l10.9798 -4.04155Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(436.149 143.851) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(366.146 213.854) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 1 0 33A23.3345 33 0 0 0 0 -33Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M385.115 105.929L369.642 98.782" fill="none" stroke="#466075" stroke-width="3"/><path d="M361.38 94.9662l9.34885 10.762l4.90608 -10.6217Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(282 80) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(282 179) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 1 0 33L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M219.099 89.2719L203.104 95.1595" fill="none" stroke="#466075" stroke-width="3"/><path d="M194.564 98.3029l14.2205 0.99928l-4.04155 -10.9798Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(127.851 143.851) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(197.854 213.854) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 1 0 33A23.3345 33 0 0 1 0 -33Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M89.9291 194.885L82.782 210.358" fill="none" stroke="#466075" stroke-width="3"/><path d="M78.9662 218.62l10.762 -9.34885l-10.6217 -4.90608Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(64 298) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(163 298) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 1 0 33A33 33 0 0 1 0 -33Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M73.2719 360.901L79.1595 376.896" fill="none" stroke="#466075" stroke-width="3"/><path d="M82.3029 385.436l0.99928 -14.2205l-10.9798 4.04155Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(127.851 452.149) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(197.854 382.146) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 0 0 33A23.3345 33 0 0 0 0 -33Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M178.885 490.071L194.358 497.218" fill="none" stroke="#466075" stroke-width="3"/><path d="M202.62 501.034l-9.34885 -10.762l-4.90608 10.6217Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(282 516) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(282 417) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 0 0 33L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M344.901 506.728L360.896 500.841" fill="none" stroke="#466075" stroke-width="3"/><path d="M369.436 497.697l-14.2205 -0.99928l4.04155 10.9798Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<g transform="translate(436.149 452.149) "><circle cx="0" cy="0" r="22" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -22A22 22 0 0 1 0 22L0 0Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="22" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<g transform="translate(366.146 382.146) "><circle cx="0" cy="0" r="33" fill="#2b374e" stroke="none" stroke-width="3"/><path d="M0 -33A33 33 0 0 0 0 33A23.3345 33 0 0 1 0 -33Z" fill="#fff2b5" stroke="none" stroke-width="3"/><circle cx="0" cy="0" r="33" fill="none" stroke="#192e40" stroke-width="3"/></g>
+<path d="M474.071 401.115L481.218 385.642" fill="none" stroke="#466075" stroke-width="3"/><path d="M485.034 377.38l-10.762 9.34885l10.6217 4.90608Z" fill="#466075" stroke="#466075" stroke-width="1"/>
+<text x="91" y="264" fill="#192e40" font-size="27" font-weight="650">满月</text>
+<text x="473" y="264" fill="#192e40" font-size="27" font-weight="650">新月</text>
+<path d="M614 104L555.5 104" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 104l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<path d="M614 168L555.5 168" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 168l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<path d="M614 232L555.5 232" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 232l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<path d="M614 364L555.5 364" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 364l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<path d="M614 428L555.5 428" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 428l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<path d="M614 492L555.5 492" fill="none" stroke="#9a520c" stroke-width="5"/><path d="M545 492l15 6.75l-0 -13.5Z" fill="#9a520c" stroke="#9a520c" stroke-width="1"/>
+<text x="579" y="307" fill="#9a520c" font-size="28" font-weight="650">阳光</text>
+<path d="M32 610H608" fill="none" stroke="#cfdae3" stroke-width="2"/>
+<text x="320" y="655" fill="#192e40" font-size="29" font-weight="500">外圈是月球在轨道上的位置</text>
+<text x="320" y="701" fill="#192e40" font-size="29" font-weight="500">内圈是从地球看到的月相</text>
+<text x="320" y="748" fill="#466075" font-size="25" font-weight="500">按北半球常见朝向绘制</text>
+</svg>

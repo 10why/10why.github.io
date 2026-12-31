@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1454" height="1218" viewBox="0 0 727 609">
+<title>田地 A 关于河岸 XY 的对称点是 F，FB 与河岸交于 G，折线 AGB 最短</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M27 392h673v19h-673Z" stroke-width="0" fill="#dcefff"/>
+<path style="stroke:#135faa" d="M27 392L700 392" stroke-width="4" fill="none"/>
+<text x="27" y="378" font-size="26" font-style="italic">X</text>
+<text x="700" y="378" font-size="26" font-style="italic">Y</text>
+<path d="M94 281L94 503" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<path d="M629 77L629 392" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<path d="M94 375h17v17M629 375h-17v17" stroke-width="2" fill="none"/>
+<circle cx="94" cy="392" r="4" fill="black"/>
+<text x="74" y="437" font-size="31" font-style="italic">A′</text>
+<circle cx="169" cy="392" r="4" fill="black"/>
+<text x="169" y="437" font-size="31" font-style="italic">C</text>
+<circle cx="233.401" cy="392" r="4" fill="black"/>
+<text x="233.401" y="437" font-size="31" font-style="italic">G</text>
+<path style="stroke:#718193" d="M94 281L361.5 392" stroke-width="1.8" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#718193" d="M629 77L361.5 392" stroke-width="1.8" stroke-dasharray="7 7" fill="none"/>
+<circle cx="361.5" cy="392" r="4" fill="black"/>
+<text x="361.5" y="437" font-size="31" font-style="italic">D</text>
+<path style="stroke:#718193" d="M94 281L442.719 392" stroke-width="1.8" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#718193" d="M629 77L442.719 392" stroke-width="1.8" stroke-dasharray="7 7" fill="none"/>
+<circle cx="442.719" cy="392" r="4" fill="black"/>
+<text x="442.719" y="437" font-size="31" font-style="italic">E</text>
+<circle cx="629" cy="392" r="4" fill="black"/>
+<text x="629" y="437" font-size="31" font-style="italic">B′</text>
+<path style="stroke:#b52239" d="M94 503L233.401 392" stroke-width="4" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M94 281L233.401 392" stroke-width="5" fill="none"/>
+<path style="stroke:#b52239" d="M233.401 392L629 77" stroke-width="5" fill="none"/>
+<circle style="stroke:#b52239" cx="233.401" cy="392" r="6" fill="#b52239"/>
+<text x="133" y="577" font-size="30" font-style="italic">AG = FG</text>
+<text x="442" y="577" font-size="30" font-style="italic">AG + GB = FG + GB = FB</text>
+<circle cx="94" cy="281" r="6" fill="black"/>
+<text x="94" y="257" font-size="32">田地 A</text>
+<circle cx="629" cy="77" r="6" fill="black"/>
+<text x="629" y="53" font-size="32">学校 B</text>
+<circle cx="94" cy="503" r="6" fill="black"/>
+<text x="94" y="537" font-size="32">F</text>
+</svg>

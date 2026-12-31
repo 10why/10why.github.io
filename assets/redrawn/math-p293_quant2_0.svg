@@ -102,15 +102,15 @@
 <path d="M1030 148L1030 120" stroke-width="2.5" fill="none"/>
 <path d="M1040 148L1040 120" stroke-width="2.5" fill="none"/>
 <path d="M1050 148L1050 120" stroke-width="2.5" fill="none"/>
-<text x="60" y="187" font-size="28">1000</text>
-<text x="160" y="187" font-size="28">1100</text>
-<text x="260" y="187" font-size="28">1200</text>
-<text x="360" y="187" font-size="28">1300</text>
-<text x="460" y="187" font-size="28">1400</text>
-<text x="560" y="187" font-size="28">1500</text>
-<text x="660" y="187" font-size="28">1600</text>
-<text x="760" y="187" font-size="28">1700</text>
-<text x="860" y="187" font-size="28">1800</text>
-<text x="960" y="187" font-size="28">1900</text>
-<text x="1060" y="187" font-size="28">2000</text>
+<text style="fill:#111" x="60" y="187" font-size="32">1000</text>
+<text style="fill:#111" x="160" y="187" font-size="32">1100</text>
+<text style="fill:#111" x="260" y="187" font-size="32">1200</text>
+<text style="fill:#111" x="360" y="187" font-size="32">1300</text>
+<text style="fill:#111" x="460" y="187" font-size="32">1400</text>
+<text style="fill:#111" x="560" y="187" font-size="32">1500</text>
+<text style="fill:#111" x="660" y="187" font-size="32">1600</text>
+<text style="fill:#111" x="760" y="187" font-size="32">1700</text>
+<text style="fill:#111" x="860" y="187" font-size="32">1800</text>
+<text style="fill:#111" x="960" y="187" font-size="32">1900</text>
+<text style="fill:#111" x="1060" y="187" font-size="32">2000</text>
 </svg>

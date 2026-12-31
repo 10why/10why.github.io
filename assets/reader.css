@@ -748,6 +748,25 @@ html[data-theme="dark"] #lightbox-img[data-version="ink"] {
   border-radius: 6px;
 }
 html[data-theme="dark"] #lightbox-img[data-version="redraw"] { filter: invert(.88); }
+/* Invert the paper and ink without swapping the meaning of red and blue. */
+html[data-theme="dark"] .illus-figure img.inline-vector,
+html[data-theme="dark"] .has-diagram #lightbox-img[data-version="redraw"] {
+  filter: invert(.88) hue-rotate(180deg);
+}
+/* Full-colour figures keep true white, the spectrum and the phases of the Moon.
+   An inverted flag, or a crescent with its light side reversed, changes the lesson. */
+.illus-figure img.inline-vector {
+  filter: none;
+  mix-blend-mode: normal;
+  width: min(100%, 500px);
+}
+html[data-theme="paper"] .illus-figure img.inline-vector,
+html[data-theme="white"] .illus-figure img.inline-vector { mix-blend-mode: normal; }
+html[data-theme="dark"] .illus-figure img.inline-vector.color-plate,
+html[data-theme="dark"] .color-plate #lightbox-img[data-version="redraw"] {
+  filter: brightness(.83);
+}
+.illus-gallery .illus-figure:has(.inline-vector) { grid-column: 1 / -1; }
 .illus-compare {
   color: var(--accent-ink);
   font: 500 13px var(--font-ui);

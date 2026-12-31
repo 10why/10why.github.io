@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1308" height="1218" viewBox="0 0 654 609">
+<title>两种投递路线，第二种把重复路程从八里减到四里</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path style="stroke:#135faa" d="M98 42L154 42" stroke-width="4" fill="none"/>
+<text x="223" y="51" font-size="27">第一次</text>
+<path style="stroke:#b52239" d="M344 42L400 42" stroke-width="4" stroke-dasharray="7 7" fill="none"/>
+<text x="473" y="51" font-size="27">重复走</text>
+<path style="stroke:#135faa" d="M69 425L69 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M69 384L69 364" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M69 364l5 13l-10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M69 323L69 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M69 231L69 211" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M69 211l5 13l-10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M69 119L170 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M109.5 119L129.5 119" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M129.5 119l-13 5l0 -10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M170 119L170 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M170 211L170 231" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M170 231l-5 -13l10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M170 323L69 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M129.5 323L109.5 323" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M109.5 323l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#b52239" d="M69 323L89 301L89 141L69 119" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M89 231L89 211" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M89 211l5 13l-10 -0Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#b52239" d="M69 119L91 139L148 139L170 119" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M109.5 139L129.5 139" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M129.5 139l-13 5l0 -10Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#135faa" d="M170 119L271 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M210.5 119L230.5 119" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M230.5 119l-13 5l0 -10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M271 119L271 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M271 211L271 231" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M271 231l-5 -13l10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M271 323L170 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M230.5 323L210.5 323" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M210.5 323l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#b52239" d="M170 323L150 301L150 141L170 119" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M150 231L150 211" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M150 211l5 13l-10 -0Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#b52239" d="M170 119L192 139L249 139L271 119" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M210.5 139L230.5 139" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M230.5 139l-13 5l0 -10Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#b52239" d="M271 119L251 141L251 301L271 323" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M251 211L251 231" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M251 231l-5 -13l10 -0Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#135faa" d="M271 323L271 425" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M271 364L271 384" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M271 384l-5 -13l10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M271 425L69 425" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M180 425L160 425" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M160 425l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<circle cx="69" cy="425" r="5" fill="black"/>
+<text x="45" y="434" font-size="29" font-style="italic">O</text>
+<circle cx="69" cy="323" r="5" fill="black"/>
+<text x="45" y="332" font-size="29" font-style="italic">A</text>
+<circle cx="69" cy="119" r="5" fill="black"/>
+<text x="45" y="128" font-size="29" font-style="italic">B</text>
+<circle cx="170" cy="119" r="5" fill="black"/>
+<text x="170" y="100" font-size="29" font-style="italic">C</text>
+<circle cx="271" cy="119" r="5" fill="black"/>
+<text x="294" y="128" font-size="29" font-style="italic">D</text>
+<circle cx="271" cy="323" r="5" fill="black"/>
+<text x="294" y="332" font-size="29" font-style="italic">E</text>
+<circle cx="271" cy="425" r="5" fill="black"/>
+<text x="294" y="434" font-size="29" font-style="italic">F</text>
+<circle cx="170" cy="323" r="5" fill="black"/>
+<text x="170" y="375" font-size="29" font-style="italic">G</text>
+<text x="170" y="490" font-size="30" font-weight="bold">第一种走法</text>
+<text style="fill:#b52239" x="170" y="537" font-size="31" font-weight="bold">重复 8 里</text>
+<text x="170" y="581" font-size="29">共走 22 里</text>
+<path style="stroke:#135faa" d="M383 425L383 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M383 384L383 364" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M383 364l5 13l-10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M383 323L383 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M383 231L383 211" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M383 211l5 13l-10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M383 119L484 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M423.5 119L443.5 119" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M443.5 119l-13 5l0 -10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M484 119L585 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M524.5 119L544.5 119" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M544.5 119l-13 5l0 -10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M585 119L585 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M585 211L585 231" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M585 231l-5 -13l10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M585 323L484 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M544.5 323L524.5 323" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M524.5 323l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M484 323L383 323" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M443.5 323L423.5 323" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M423.5 323l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#b52239" d="M383 323L405 343L462 343L484 323" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M423.5 343L443.5 343" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M443.5 343l-13 5l0 -10Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#135faa" d="M484 323L484 119" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M484 231L484 211" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M484 211l5 13l-10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#b52239" d="M484 119L506 139L563 139L585 119" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M524.5 139L544.5 139" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M544.5 139l-13 5l0 -10Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#b52239" d="M585 119L565 141L565 301L585 323" stroke-width="3.6" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#b52239" d="M565 211L565 231" stroke-width="3" fill="none"/><path style="stroke:#b52239" d="M565 231l-5 -13l10 -0Z" stroke-width="1" fill="#b52239"/>
+<path style="stroke:#135faa" d="M585 323L585 425" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M585 364L585 384" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M585 384l-5 -13l10 -0Z" stroke-width="1" fill="#135faa"/>
+<path style="stroke:#135faa" d="M585 425L383 425" stroke-width="3.6" fill="none"/>
+<path style="stroke:#135faa" d="M494 425L474 425" stroke-width="3" fill="none"/><path style="stroke:#135faa" d="M474 425l13 -5l0 10Z" stroke-width="1" fill="#135faa"/>
+<circle cx="383" cy="425" r="5" fill="black"/>
+<text x="359" y="434" font-size="29" font-style="italic">O</text>
+<circle cx="383" cy="323" r="5" fill="black"/>
+<text x="359" y="332" font-size="29" font-style="italic">A</text>
+<circle cx="383" cy="119" r="5" fill="black"/>
+<text x="359" y="128" font-size="29" font-style="italic">B</text>
+<circle cx="484" cy="119" r="5" fill="black"/>
+<text x="484" y="100" font-size="29" font-style="italic">C</text>
+<circle cx="585" cy="119" r="5" fill="black"/>
+<text x="608" y="128" font-size="29" font-style="italic">D</text>
+<circle cx="585" cy="323" r="5" fill="black"/>
+<text x="608" y="332" font-size="29" font-style="italic">E</text>
+<circle cx="585" cy="425" r="5" fill="black"/>
+<text x="608" y="434" font-size="29" font-style="italic">F</text>
+<circle cx="484" cy="323" r="5" fill="black"/>
+<text x="484" y="375" font-size="29" font-style="italic">G</text>
+<text x="484" y="490" font-size="30" font-weight="bold">第二种走法</text>
+<text style="fill:#b52239" x="484" y="537" font-size="31" font-weight="bold">重复 4 里</text>
+<text x="484" y="581" font-size="29">共走 18 里</text>
+</svg>

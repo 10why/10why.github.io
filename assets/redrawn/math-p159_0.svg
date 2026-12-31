@@ -1,7 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="760" viewBox="0 0 760 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="992" viewBox="0 0 760 496">
 <title>四阶泛对角线纵横图，相同符号所对应四数的和都是 34</title>
 <rect width="100%" height="100%" fill="white"/>
 <style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M656 276h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M570 276h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M484 276h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M398 276h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M656 190h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M570 190h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M484 190h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M398 190h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M656 104h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M570 104h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M484 104h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M398 104h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M656 18h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M570 18h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M484 18h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M398 18h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M276 276h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M190 276h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M104 276h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M18 276h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M276 190h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M190 190h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M104 190h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M18 190h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M276 104h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M190 104h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M104 104h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
+<path d="M18 104h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M276 18h86v86h-86Z" stroke-width="0" fill="#cfeee1"/>
+<path d="M190 18h86v86h-86Z" stroke-width="0" fill="#ffe4ad"/>
+<path d="M104 18h86v86h-86Z" stroke-width="0" fill="#ffe0df"/>
+<path d="M18 18h86v86h-86Z" stroke-width="0" fill="#dcefff"/>
 <path d="M18 18h344v344h-344Z" stroke-width="4" fill="none"/>
 <path d="M104 18L104 362" stroke-width="2" fill="none"/>
 <path d="M190 18L190 362" stroke-width="2" fill="none"/>
@@ -48,4 +80,6 @@
 <circle cx="613" cy="319" r="18" fill="black"/>
 <text x="319" y="333" font-size="43">4</text>
 <path d="M680 300h38v38h-38Z" stroke-width="1" fill="black"/>
+<text x="380" y="421" font-size="31">按相同符号找四个数，它们的和都是 34</text>
+<text x="380" y="470" font-size="32" font-weight="bold">如 12 + 8 + 5 + 9 = 34</text>
 </svg>

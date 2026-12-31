@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="944" viewBox="0 0 640 472" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>月球部分进入地球本影是月偏食，全部进入是月全食</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="44" fill="#192e40" font-size="32" font-weight="650">月球经过地球的影子</text>
+<path d="M308 152L617 46V358L308 252Z" fill="#c7d2df" stroke="none" stroke-width="3"/>
+<path d="M311 149L617 170V234L311 255Z" fill="#2b374e" stroke="none" stroke-width="3"/>
+<path d="M79 132L617 170M79 272L617 234M79 132L617 358M79 272L617 46" fill="none" stroke="#466075" stroke-width="2"/>
+<circle cx="80" cy="202" r="70" fill="#ffd467" stroke="#9a520c" stroke-width="3"/>
+<text x="80" y="213" fill="#192e40" font-size="29" font-weight="500">太阳</text>
+<circle cx="313" cy="202" r="52" fill="#99d8ef" stroke="#125ca4" stroke-width="3"/>
+<text x="313" y="213" fill="#192e40" font-size="27" font-weight="600">地球</text>
+<path d="M462 101Q530 202 462 303" fill="none" stroke="#125ca4" stroke-width="3" stroke-dasharray="6 7"/>
+<text x="393" y="213" fill="white" font-size="25" font-weight="500">本影</text>
+<text x="568" y="129" fill="#192e40" font-size="26" font-weight="500">半影</text>
+<circle cx="491" cy="162" r="16" fill="#f9e9bf" stroke="#192e40" stroke-width="2"/>
+<circle cx="496" cy="202" r="16" fill="#f9e9bf" stroke="#192e40" stroke-width="2"/>
+<circle cx="491" cy="242" r="16" fill="#f9e9bf" stroke="#192e40" stroke-width="2"/>
+<path d="M475 160L507 162A16 16 0 0 1 475 160Z" fill="#ac4d34" stroke="none" stroke-width="3"/>
+<circle cx="496" cy="202" r="16" fill="#a74732" stroke="#ffd5a5" stroke-width="2"/>
+<path d="M475 244L507 242A16 16 0 0 0 475 244Z" fill="#ac4d34" stroke="none" stroke-width="3"/>
+<text x="570" y="212" fill="white" font-size="23" font-weight="500">全食</text>
+<text x="560" y="273" fill="#192e40" font-size="23" font-weight="500">偏食</text>
+<text x="320" y="406" fill="#192e40" font-size="27" font-weight="500">三个月面表示同一轮月亮的不同时刻</text>
+<text x="320" y="448" fill="#466075" font-size="24" font-weight="500">大小和距离不按比例</text>
+</svg>

@@ -4,10 +4,11 @@
 <style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
 <path d="M256 65L400 299V453H72" stroke-width="8" fill="none"/>
 <path style="stroke:white" d="M256 65L400 299V453H72" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
-<path d="M256 65L72 453L400 299" stroke-width="3" fill="none"/>
-<text x="151" y="215" font-size="24">航空</text>
-<text x="388" y="179" font-size="24">铁路</text>
-<text x="211" y="361" font-size="24">轮船</text>
+<path style="stroke:#b52239" d="M256 65L72 453" stroke-width="4" stroke-dasharray="7 7" fill="none"/>
+<path style="stroke:#135faa" d="M72 453L400 299" stroke-width="4" fill="none"/>
+<text style="fill:#b52239" x="136" y="215" font-size="27">航空</text>
+<text x="388" y="179" font-size="27">铁路</text>
+<text style="fill:#135faa" x="205" y="355" font-size="27">轮船</text>
 <circle cx="256" cy="65" r="8" fill="white"/>
 <text x="256" y="45" font-size="27" font-weight="bold">南京</text>
 <circle cx="400" cy="299" r="8" fill="white"/>

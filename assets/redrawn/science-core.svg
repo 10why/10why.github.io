@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1210" viewBox="0 0 640 605" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="system-ui,PingFang SC,Noto Sans CJK SC,sans-serif">
+<title>地球剖面，地壳和地幔包围着液态外核与固态内核</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="51" fill="#192e40" font-size="32" font-weight="650">地核还可以分成两层</text>
+<circle cx="240" cy="309" r="208" fill="#00765a" stroke="#192e40" stroke-width="3"/>
+<circle cx="240" cy="309" r="199" fill="#ffd196" stroke="#192e40" stroke-width="3"/>
+<circle cx="240" cy="309" r="114" fill="#e98247" stroke="#192e40" stroke-width="3"/>
+<circle cx="240" cy="309" r="40" fill="#fff3bb" stroke="#192e40" stroke-width="3"/>
+<circle cx="340" cy="130" r="4" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<path d="M340 130L453 111H480" fill="none" stroke="#192e40" stroke-width="3"/>
+<text x="546" y="121" fill="#192e40" font-size="32" font-weight="650">地壳</text>
+<circle cx="370" cy="209" r="4" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<path d="M370 209L453 191H480" fill="none" stroke="#192e40" stroke-width="3"/>
+<text x="546" y="201" fill="#192e40" font-size="32" font-weight="650">地幔</text>
+<circle cx="310" cy="268" r="4" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<path d="M310 268L453 269H480" fill="none" stroke="#192e40" stroke-width="3"/>
+<text x="546" y="279" fill="#192e40" font-size="32" font-weight="650">外核</text>
+<circle cx="240" cy="334" r="4" fill="#192e40" stroke="#192e40" stroke-width="3"/>
+<path d="M240 334L453 376H480" fill="none" stroke="#192e40" stroke-width="3"/>
+<text x="546" y="386" fill="#192e40" font-size="32" font-weight="650">内核</text>
+<text x="320" y="573" fill="#192e40" font-size="31" font-weight="600">外核是液态，内核是固态</text>
+</svg>
