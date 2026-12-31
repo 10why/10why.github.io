@@ -61,7 +61,18 @@
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
   }
 
-  // Each volume remembers one place. Never change it while a new article is loading.
+  // Keep the original per-volume bookmark and independent anchors for both editions.
+  function editionKey() {
+    return keyOf(state.vol, state.n) + (state.kids ? '/kids' : '/original');
+  }
+
+  function changeEdition(kids) {
+    savePlace();
+    state.kids = kids;
+    savePrefs();
+    syncControlsUI();
+    if (currentVolume) renderArticle(currentVolume, positions[editionKey()]);
+  }
   function lastPlace(vol) {
     var meta = getVolMeta(vol);
     var place = positions[vol];
@@ -95,7 +106,7 @@
     clearTimeout(positionTimer);
     if (!currentVolume) return;
     positions.last = state.vol;
-    positions[state.vol] = capturePlace();
+    positions[state.vol] = positions[editionKey()] = capturePlace();
     saveJson(STORAGE_POSITION, positions);
   }
 
@@ -114,6 +125,7 @@
       }
     }
     pane.scrollTop = y;
+    lastScroll = pane.scrollTop;
     savePlace();
   }
 
@@ -234,45 +246,60 @@
       '</figcaption></figure>';
   }
 
-  var imageTrigger;
-  function showIllustration(it, title, trigger, initial) {
-    var img = $('lightbox-img'), panel = $('lightbox-modal');
-    var versions = $('image-versions');
-    var buttons = versions.querySelectorAll('button');
+  var imageTrigger, moveImage, swipe, ignoreTapUntil = 0;
+  function showIllustration(art, figures, fig, trigger, initial) {
+    var img = $('lightbox-img'), panel = $('lightbox-modal'), view = $('lightbox-view');
+    var versions = $('image-versions'), buttons = versions.querySelectorAll('button');
+    var inner = panel.querySelector('.lightbox-inner');
+    var prev = $('image-prev'), next = $('image-next'), count = figures.length;
+    var index = Array.prototype.indexOf.call(figures, fig), it, preferred = initial;
     imageTrigger = trigger;
+    ignoreTapUntil = 0;
     function select(version) {
       buttons.forEach(function (button) {
         button.setAttribute('aria-pressed', String(button.dataset.version === version));
       });
       img.dataset.version = version;
-      img.alt = (version === 'redraw' ? redrawLabel(it) + ' · ' : '') + (it.caption || title);
+      img.alt = (version === 'redraw' ? redrawLabel(it) + ' · ' : '') + (it.caption || art.title);
       img.setAttribute('aria-pressed', 'false');
       var url = illustrationURL(it, version);
       if (img.getAttribute('src') !== url) img.src = url;
-      $('lightbox-view').scrollTop = $('lightbox-view').scrollLeft = 0;
+      view.scrollTop = view.scrollLeft = 0;
     }
     img.onerror = function () {
       if (img.dataset.version === 'redraw') {
         select('ink');
         toast('重绘图暂时不可用，已显示原图。');
-      }
+      } else toast('这张插图暂时无法加载。');
     };
-    var inner = panel.querySelector('.lightbox-inner');
-    inner.classList.toggle('has-redraw', !!it.redraw);
-    inner.classList.toggle('has-diagram', isDiagram(it));
-    if (isDiagram(it)) {
-      // Use a stable frame when switching between scan and vector.
-      var scan = trigger.closest('figure').querySelector('img');
+    buttons.forEach(function (button) {
+      button.onclick = function () { preferred = button.dataset.version; select(preferred); };
+    });
+    moveImage = function (delta) {
+      if (index + delta < 0 || index + delta >= count) return;
+      index += delta;
+      var figure = figures[index], scan = figure.querySelector('img');
+      it = art.illustrations[Number(figure.dataset.illusIdx)];
+      inner.classList.toggle('has-redraw', !!it.redraw);
+      inner.classList.toggle('has-diagram', isDiagram(it));
       var ratio = it.height / it.width || scan.naturalHeight / scan.naturalWidth || 1;
       inner.style.setProperty('--diagram-scale', String(ratio));
-    }
-    $('lightbox-caption').textContent = illustrationCaption(it);
-    versions.classList.toggle('hidden', !it.redraw);
-    buttons.forEach(function (button) {
-      if (button.dataset.version === 'redraw') button.textContent = redrawLabel(it);
-      button.onclick = function () { select(button.dataset.version); };
-    });
-    select(initial);
+      $('lightbox-caption').textContent = illustrationCaption(it);
+      $('image-counter').textContent = count > 1 ? (index + 1) + ' / ' + count : '';
+      prev.disabled = !index;
+      next.disabled = index === count - 1;
+      var refocus = document.activeElement === (prev.disabled ? prev : next.disabled ? next : null) ||
+        (!it.redraw && versions.contains(document.activeElement));
+      versions.classList.toggle('hidden', !it.redraw);
+      buttons[1].textContent = redrawLabel(it);
+      select(it.redraw ? preferred : 'ink');
+      if (refocus) img.focus({ preventScroll: true });
+    };
+    prev.classList.toggle('hidden', count < 2);
+    next.classList.toggle('hidden', count < 2);
+    prev.onclick = function () { moveImage(-1); };
+    next.onclick = function () { moveImage(1); };
+    moveImage(0);
     $('app').setAttribute('inert', '');
     panel.classList.remove('hidden');
     $('btn-lightbox-close').focus({ preventScroll: true });
@@ -282,7 +309,9 @@
     $('lightbox-modal').classList.add('hidden');
     $('app').removeAttribute('inert');
     if (imageTrigger) imageTrigger.focus({ preventScroll: true });
-    imageTrigger = null;
+    imageTrigger = moveImage = swipe = null;
+    $('lightbox-img').onerror = $('image-prev').onclick = $('image-next').onclick = null;
+    $('image-versions').querySelectorAll('button').forEach(function (b) { b.onclick = null; });
   }
 
   // One request for concurrent navigations. Keep data, not script elements.
@@ -510,122 +539,195 @@
       ++tocRequest;
       return;
     }
-    renderToc();
-    var active = $('toc-list').querySelector('.toc-item.active');
-    if (active) active.scrollIntoView({ block: 'nearest' });
+    renderToc(true);
   }
 
-  function renderToc() {
-    var request = ++tocRequest;
-    var vol = state.vol;
-    var all = state.searchScope === 'all';
-    var listEl = $('toc-list');
+  var searchTimer, revealCurrent;
+  function scopeCodes() {
+    var saved = window.WhyLibrary ? window.WhyLibrary.saved() : [];
+    return MANIFEST.volumes.filter(function (v) {
+      return state.searchScope === 'saved' ? saved.includes(v.vol_code)
+        : state.searchScope === 'all' || state.vol === v.vol_code;
+    }).map(function (v) { return v.vol_code; });
+  }
+
+  function showScope(scope) {
+    state.searchScope = scope;
+    document.querySelectorAll('.scope-tab').forEach(function (tab) {
+      tab.classList.toggle('active', tab.dataset.scope === scope);
+      tab.setAttribute('aria-pressed', String(tab.dataset.scope === scope));
+    });
+  }
+
+  function savedBooksChanged() {
+    var saved = window.WhyLibrary && window.WhyLibrary.saved().length;
+    $('scope-saved').classList.toggle('hidden', !saved);
+    if (!saved && state.searchScope === 'saved') showScope('vol');
+    else if (saved && !navigator.onLine) showScope('saved');
+    else if (state.searchScope !== 'saved') return;
+    syncToc();
+  }
+
+  function matchText(text, q, excerpt) {
+    var i = text.toLowerCase().indexOf(q);
+    if (i < 0) return esc(text);
+    var a = excerpt ? Math.max(0, i - 15) : 0;
+    var b = excerpt ? Math.min(text.length, i + q.length + 26) : text.length;
+    if (a && /[\uDC00-\uDFFF]/.test(text[a])) a--;
+    if (b < text.length && /[\uDC00-\uDFFF]/.test(text[b])) b++;
+    return (a ? '…' : '') + esc(text.slice(a, i)) + '<mark>' + esc(text.slice(i, i + q.length)) +
+      '</mark>' + esc(text.slice(i + q.length, b)) + (b < text.length ? '…' : '');
+  }
+
+  var fields = { a: '作者', b: '原文', k: '少儿版', m: '知识更新', c: '概念', s: '摘要', vn: '分册' };
+  function searchHit(item, entry, q) {
+    var title = item.t.toLowerCase();
+    if (title.includes(q)) {
+      item.rank = title === q ? 0 : 1;
+      return true;
+    }
+    if (!entry) return false;
+    var order = state.kids ? ['a', 'k', 'b', 'm', 'c', 's'] : ['a', 'b', 'k', 'm', 'c', 's'];
+    if (state.searchScope !== 'vol' && q.length > 1) order.push('vn');
+    return order.some(function (field, i) {
+      var text = entry[field];
+      if (!text || !text.toLowerCase().includes(q)) return false;
+      item.field = field;
+      item.rank = 2 + i;
+      item.snippet = fields[field] + ' · ' + matchText(text, q, true);
+      return true;
+    });
+  }
+
+  // Keep catalog rows usable while fetching text. Failed books leave the others searchable.
+  function renderToc(followCurrent) {
+    clearTimeout(searchTimer);
+    var request = ++tocRequest, codes = scopeCodes(), tasks = [];
     var q = state.searchQuery.trim().replace(/°\s*c/gi, '℃').toLowerCase();
-    var volumes = all ? MANIFEST.volumes : [getVolMeta(vol)];
-    var tasks = [];
-
-    // Titles, bookmarks and filters work without downloading any search text.
-    if (all && volumes.some(function (v) { return !CATALOG[v.vol_code]; })) {
-      tasks.push(loadScript('catalog').then(function () {
-        if (volumes.some(function (v) { return !window.SWHY_CATALOG[v.vol_code]; })) {
-          throw new Error('目录加载失败');
-        }
-        CATALOG = window.SWHY_CATALOG;
-      }));
-    }
-    var index = window.SWHY_SEARCH || (!all && PARTS[vol + '/search']);
-    if (q && !index) {
-      if (all || !MANIFEST.batch_size) {
-        tasks.push(loadScript('search_index').then(function () {
-          if (!window.SWHY_SEARCH) throw new Error('搜索索引加载失败');
-        }));
-      } else {
-        tasks.push(loadPart(vol, 'search'));
-      }
-    }
-    if (tasks.length) {
-      Promise.all(tasks).then(function () {
-        if (request === tocRequest) renderToc();
-      }, function () {
-        if (request !== tocRequest) return;
-        $('toc-count').textContent = '仅显示已加载的题目';
-        var retry = document.createElement('button');
-        retry.className = 'text-link';
-        retry.textContent = '加载失败，点此重试';
-        retry.onclick = renderToc;
-        listEl.prepend(retry);
+    if (MANIFEST.batch_size) {
+      codes.forEach(function (code) {
+        if (!CATALOG[code]) tasks.push(loadPart(code, 'toc').then(function (cat) { CATALOG[code] = cat; }));
+        if (q && !PARTS[code + '/search']) tasks.push(loadPart(code, 'search'));
       });
-    }
+    } else if (q && !window.SWHY_SEARCH) tasks.push(loadScript('search_index'));
+    drawResults(codes, q, tasks.length > 0, followCurrent === true);
+    if (tasks.length) Promise.allSettled(tasks).then(function () {
+      if (request === tocRequest) drawResults(codes, q, false, followCurrent === true);
+    });
+  }
 
-    var matched = Object.create(null);
-    if (q && index) {
-      index.forEach(function (e) {
-        if (!all && e.v !== vol) return;
-        var text = e.t + ' ' + e.c + ' ' + e.s + ' ' + e.b + (all ? ' ' + e.vn : '');
-        if (text.toLowerCase().indexOf(q) !== -1) matched[keyOf(e.v, e.n)] = true;
-      });
-    }
-    var items = [];
-    volumes.forEach(function (v) {
-      var code = v.vol_code;
-      var cat = CATALOG[code];
+  function readLabel(key) {
+    return readSet[key] === 1 ? '已读完' : readSet[key] === 'reading' ? '阅读中' : '未读';
+  }
+
+  function drawResults(codes, q, loading, followCurrent) {
+    var items = [], missing = 0, legacy = false, list = $('toc-list');
+    var indexes = Object.create(null);
+    if (q && window.SWHY_SEARCH) window.SWHY_SEARCH.forEach(function (entry) {
+      (indexes[entry.v] || (indexes[entry.v] = [])).push(entry);
+    });
+    codes.forEach(function (code) {
+      var cat = CATALOG[code], index = indexes[code] || PARTS[code + '/search'];
+      if (!cat || (q && !index)) missing++;
       if (!cat) return;
-      cat.toc.forEach(function (row) {
+      if (q && index && index.length && index[0].k == null) legacy = true;
+      cat.toc.forEach(function (row, i) {
         var key = keyOf(code, row[0]);
         if (state.filter === 'kid' && row[4] !== '低龄友好') return;
         if (state.filter === 'revised' && row[5] !== 'revised') return;
         if (state.filter === 'bookmark' && !bookmarks[key]) return;
-        if (q && !(index ? matched[key] : row[1].toLowerCase().includes(q))) return;
-        items.push({ v: code, vn: cat.vol_name, n: row[0], t: row[1], math: row[6] });
+        var item = { v: code, vn: cat.vol_name, n: row[0], t: row[1], math: row[6], key: key };
+        if (!q || searchHit(item, index && index[i], q)) items.push(item);
       });
     });
+    if (q) items.sort(function (a, b) { return a.rank - b.rank; });
     var total = items.length;
-    if (all) items = items.slice(0, q ? 200 : 250);
-    $('toc-count').textContent = tasks.length ? (q ? '正在检索正文…' : '正在加载目录…')
-      : all ? (q ? '命中 ' + total + ' 篇（全套）' : '全套显示 ' + items.length + ' / ' + total + ' 篇')
-      : total + ' 篇';
-
-    listEl.innerHTML = '';
-    if (!items.length) {
+    $('toc-count').textContent = loading ? (q ? '正在检索全文…' : '正在加载目录…')
+      : (q ? '命中 ' : '') + total + ' 篇' + (missing ? ' · 部分结果' : '');
+    list.innerHTML = '';
+    revealCurrent = null;
+    if (!loading && (missing || legacy)) {
+      var notice = document.createElement('button');
+      notice.className = 'text-link toc-more';
+      notice.textContent = missing ? missing + ' 册未能完整加载，点击重试' : '部分分册只有摘要，请到书架更新离线版';
+      notice.onclick = missing ? renderToc : function () { $('btn-shelf').click(); };
+      list.appendChild(notice);
+    }
+    if (!total && !missing) {
       var empty = document.createElement('div');
       empty.className = 'toc-empty';
-      empty.textContent = tasks.length ? '正在加载…' : state.filter === 'bookmark' && !q
+      empty.textContent = state.filter === 'bookmark' && !q
         ? '还没有书签。点击正文右上角的书签图标，就能把文章收在这里。'
         : '没有匹配的篇目';
-      listEl.appendChild(empty);
-      updateProgress();
-      return;
+      list.appendChild(empty);
     }
+    var shown = 0, more = document.createElement('button');
+    more.className = 'text-link toc-more';
+    more.onclick = function () { appendRows(shown + 60); };
+    function appendRows(limit) {
+      var fragment = document.createDocumentFragment();
+      items.slice(shown, limit).forEach(function (item) {
+        var btn = document.createElement('button');
+        var active = item.v === state.vol && item.n === state.n;
+        btn.className = 'toc-item' + (active ? ' active' : '');
+        btn.dataset.vol = item.v;
+        btn.dataset.n = String(item.n);
+        if (active) btn.setAttribute('aria-current', 'true');
+        var marker = bookmarks[item.key]
+          ? '<svg class="bookmark-icon toc-bookmark" width="12" height="16" role="img" aria-label="已加书签"><use href="#bookmark-shape"/></svg>'
+          : '';
+        var title = q && !item.math ? matchText(item.t, q) : renderTypeset(item.t, '', item.math, 0);
+        var progress = readLabel(item.key);
+        btn.innerHTML = '<span class="toc-number">' + item.n + '.</span> ' +
+          '<span class="toc-item-main">' + title +
+          (item.snippet ? '<span class="toc-snippet">' + item.snippet + '</span>' : '') +
+          '<span class="toc-item-sub">' + (state.searchScope === 'vol' ? '' : esc(item.vn) + ' ') +
+          '<span class="read-status" data-status="' + progress + '">' + progress + '</span></span></span>' + marker;
+        btn.onclick = function () {
+          if (window.innerWidth <= 980) {
+            state.tocOpen = false;
+            syncControlsUI();
+          }
+          navigateTo(item.v, item.n, null, q && { field: item.field, q: q });
+        };
+        fragment.appendChild(btn);
+      });
+      shown = Math.min(limit, total);
+      if (shown < total) {
+        more.textContent = '显示更多（已显示 ' + shown + ' / ' + total + '）';
+        fragment.appendChild(more);
+      } else more.remove();
+      list.appendChild(fragment);
+    }
+    var activeIndex = items.findIndex(function (item) { return item.v === state.vol && item.n === state.n; });
+    if (activeIndex >= 0) revealCurrent = function () {
+      if (activeIndex >= shown) appendRows(activeIndex + 10);
+    };
+    appendRows(state.searchScope === 'vol' ? total : 60);
+    if (followCurrent && revealCurrent && !loading) {
+      revealCurrent();
+      list.querySelector('.toc-item.active').scrollIntoView({ block: 'nearest' });
+    } else list.scrollTop = 0;
+    updateProgress();
+  }
 
-    var frag = document.createDocumentFragment();
-    items.forEach(function (it) {
-      var btn = document.createElement('button');
-      var isAct = it.v === state.vol && it.n === state.n;
-      btn.className = 'toc-item' + (isAct ? ' active' : '');
-      btn.dataset.vol = it.v;
-      btn.dataset.n = String(it.n);
+  var lastScroll = 0;
+  function showCompletion() {
+    var finished = readSet[keyOf(state.vol, state.n)] === 1;
+    var button = $('btn-finish');
+    button.classList.remove('hidden');
+    button.setAttribute('aria-pressed', String(finished));
+    button.textContent = finished ? '✓ 已读完 · 撤销' : '标为已读完';
+  }
 
-      if (isAct) btn.setAttribute('aria-current', 'true');
-      var marker = bookmarks[keyOf(it.v, it.n)]
-        ? '<svg class="bookmark-icon toc-bookmark" width="12" height="16" role="img" aria-label="已加书签"><use href="#bookmark-shape"/></svg>'
-        : '';
-      // The number belongs to the article, even in a filtered list.
-      btn.innerHTML =
-        '<span class="toc-number">' + it.n + '.</span> ' +
-        '<span class="toc-item-main">' + renderTypeset(it.t, '', it.math, 0) +
-          (state.searchScope === 'all' ? '<span class="toc-item-sub">' + esc(it.vn) + '</span>' : '') +
-        '</span>' + marker;
-
-      btn.onclick = function () {
-        navigateTo(it.v, it.n);
-        if (window.innerWidth <= 980) {
-          state.tocOpen = false;
-          syncControlsUI();
-        }
-      };
-      frag.appendChild(btn);
-    });
-    listEl.appendChild(frag);
+  function setComplete(done) {
+    var key = keyOf(state.vol, state.n);
+    if (!currentVolume || done === (readSet[key] === 1)) return;
+    readSet[key] = done ? 1 : 'reading';
+    saveJson(STORAGE_READ, readSet);
+    showCompletion();
+    var status = $('toc-list').querySelector('.toc-item.active .read-status');
+    if (status) status.textContent = status.dataset.status = readLabel(key);
     updateProgress();
   }
 
@@ -635,16 +737,22 @@
     var done = 0;
     if (cat) {
       cat.toc.forEach(function (r) {
-        if (readSet[keyOf(state.vol, r[0])]) done++;
+        if (readSet[keyOf(state.vol, r[0])] === 1) done++;
       });
     }
     var pct = total ? Math.round((done / total) * 100) : 0;
-    $('read-progress-label').textContent = '本册已读 ' + done + ' / ' + total;
+    $('read-progress-label').textContent = '本册已读完 ' + done + ' / ' + total;
     $('read-progress-pct').textContent = pct + '%';
     $('read-progress-fill').style.width = pct + '%';
   }
 
   function scrollTocToActive() {
+    if (!revealCurrent) {
+      $('search-input').value = state.searchQuery = '';
+      showScope('vol');
+      document.querySelector('.pill[data-filter="all"]').click();
+    }
+    if (revealCurrent) revealCurrent();
     var act = $('toc-list').querySelector('.toc-item.active');
     if (act) act.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
@@ -665,15 +773,59 @@
     return '<details class="related-reading"><summary>延伸阅读</summary>' + list + '</details>';
   }
 
+  function scienceSources(m) {
+    if (!m.checked_at || !Array.isArray(m.sources)) return '';
+    var links = m.sources.filter(function (ref) { return /^https:\/\/[a-z0-9.-]+\//i.test(ref.url); })
+      .map(function (ref) {
+        return '<a href="' + esc(ref.url) + '" target="_blank" rel="noopener noreferrer">' + esc(ref.title) + '&nbsp;↗</a>';
+      });
+    return links.length ? '<div class="modern-sources">' + links.join('') +
+      '<time datetime="' + esc(m.checked_at) + '">核对于 ' + esc(m.checked_at) + '</time></div>' : '';
+  }
+
+  // Locate the first hit without changing formula markup or splitting ruby pairs.
+  function locateHit(hit) {
+    var selectors = { b: '.prose p', k: '.kids-intro, .prose p, .fun-q-text',
+      m: '.modern-headline, .modern-text', a: '.art-byline' };
+    if (!hit || !selectors[hit.field]) return;
+    var blocks = $('article-content').querySelectorAll(selectors[hit.field]);
+    for (var block of blocks) {
+      var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+      var text = '', spans = [], node;
+      while ((node = walker.nextNode())) {
+        if (node.parentElement.closest('rt')) continue;
+        spans.push({ node: node, offset: text.length });
+        text += node.data;
+      }
+      var at = text.toLowerCase().indexOf(hit.q);
+      if (at < 0) continue;
+      var end = at + hit.q.length;
+      var first = spans.find(function (s) { return s.offset + s.node.length > at; });
+      var last = spans.find(function (s) { return s.offset + s.node.length >= end; });
+      if (!first || !last) continue;
+      var range = document.createRange();
+      range.setStart(first.node, at - first.offset);
+      range.setEnd(last.node, end - last.offset);
+      var pane = $('reader-scroll');
+      pane.scrollTop += range.getBoundingClientRect().top - pane.getBoundingClientRect().top - pane.clientHeight / 3;
+      lastScroll = pane.scrollTop;
+      if (window.CSS && CSS.highlights && window.Highlight) CSS.highlights.set('reader-match', new Highlight(range));
+      savePlace();
+      return;
+    }
+  }
+
   function renderArticle(volData, place) {
     var arts = volData.articles || [];
     var idx = arts.findIndex(function (a) { return a.n === state.n; });
     if (idx < 0) throw new Error('未找到该篇目');
     var art = arts[idx];
 
-    // Mark read
-    readSet[keyOf(state.vol, art.n)] = 1;
-    saveJson(STORAGE_READ, readSet);
+    var key = keyOf(state.vol, art.n);
+    if (!readSet[key]) {
+      readSet[key] = 'reading';
+      saveJson(STORAGE_READ, readSet);
+    }
     updateHash();
 
     document.title = art.title + ' · ' + volData.vol_name + ' · 1980《十万个为什么》';
@@ -765,6 +917,7 @@
                 '<h3 class="modern-headline">' + keepTemperatures(esc(m.headline)) + '</h3>' +
                 '<p class="modern-text">' + keepTemperatures(esc(m.update_text)) + '</p>' +
                 '<div class="modern-milestone">参考学科 / 里程碑：' + keepTemperatures(esc(m.milestone)) + '</div>' +
+                scienceSources(m) +
               '</section>';
     }
 
@@ -775,12 +928,7 @@
     // Bind dynamic handlers inside article
     var swOrig = $('btn-switch-orig');
     if (swOrig) {
-      swOrig.onclick = function () {
-        state.kids = false;
-        savePrefs();
-        syncControlsUI();
-        renderArticle(volData);
-      };
+      swOrig.onclick = function () { changeEdition(false); };
     }
 
     $('article-content').querySelectorAll('.ext-link').forEach(function (el) {
@@ -792,7 +940,8 @@
       };
     });
 
-    $('article-content').querySelectorAll('.illus-figure').forEach(function (fig) {
+    var figures = $('article-content').querySelectorAll('.illus-figure');
+    figures.forEach(function (fig) {
       var image = fig.querySelector('img');
       image.onkeydown = function (e) {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -804,7 +953,7 @@
         var it = art.illustrations[parseInt(fig.dataset.illusIdx, 10)];
         if (!it) return;
         var compare = e.target.closest('.illus-compare');
-        showIllustration(it, art.title, compare || image, compare ? 'redraw' : 'ink');
+        showIllustration(art, figures, fig, compare || image, compare ? 'redraw' : 'ink');
       };
     });
 
@@ -839,8 +988,9 @@
     if (state.scanOpen) renderScanPane(volData);
 
     // Sync active TOC item and ensure it is visible in the sidebar
+    showCompletion();
     syncToc();
-    restorePlace(place);
+    restorePlace(place || positions[editionKey()]);
   }
 
   function showBookmark(saved) {
@@ -910,10 +1060,13 @@
     }
   }
 
-  function navigateTo(volCode, articleN, place) {
+  function navigateTo(volCode, articleN, place, hit) {
     var meta = getVolMeta(volCode);
     if (!meta) return;
+    if (imageTrigger) closeIllustration();
     savePlace();
+    if (window.CSS && CSS.highlights) CSS.highlights.delete('reader-match');
+    $('btn-finish').classList.add('hidden');
     var request = ++navigationId;
     state.vol = volCode;
     state.n = articleN >= 1 && articleN <= meta.article_count ? articleN : 1;
@@ -926,7 +1079,13 @@
     loadReading(volCode, state.n).then(function (volData) {
       if (request !== navigationId) return;
       currentVolume = volData;
-      renderArticle(volData, place);
+      if (hit && (hit.field === 'k' || hit.field === 'b')) {
+        state.kids = hit.field === 'k';
+        savePrefs();
+      }
+      if (hit) place = { n: state.n, kids: state.kids, y: 0 };
+      renderArticle(volData, place && place.kids === state.kids ? place : undefined);
+      locateHit(hit);
       syncControlsUI();
     }).catch(function () {
       if (request !== navigationId) return;
@@ -935,7 +1094,7 @@
       $('article-content').innerHTML = '<div class="loading-state">' + msg +
           '<p><button class="nav-chip" id="retry-reading">重新加载</button> ' +
           '<button class="nav-chip" id="choose-book">打开书架</button></p></div>';
-      $('retry-reading').onclick = function () { navigateTo(volCode, articleN, place); };
+      $('retry-reading').onclick = function () { navigateTo(volCode, articleN, place, hit); };
       $('choose-book').onclick = function () { $('btn-shelf').click(); };
     });
   }
@@ -943,6 +1102,10 @@
   function bindGlobalEvents() {
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     $('reader-scroll').addEventListener('scroll', function () {
+      if (!currentVolume) return;
+      if (this.scrollTop > lastScroll && this.scrollTop > 0 &&
+          this.scrollHeight - this.clientHeight - this.scrollTop <= 5) setComplete(true);
+      lastScroll = this.scrollTop;
       clearTimeout(positionTimer);
       positionTimer = setTimeout(savePlace, 180);
     }, { passive: true });
@@ -979,7 +1142,27 @@
     $('btn-shelf-close').onclick = closeShelf;
     $('shelf-modal').onclick = function (e) { if (e.target === $('shelf-modal')) closeShelf(); };
 
+    $('btn-finish').onclick = function () {
+      setComplete(readSet[keyOf(state.vol, state.n)] !== 1);
+    };
+    var view = $('lightbox-view');
+    view.addEventListener('touchstart', function (event) {
+      swipe = event.touches.length === 1 && $('lightbox-img').getAttribute('aria-pressed') === 'false' &&
+        (!window.visualViewport || window.visualViewport.scale <= 1) ? event.touches[0] : null;
+    }, { passive: true });
+    view.addEventListener('touchcancel', function () { swipe = null; }, { passive: true });
+    view.addEventListener('touchend', function (event) {
+      if (!swipe || !moveImage) return;
+      var dx = event.changedTouches[0].clientX - swipe.clientX;
+      var dy = event.changedTouches[0].clientY - swipe.clientY;
+      swipe = null;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        ignoreTapUntil = Date.now() + 350;
+        moveImage(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
     $('lightbox-img').onclick = function (event) {
+      if (event.detail && Date.now() < ignoreTapUntil) return;
       var zoom = this.getAttribute('aria-pressed') !== 'true';
       var view = $('lightbox-view');
       if (!zoom || !this.naturalWidth) {
@@ -1035,12 +1218,7 @@
       };
     });
 
-    $('btn-kids').onclick = function () {
-      state.kids = !state.kids;
-      savePrefs();
-      syncControlsUI();
-      if (currentVolume) renderArticle(currentVolume);
-    };
+    $('btn-kids').onclick = function () { changeEdition(!state.kids); };
 
     $('btn-scan').onclick = function () {
       state.scanOpen = !state.scanOpen;
@@ -1094,15 +1272,17 @@
 
     $('search-input').addEventListener('input', function () {
       state.searchQuery = this.value;
-      renderToc();
+      ++tocRequest;
+      clearTimeout(searchTimer);
+      if (window.CSS && CSS.highlights) CSS.highlights.delete('reader-match');
+      searchTimer = setTimeout(renderToc, 160);
     });
 
+    window.addEventListener('why-library-change', savedBooksChanged);
+    window.addEventListener('offline', savedBooksChanged);
     document.querySelectorAll('.scope-tab').forEach(function (tab) {
       tab.onclick = function () {
-        state.searchScope = tab.dataset.scope;
-        document.querySelectorAll('.scope-tab').forEach(function (t) {
-          t.classList.toggle('active', t === tab);
-        });
+        showScope(tab.dataset.scope);
         renderToc();
       };
     });
@@ -1129,7 +1309,10 @@
       if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
       var modal = document.querySelector('.modal-backdrop:not(.hidden)');
       if (modal) {
-        if (e.key === 'Escape') {
+        if (moveImage && modal.id === 'lightbox-modal' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+          e.preventDefault();
+          moveImage(e.key === 'ArrowLeft' ? -1 : 1);
+        } else if (e.key === 'Escape') {
           if (modal.id === 'shelf-modal') closeShelf();
           else if (modal.id === 'lightbox-modal') closeIllustration();
           else modal.classList.add('hidden');
@@ -1165,9 +1348,11 @@
       return;
     }
     if (MANIFEST.stats && MANIFEST.stats.total_articles) {
+      showScope('vol');
       var allTab = document.querySelector('.scope-tab[data-scope="all"]');
       if (allTab) {
-        allTab.textContent = '全套' + MANIFEST.stats.volumes + '册 (' + MANIFEST.stats.total_articles + '篇)';
+        allTab.textContent = '全套 ' + MANIFEST.stats.volumes + ' 册';
+        allTab.title = '全套 ' + MANIFEST.stats.total_articles + ' 篇';
       }
     }
     loadPrefs();
@@ -1182,7 +1367,7 @@
     if (MANIFEST.offline && location.protocol !== 'file:') {
       window.addEventListener('load', function () {
         var script = document.createElement('script');
-        script.src = 'assets/library.js?v=13';
+        script.src = 'assets/library.js?v=16';
         document.head.appendChild(script);
       }, { once: true });
     }

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1698" height="376" viewBox="0 0 849 188">
+<title>从上一年十二月到当年十二月，兔子由 1 对增至 233 对</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M14 14h821v160h-821Z" stroke-width="4" fill="none"/>
+<path d="M116 14L116 174" stroke-width="2" fill="none"/>
+<path d="M207 14L207 174" stroke-width="2" fill="none"/>
+<path d="M251 14L251 174" stroke-width="2" fill="none"/>
+<path d="M295 14L295 174" stroke-width="2" fill="none"/>
+<path d="M339 14L339 174" stroke-width="2" fill="none"/>
+<path d="M383 14L383 174" stroke-width="2" fill="none"/>
+<path d="M427 14L427 174" stroke-width="2" fill="none"/>
+<path d="M481 14L481 174" stroke-width="2" fill="none"/>
+<path d="M535 14L535 174" stroke-width="2" fill="none"/>
+<path d="M589 14L589 174" stroke-width="2" fill="none"/>
+<path d="M643 14L643 174" stroke-width="2" fill="none"/>
+<path d="M697 14L697 174" stroke-width="2" fill="none"/>
+<path d="M766 14L766 174" stroke-width="2" fill="none"/>
+<path d="M14 94L835 94" stroke-width="2" fill="none"/>
+<text x="65" y="64" font-size="27">月份</text>
+<text x="65" y="128" font-size="24">兔子的</text>
+<text x="65" y="160" font-size="24">对数</text>
+<text x="161" y="50" font-size="30">12</text>
+<text x="161" y="78" font-size="22">（去年）</text>
+<text x="161" y="144" font-size="32">1</text>
+<text x="229" y="64" font-size="29">1</text>
+<text x="229" y="144" font-size="32">1</text>
+<text x="273" y="64" font-size="29">2</text>
+<text x="273" y="144" font-size="32">2</text>
+<text x="317" y="64" font-size="29">3</text>
+<text x="317" y="144" font-size="32">3</text>
+<text x="361" y="64" font-size="29">4</text>
+<text x="361" y="144" font-size="32">5</text>
+<text x="405" y="64" font-size="29">5</text>
+<text x="405" y="144" font-size="32">8</text>
+<text x="454" y="64" font-size="29">6</text>
+<text x="454" y="144" font-size="32">13</text>
+<text x="508" y="64" font-size="29">7</text>
+<text x="508" y="144" font-size="32">21</text>
+<text x="562" y="64" font-size="29">8</text>
+<text x="562" y="144" font-size="32">34</text>
+<text x="616" y="64" font-size="29">9</text>
+<text x="616" y="144" font-size="32">55</text>
+<text x="670" y="64" font-size="29">10</text>
+<text x="670" y="144" font-size="32">89</text>
+<text x="731.5" y="64" font-size="29">11</text>
+<text x="731.5" y="144" font-size="32">144</text>
+<text x="800.5" y="64" font-size="29">12</text>
+<text x="800.5" y="144" font-size="32">233</text>
+</svg>

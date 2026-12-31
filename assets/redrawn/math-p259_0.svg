@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2282" height="944" viewBox="0 0 1141 472">
+<title>在 53 × 32 的板材上切出40、42个 7 × 5 的矩形</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<defs><pattern id="waste40" patternUnits="userSpaceOnUse" width="10" height="10"><path d="M0 10L10 0" stroke-width="1.7" fill="none"/></pattern></defs>
+<path d="M18 69h530v320h-530Z" stroke-width="3" fill="url(#waste40)"/>
+<path d="M18 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M18 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M18 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M18 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M68 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M68 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M68 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M68 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M118 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M118 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M118 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M118 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M168 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M168 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M168 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M168 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M218 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M218 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M218 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M218 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M268 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M268 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M268 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M268 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M318 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M318 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M318 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M318 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M368 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M368 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M368 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M368 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M418 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M418 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M418 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M418 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M468 69h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M468 139h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M468 209h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M468 279h50v70h-50Z" stroke-width="2.2" fill="white"/>
+<path d="M18 69h530v320h-530Z" stroke-width="3.5" fill="none"/>
+<text x="283" y="46" font-size="38">53 × 32</text>
+<text x="283" y="444" font-size="36">40 个 7 × 5 的矩形</text>
+<path d="M593 69h530v320h-530Z" stroke-width="3" fill="url(#waste40)"/>
+<path d="M593 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M663 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M733 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M803 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M873 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M943 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 69h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 119h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 169h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 219h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 269h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M1013 319h70v50h-70Z" stroke-width="2.2" fill="white"/>
+<path d="M593 69h530v320h-530Z" stroke-width="3.5" fill="none"/>
+<text x="858" y="46" font-size="38">53 × 32</text>
+<text x="858" y="444" font-size="36">42 个 7 × 5 的矩形</text>
+</svg>

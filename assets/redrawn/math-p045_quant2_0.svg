@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1268" height="1020" viewBox="0 0 634 510">
+<title>1979 年元旦、五一、七一、国庆分别是星期一、二、日、一</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="136" y="39" font-size="22">集合 A（1979 年的日子）</text>
+<path d="M45 186a91 91 0 0 1 182 0v180a91 91 0 0 1 -182 0Z" stroke-width="3" fill="none"/>
+<text x="498" y="39" font-size="22">集合 B（星期的日子）</text>
+<path d="M414 144a84 84 0 0 1 168 0v262a84 84 0 0 1 -168 0Z" stroke-width="3" fill="none"/>
+<text x="498" y="122" font-size="27">星期一</text>
+<text x="498" y="176" font-size="27">星期二</text>
+<text x="498" y="230" font-size="27">星期三</text>
+<text x="498" y="284" font-size="27">星期四</text>
+<text x="498" y="338" font-size="27">星期五</text>
+<text x="498" y="392" font-size="27">星期六</text>
+<text x="498" y="446" font-size="27">星期日</text>
+<text x="136" y="172" font-size="27">一月一日</text>
+<path d="M202 162C318 162 320 105 433 105" stroke-width="2.4" fill="none"/>
+<path d="M433 105L448 105" stroke-width="2.4" fill="none"/><path d="M448 105l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<text x="136" y="248" font-size="27">五月一日</text>
+<path d="M202 238C318 238 320 166 433 166" stroke-width="2.4" fill="none"/>
+<path d="M433 166L448 166" stroke-width="2.4" fill="none"/><path d="M448 166l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<text x="136" y="324" font-size="27">七月一日</text>
+<path d="M202 314C318 314 320 436 433 436" stroke-width="2.4" fill="none"/>
+<path d="M433 436L448 436" stroke-width="2.4" fill="none"/><path d="M448 436l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<text x="136" y="400" font-size="27">十月一日</text>
+<path d="M202 390C318 390 320 119 433 119" stroke-width="2.4" fill="none"/>
+<path d="M433 119L448 119" stroke-width="2.4" fill="none"/><path d="M448 119l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+</svg>

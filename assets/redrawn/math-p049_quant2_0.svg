@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="2628" viewBox="0 0 238 1314">
+<title>六点连线与同色三角形：BCD 三边都是虚线，或 ABD 三边都是实线</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<g transform="translate(0 0)">
+<path d="M36 33L193 47" stroke-width="3" fill="none"/>
+<path d="M36 33L181 159" stroke-width="3" fill="none"/>
+<path d="M36 33L94 201" stroke-width="3" fill="none"/>
+<path d="M193 47L181 159" stroke-width="3" fill="none"/>
+<path d="M193 47L41 153" stroke-width="3" fill="none"/>
+<path d="M181 159L113 89" stroke-width="3" fill="none"/>
+<path d="M94 201L41 153" stroke-width="3" fill="none"/>
+<path d="M94 201L113 89" stroke-width="3" fill="none"/>
+<path d="M36 33L41 153" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M36 33L113 89" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M193 47L94 201" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M193 47L113 89" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M181 159L94 201" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M181 159L41 153" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M41 153L113 89" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="36" cy="33" r="5" fill="white"/>
+<text x="18" y="26" font-size="25" font-style="italic">A</text>
+<circle cx="193" cy="47" r="5" fill="white"/>
+<text x="210" y="40" font-size="25" font-style="italic">B</text>
+<circle cx="181" cy="159" r="5" fill="white"/>
+<text x="198" y="179" font-size="25" font-style="italic">C</text>
+<circle cx="94" cy="201" r="5" fill="white"/>
+<text x="111" y="221" font-size="25" font-style="italic">D</text>
+<circle cx="41" cy="153" r="5" fill="white"/>
+<circle cx="113" cy="89" r="5" fill="white"/>
+</g>
+<path d="M119 240v29m-12 -12l12 12 12 -12" stroke-width="3" fill="none"/>
+<g transform="translate(0 270)">
+<path d="M36 33L193 47" stroke-width="3" fill="none"/>
+<path d="M36 33L181 159" stroke-width="3" fill="none"/>
+<path d="M36 33L94 201" stroke-width="3" fill="none"/>
+<path d="M36 33L41 153" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M36 33L113 89" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="36" cy="33" r="5" fill="white"/>
+<text x="18" y="26" font-size="25" font-style="italic">A</text>
+<circle cx="193" cy="47" r="5" fill="white"/>
+<text x="210" y="40" font-size="25" font-style="italic">B</text>
+<circle cx="181" cy="159" r="5" fill="white"/>
+<text x="198" y="179" font-size="25" font-style="italic">C</text>
+<circle cx="94" cy="201" r="5" fill="white"/>
+<text x="111" y="221" font-size="25" font-style="italic">D</text>
+<circle cx="41" cy="153" r="5" fill="white"/>
+<circle cx="113" cy="89" r="5" fill="white"/>
+</g>
+<path d="M119 510v29m-12 -12l12 12 12 -12" stroke-width="3" fill="none"/>
+<g transform="translate(0 540)">
+<path d="M36 33L193 47" stroke-width="3" fill="none"/>
+<path d="M36 33L181 159" stroke-width="3" fill="none"/>
+<path d="M36 33L94 201" stroke-width="3" fill="none"/>
+<path d="M193 47L181 159" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M181 159L94 201" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M94 201L193 47" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="36" cy="33" r="5" fill="white"/>
+<text x="18" y="26" font-size="25" font-style="italic">A</text>
+<circle cx="193" cy="47" r="5" fill="white"/>
+<text x="210" y="40" font-size="25" font-style="italic">B</text>
+<circle cx="181" cy="159" r="5" fill="white"/>
+<text x="198" y="179" font-size="25" font-style="italic">C</text>
+<circle cx="94" cy="201" r="5" fill="white"/>
+<text x="111" y="221" font-size="25" font-style="italic">D</text>
+</g>
+<path d="M119 780v29m-12 -12l12 12 12 -12" stroke-width="3" fill="none"/>
+<g transform="translate(0 810)">
+<path d="M193 47L181 159L94 201Z" stroke-width="0" fill="#d3d3d3"/>
+<path d="M36 33L193 47" stroke-width="3" fill="none"/>
+<path d="M36 33L181 159" stroke-width="3" fill="none"/>
+<path d="M36 33L94 201" stroke-width="3" fill="none"/>
+<path d="M193 47L181 159" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M181 159L94 201" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M94 201L193 47" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="36" cy="33" r="5" fill="white"/>
+<text x="18" y="26" font-size="25" font-style="italic">A</text>
+<circle cx="193" cy="47" r="5" fill="white"/>
+<text x="210" y="40" font-size="25" font-style="italic">B</text>
+<circle cx="181" cy="159" r="5" fill="white"/>
+<text x="198" y="179" font-size="25" font-style="italic">C</text>
+<circle cx="94" cy="201" r="5" fill="white"/>
+<text x="111" y="221" font-size="25" font-style="italic">D</text>
+</g>
+<text x="119" y="1074" font-size="26">或</text>
+<g transform="translate(0 1080)">
+<path d="M36 33L193 47L94 201Z" stroke-width="0" fill="#d3d3d3"/>
+<path d="M36 33L193 47" stroke-width="3" fill="none"/>
+<path d="M36 33L181 159" stroke-width="3" fill="none"/>
+<path d="M36 33L94 201" stroke-width="3" fill="none"/>
+<path d="M94 201L193 47" stroke-width="3" fill="none"/>
+<path d="M193 47L181 159" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<path d="M181 159L94 201" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="36" cy="33" r="5" fill="white"/>
+<text x="18" y="26" font-size="25" font-style="italic">A</text>
+<circle cx="193" cy="47" r="5" fill="white"/>
+<text x="210" y="40" font-size="25" font-style="italic">B</text>
+<circle cx="181" cy="159" r="5" fill="white"/>
+<text x="198" y="179" font-size="25" font-style="italic">C</text>
+<circle cx="94" cy="201" r="5" fill="white"/>
+<text x="111" y="221" font-size="25" font-style="italic">D</text>
+</g>
+</svg>

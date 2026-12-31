@@ -70,7 +70,8 @@
     $('show-saved').onclick = () => filter(true);
     window.addEventListener('offline', () => { notice = ''; paint(); });
     window.addEventListener('online', () => { notice = ''; paint(); });
-    window.WhyLibrary = { refresh };
+    window.WhyLibrary = { refresh, saved: () => [...stored].filter(([, entry]) => entry.ready).map(([code]) => code) };
+    if (supported && $('shelf-modal').classList.contains('hidden')) scan().catch(() => {});
     if (!$('shelf-modal').classList.contains('hidden')) refresh();
   }
 
@@ -93,7 +94,9 @@
       return [code, { count, ready, older }];
     }));
     if (id === scanId) {
+      const before = window.WhyLibrary.saved().join();
       for (const [code, entry] of entries) stored.set(code, entry);
+      if (before !== window.WhyLibrary.saved().join()) window.dispatchEvent(new Event('why-library-change'));
     }
   }
 
@@ -237,13 +240,24 @@
       const { usage, quota } = await navigator.storage.estimate().catch(() => ({}));
       if (quota && quota - usage < book.bytes - done) throw new DOMException('空间不足', 'QuotaExceededError');
     }
+    // Reuse matching bytes from the previous edition, especially large scans.
+    const older = await Promise.all(stored.get(code).older.map(name => caches.open(name)));
+    async function verifiedBytes(url, size, checksum) {
+      for (const previous of older) {
+        const hit = await previous.match(url, { ignoreSearch: true });
+        if (!hit) continue;
+        const bytes = await hit.arrayBuffer();
+        if (bytes.byteLength === size && await hash(bytes) === checksum) return bytes;
+      }
+      const bytes = await (await fetchFile(url, signal)).arrayBuffer();
+      if (bytes.byteLength !== size || await hash(bytes) !== checksum) throw new Error('文件校验失败');
+      return bytes;
+    }
     async function worker() {
       while (queue.length && !signal.aborted) {
         const { url, size, checksum } = queue.shift();
         // Verify decoded bytes so a truncated response or an HTML error cannot count as saved.
-        const response = await fetchFile(url, signal);
-        const bytes = await response.arrayBuffer();
-        if (bytes.byteLength !== size || await hash(bytes) !== checksum) throw new Error('文件校验失败');
+        const bytes = await verifiedBytes(url, size, checksum);
         // Rebuilding the response discards the server's content type. In
         // particular, an SVG served as JPEG cannot be decoded offline.
         const mime = url.pathname.endsWith('.js') ? 'text/javascript; charset=utf-8'

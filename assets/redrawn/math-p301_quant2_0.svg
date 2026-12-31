@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1140" viewBox="0 0 720 570">
+<title>平衡运价表，三仓库与四工厂的运量及单位运价</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M18 87h684v465h-684Z" stroke-width="4" fill="none"/>
+<path d="M168 87L168 552" stroke-width="2" fill="none"/>
+<path d="M274 87L274 552" stroke-width="2" fill="none"/>
+<path d="M380 87L380 552" stroke-width="2" fill="none"/>
+<path d="M486 87L486 552" stroke-width="2" fill="none"/>
+<path d="M592 87L592 552" stroke-width="2" fill="none"/>
+<path d="M18 180L702 180" stroke-width="2" fill="none"/>
+<path d="M18 273L702 273" stroke-width="2" fill="none"/>
+<path d="M18 366L702 366" stroke-width="2" fill="none"/>
+<path d="M18 459L702 459" stroke-width="2" fill="none"/>
+<text x="328" y="53" font-size="35">平 衡 运 价 表</text>
+<text x="578" y="33" font-size="21">右上为运量（吨）</text>
+<text x="578" y="65" font-size="21">左下为运价（元 / 吨）</text>
+<path d="M18 87L168 180" stroke-width="2" fill="none"/>
+<text x="122" y="123" font-size="24">工厂</text>
+<text x="61" y="164" font-size="24">仓库</text>
+<text x="93" y="489" font-size="28">需量</text>
+<text x="647" y="145" font-size="28">存量</text>
+<text x="647" y="489" font-size="33">130</text>
+<text x="221" y="145" font-size="33" font-style="italic">B<tspan dy="7" font-size="23">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="221" y="489" font-size="33">45</text>
+<text x="327" y="145" font-size="33" font-style="italic">B<tspan dy="7" font-size="23">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="327" y="489" font-size="33">20</text>
+<text x="433" y="145" font-size="33" font-style="italic">B<tspan dy="7" font-size="23">3</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="433" y="489" font-size="33">30</text>
+<text x="539" y="145" font-size="33" font-style="italic">B<tspan dy="7" font-size="23">4</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="539" y="489" font-size="33">35</text>
+<text x="93" y="237" font-size="33" font-style="italic">A<tspan dy="7" font-size="23">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="647" y="237" font-size="33">25</text>
+<text x="194" y="254" font-size="27">8</text>
+<text x="234" y="220" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">11</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="300" y="254" font-size="27">5</text>
+<text x="340" y="220" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">12</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="406" y="254" font-size="27">6</text>
+<text x="446" y="220" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">13</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="512" y="254" font-size="27">7</text>
+<text x="552" y="220" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">14</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="93" y="330" font-size="33" font-style="italic">A<tspan dy="7" font-size="23">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="647" y="330" font-size="33">25</text>
+<text x="194" y="347" font-size="27">9</text>
+<text x="234" y="313" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">21</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="300" y="347" font-size="27">3</text>
+<text x="340" y="313" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">22</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="406" y="347" font-size="27">7</text>
+<text x="446" y="313" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">23</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="512" y="347" font-size="27">5</text>
+<text x="552" y="313" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">24</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="93" y="423" font-size="33" font-style="italic">A<tspan dy="7" font-size="23">3</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="647" y="423" font-size="33">80</text>
+<text x="194" y="440" font-size="27">7</text>
+<text x="234" y="406" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">31</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="300" y="440" font-size="27">4</text>
+<text x="340" y="406" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">32</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="406" y="440" font-size="27">4</text>
+<text x="446" y="406" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">33</tspan><tspan dy="-7">&#8203;</tspan></text>
+<text x="512" y="440" font-size="27">8</text>
+<text x="552" y="406" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">34</tspan><tspan dy="-7">&#8203;</tspan></text>
+</svg>

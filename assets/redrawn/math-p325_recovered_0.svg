@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1832" height="3032" viewBox="0 0 916 1516">
+<title>表二，电子计算机指令区和数据区示例，计算 173 除以 139.22</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M18 18H898V1438H18Z" stroke-width="4" fill="none"/>
+<path d="M18 142L898 142" stroke-width="3" fill="none"/>
+<path d="M111 18L111 1438" stroke-width="3" fill="none"/>
+<path d="M253 18L253 1438" stroke-width="3" fill="none"/>
+<path d="M535 18L535 1438" stroke-width="3" fill="none"/>
+<path d="M394 80L394 814" stroke-width="2" fill="none"/>
+<path d="M253 80L535 80" stroke-width="2" fill="none"/>
+<text x="64" y="92" font-size="28">区域</text>
+<text x="182" y="72" font-size="27">存贮器</text>
+<text x="182" y="108" font-size="27">单元号</text>
+<text x="394" y="60" font-size="29">指　令</text>
+<text x="324" y="121" font-size="27">操作码</text>
+<text x="464" y="121" font-size="27">地址码</text>
+<text x="716" y="92" font-size="29">解　释</text>
+<text x="458" y="1489" font-size="27">（表二）</text>
+<text x="64" y="378" font-size="31">指</text>
+<text x="64" y="488" font-size="31">令</text>
+<text x="64" y="598" font-size="31">区</text>
+<text x="64" y="1026" font-size="31">数</text>
+<text x="64" y="1136" font-size="31">据</text>
+<text x="64" y="1246" font-size="31">区</text>
+<text x="182" y="176" font-size="30">1</text>
+<text x="324" y="176" font-size="30">13</text>
+<text x="464" y="176" font-size="30">101</text>
+<text x="716" y="175" font-size="26">取被加数 83.6</text>
+<path d="M111 190L898 190" stroke-width="1.6" fill="none"/>
+<text x="182" y="224" font-size="30">2</text>
+<text x="324" y="224" font-size="30">11</text>
+<text x="464" y="224" font-size="30">102</text>
+<text x="716" y="223" font-size="26">加 38</text>
+<path d="M111 238L898 238" stroke-width="1.6" fill="none"/>
+<text x="182" y="272" font-size="30">3</text>
+<text x="324" y="272" font-size="30">11</text>
+<text x="464" y="272" font-size="30">103</text>
+<text x="716" y="271" font-size="26">加 9.4</text>
+<path d="M111 286L898 286" stroke-width="1.6" fill="none"/>
+<text x="182" y="320" font-size="30">4</text>
+<text x="324" y="320" font-size="30">11</text>
+<text x="464" y="320" font-size="30">104</text>
+<text x="716" y="319" font-size="26">加 8.22</text>
+<path d="M111 334L898 334" stroke-width="1.6" fill="none"/>
+<text x="182" y="368" font-size="30">5</text>
+<text x="324" y="368" font-size="30">10</text>
+<text x="464" y="368" font-size="30">106</text>
+<text x="716" y="367" font-size="26">除数 = 139.22 存入 106 号</text>
+<path d="M111 382L898 382" stroke-width="1.6" fill="none"/>
+<text x="182" y="416" font-size="30">6</text>
+<text x="324" y="416" font-size="30">13</text>
+<text x="464" y="416" font-size="30">105</text>
+<text x="716" y="415" font-size="26">取被除数 173</text>
+<path d="M111 430L898 430" stroke-width="1.6" fill="none"/>
+<text x="182" y="464" font-size="30">7</text>
+<text x="324" y="464" font-size="30">14</text>
+<text x="464" y="464" font-size="30">106</text>
+<text x="716" y="463" font-size="26">除以 139.22</text>
+<path d="M111 478L898 478" stroke-width="1.6" fill="none"/>
+<text x="182" y="512" font-size="30">8</text>
+<text x="324" y="512" font-size="30">10</text>
+<text x="464" y="512" font-size="30">107</text>
+<text x="716" y="511" font-size="26">答案存入 107 号</text>
+<path d="M111 526L898 526" stroke-width="1.6" fill="none"/>
+<text x="182" y="560" font-size="30">9</text>
+<text x="324" y="560" font-size="30">05</text>
+<text x="464" y="560" font-size="30">107</text>
+<text x="716" y="559" font-size="26">印刷答案</text>
+<path d="M111 574L898 574" stroke-width="1.6" fill="none"/>
+<text x="182" y="608" font-size="30">10</text>
+<text x="324" y="608" font-size="30">01</text>
+<text x="464" y="608" font-size="30">000</text>
+<text x="716" y="607" font-size="26">停止工作（计算完毕）</text>
+<path d="M111 622L898 622" stroke-width="1.6" fill="none"/>
+<text x="182" y="656" font-size="30">11</text>
+<path d="M111 670L898 670" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="684" r="1.3" fill="black"/>
+<circle cx="182" cy="694" r="1.3" fill="black"/>
+<circle cx="182" cy="704" r="1.3" fill="black"/>
+<path d="M111 718L898 718" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="732" r="1.3" fill="black"/>
+<circle cx="182" cy="742" r="1.3" fill="black"/>
+<circle cx="182" cy="752" r="1.3" fill="black"/>
+<path d="M111 766L898 766" stroke-width="1.6" fill="none"/>
+<text x="182" y="800" font-size="30">100</text>
+<path d="M18 811L898 811" stroke-width="2" fill="none"/>
+<path d="M18 817L898 817" stroke-width="2" fill="none"/>
+<text x="182" y="848" font-size="30">101</text>
+<text x="394" y="848" font-size="30">83.6</text>
+<path d="M111 862L535 862" stroke-width="1.6" fill="none"/>
+<text x="182" y="896" font-size="30">102</text>
+<text x="394" y="896" font-size="30">38</text>
+<path d="M111 910L535 910" stroke-width="1.6" fill="none"/>
+<text x="182" y="944" font-size="30">103</text>
+<text x="394" y="944" font-size="30">9.4</text>
+<path d="M111 958L535 958" stroke-width="1.6" fill="none"/>
+<text x="182" y="992" font-size="30">104</text>
+<text x="394" y="992" font-size="30">8.22</text>
+<path d="M111 1006L535 1006" stroke-width="1.6" fill="none"/>
+<text x="182" y="1040" font-size="30">105</text>
+<text x="394" y="1040" font-size="30">173</text>
+<path d="M111 1054L898 1054" stroke-width="1.6" fill="none"/>
+<text x="182" y="1088" font-size="30">106</text>
+<text x="394" y="1088" font-size="30">139.22</text>
+<path d="M111 1102L898 1102" stroke-width="1.6" fill="none"/>
+<text x="182" y="1136" font-size="30">107</text>
+<text x="394" y="1136" font-size="30" font-weight="bold">1.24</text>
+<path d="M111 1150L898 1150" stroke-width="1.6" fill="none"/>
+<text x="182" y="1184" font-size="30">108</text>
+<path d="M111 1198L898 1198" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="1212" r="1.3" fill="black"/>
+<circle cx="182" cy="1222" r="1.3" fill="black"/>
+<circle cx="182" cy="1232" r="1.3" fill="black"/>
+<path d="M111 1246L898 1246" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="1260" r="1.3" fill="black"/>
+<circle cx="182" cy="1270" r="1.3" fill="black"/>
+<circle cx="182" cy="1280" r="1.3" fill="black"/>
+<path d="M111 1294L898 1294" stroke-width="1.6" fill="none"/>
+<text x="182" y="1328" font-size="30">200</text>
+<path d="M111 1342L898 1342" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="1356" r="1.3" fill="black"/>
+<circle cx="182" cy="1366" r="1.3" fill="black"/>
+<circle cx="182" cy="1376" r="1.3" fill="black"/>
+<path d="M111 1390L898 1390" stroke-width="1.6" fill="none"/>
+<circle cx="182" cy="1404" r="1.3" fill="black"/>
+<circle cx="182" cy="1414" r="1.3" fill="black"/>
+<circle cx="182" cy="1424" r="1.3" fill="black"/>
+<path d="M543 823q15 0 15 20v70q0 21 10 21q-10 0 -10 21v70q0 20 -15 20" stroke-width="2" fill="none"/>
+<text x="716" y="944" font-size="29">已知数</text>
+<text x="716" y="1088" font-size="27">中间结果（除数）</text>
+<text x="716" y="1136" font-size="29">答案</text>
+</svg>

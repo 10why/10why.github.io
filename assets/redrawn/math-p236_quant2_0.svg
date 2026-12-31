@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1468" height="990" viewBox="0 0 734 495">
+<title>棱长加倍，大正方体可分成八个小正方体</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M25 221L163 237" stroke-width="3" fill="none"/>
+<path d="M163 237L237 182" stroke-width="3" fill="none"/>
+<path d="M25 359L163 375" stroke-width="3" fill="none"/>
+<path d="M163 375L237 320" stroke-width="3" fill="none"/>
+<path d="M25 221L25 359" stroke-width="3" fill="none"/>
+<path d="M25 221L99 166" stroke-width="3" fill="none"/>
+<path d="M163 237L163 375" stroke-width="3" fill="none"/>
+<path d="M163 237L237 182" stroke-width="3" fill="none"/>
+<path d="M99 166L237 182" stroke-width="3" fill="none"/>
+<path d="M237 182L237 320" stroke-width="3" fill="none"/>
+<path d="M283 160L559 192" stroke-width="3" fill="none"/>
+<path d="M559 192L707 82" stroke-width="3" fill="none"/>
+<path d="M283 436L559 468" stroke-width="3" fill="none"/>
+<path d="M559 468L707 358" stroke-width="3" fill="none"/>
+<path d="M283 160L283 436" stroke-width="3" fill="none"/>
+<path d="M283 160L431 50" stroke-width="3" fill="none"/>
+<path d="M559 192L559 468" stroke-width="3" fill="none"/>
+<path d="M559 192L707 82" stroke-width="3" fill="none"/>
+<path d="M431 50L707 82" stroke-width="3" fill="none"/>
+<path d="M707 82L707 358" stroke-width="3" fill="none"/>
+<path d="M421 176L421 452" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M283 298L559 330" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M559 330L707 220" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M633 137L633 413" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M421 176L569 66" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<path d="M357 105L633 137" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+</svg>

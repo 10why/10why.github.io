@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2634" height="532" viewBox="0 0 1317 266">
+<title>原运价矩阵等于行常数、列常数及剩余运价三个矩阵之和</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M16 16h280v234h-280Z" stroke-width="4" fill="none"/>
+<path d="M86 16L86 250" stroke-width="2" fill="none"/>
+<path d="M156 16L156 250" stroke-width="2" fill="none"/>
+<path d="M226 16L226 250" stroke-width="2" fill="none"/>
+<path d="M16 94L296 94" stroke-width="2" fill="none"/>
+<path d="M16 172L296 172" stroke-width="2" fill="none"/>
+<text x="56" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">11</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="34" y="81" font-size="30">8</text>
+<text x="126" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">12</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="104" y="81" font-size="30">5</text>
+<text x="196" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">13</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="174" y="81" font-size="30">6</text>
+<text x="266" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">14</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="244" y="81" font-size="30">7</text>
+<text x="56" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">21</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="34" y="159" font-size="30">9</text>
+<text x="126" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">22</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="104" y="159" font-size="30">3</text>
+<text x="196" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">23</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="174" y="159" font-size="30">7</text>
+<text x="266" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">24</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="244" y="159" font-size="30">5</text>
+<text x="56" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">31</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="34" y="237" font-size="30">7</text>
+<text x="126" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">32</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="104" y="237" font-size="30">4</text>
+<text x="196" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">33</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="174" y="237" font-size="30">4</text>
+<text x="266" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">34</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="244" y="237" font-size="30">8</text>
+<text x="324" y="147" font-size="43">=</text>
+<path d="M351 16h280v234h-280Z" stroke-width="4" fill="none"/>
+<path d="M421 16L421 250" stroke-width="2" fill="none"/>
+<path d="M491 16L491 250" stroke-width="2" fill="none"/>
+<path d="M561 16L561 250" stroke-width="2" fill="none"/>
+<path d="M351 94L631 94" stroke-width="2" fill="none"/>
+<path d="M351 172L631 172" stroke-width="2" fill="none"/>
+<text x="391" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">11</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="369" y="81" font-size="30">5</text>
+<text x="461" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">12</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="439" y="81" font-size="30">5</text>
+<text x="531" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">13</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="509" y="81" font-size="30">5</text>
+<text x="601" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">14</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="579" y="81" font-size="30">5</text>
+<text x="391" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">21</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="369" y="159" font-size="30">3</text>
+<text x="461" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">22</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="439" y="159" font-size="30">3</text>
+<text x="531" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">23</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="509" y="159" font-size="30">3</text>
+<text x="601" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">24</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="579" y="159" font-size="30">3</text>
+<text x="391" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">31</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="369" y="237" font-size="30">4</text>
+<text x="461" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">32</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="439" y="237" font-size="30">4</text>
+<text x="531" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">33</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="509" y="237" font-size="30">4</text>
+<text x="601" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">34</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="579" y="237" font-size="30">4</text>
+<text x="659" y="147" font-size="43">+</text>
+<path d="M686 16h280v234h-280Z" stroke-width="4" fill="none"/>
+<path d="M756 16L756 250" stroke-width="2" fill="none"/>
+<path d="M826 16L826 250" stroke-width="2" fill="none"/>
+<path d="M896 16L896 250" stroke-width="2" fill="none"/>
+<path d="M686 94L966 94" stroke-width="2" fill="none"/>
+<path d="M686 172L966 172" stroke-width="2" fill="none"/>
+<text x="726" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">11</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="704" y="81" font-size="30">3</text>
+<text x="796" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">12</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="774" y="81" font-size="30">0</text>
+<text x="866" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">13</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="844" y="81" font-size="30">0</text>
+<text x="936" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">14</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="914" y="81" font-size="30">2</text>
+<text x="726" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">21</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="704" y="159" font-size="30">3</text>
+<text x="796" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">22</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="774" y="159" font-size="30">0</text>
+<text x="866" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">23</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="844" y="159" font-size="30">0</text>
+<text x="936" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">24</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="914" y="159" font-size="30">2</text>
+<text x="726" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">31</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="704" y="237" font-size="30">3</text>
+<text x="796" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">32</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="774" y="237" font-size="30">0</text>
+<text x="866" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">33</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="844" y="237" font-size="30">0</text>
+<text x="936" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">34</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="914" y="237" font-size="30">2</text>
+<text x="994" y="147" font-size="43">+</text>
+<path d="M1021 16h280v234h-280Z" stroke-width="4" fill="none"/>
+<path d="M1091 16L1091 250" stroke-width="2" fill="none"/>
+<path d="M1161 16L1161 250" stroke-width="2" fill="none"/>
+<path d="M1231 16L1231 250" stroke-width="2" fill="none"/>
+<path d="M1021 94L1301 94" stroke-width="2" fill="none"/>
+<path d="M1021 172L1301 172" stroke-width="2" fill="none"/>
+<text x="1061" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">11</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1039" y="81" font-size="30">0</text>
+<text x="1131" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">12</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1109" y="81" font-size="30">0</text>
+<text x="1201" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">13</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1179" y="81" font-size="30">1</text>
+<text x="1271" y="46" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">14</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1249" y="81" font-size="30">0</text>
+<text x="1061" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">21</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1039" y="159" font-size="30">3</text>
+<text x="1131" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">22</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1109" y="159" font-size="30">0</text>
+<text x="1201" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">23</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1179" y="159" font-size="30">4</text>
+<text x="1271" y="124" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">24</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1249" y="159" font-size="30">0</text>
+<text x="1061" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">31</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1039" y="237" font-size="30">0</text>
+<text x="1131" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">32</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1109" y="237" font-size="30">0</text>
+<text x="1201" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">33</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1179" y="237" font-size="30">0</text>
+<text x="1271" y="202" font-size="29" font-style="italic">x<tspan dy="6" font-size="20">34</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="1249" y="237" font-size="30">2</text>
+</svg>

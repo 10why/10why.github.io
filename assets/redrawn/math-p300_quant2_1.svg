@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1314" viewBox="0 0 550 657">
+<title>写出十个连续正奇数的流向图</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M58 20h362v62H58Z" stroke-width="3" fill="none"/>
+<text x="239" y="61" font-size="28">写下 1</text>
+<path d="M239 82L239 131" stroke-width="2.6" fill="none"/><path d="M239 131l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M58 135h362v62H58Z" stroke-width="3" fill="none"/>
+<text x="239" y="176" font-size="28">对前一个数加 2</text>
+<path d="M239 197L239 246" stroke-width="2.6" fill="none"/><path d="M239 246l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M58 250h362v62H58Z" stroke-width="3" fill="none"/>
+<text x="239" y="291" font-size="28">写下结果</text>
+<path d="M239 312L239 361" stroke-width="2.6" fill="none"/><path d="M239 361l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M239 365L452 437L239 509L26 437Z" stroke-width="3" fill="none"/>
+<text x="239" y="447" font-size="25">是否已写下了十个数？</text>
+<text x="487" y="423" font-size="26">否</text>
+<path d="M452 437H524V166H451" stroke-width="3" fill="none"/>
+<path d="M451 166L424 166" stroke-width="2.6" fill="none"/><path d="M424 166l13 -5l0 10Z" stroke-width="1" fill="black"/>
+<text x="267" y="546" font-size="26">是</text>
+<path d="M239 509L239 570" stroke-width="2.6" fill="none"/><path d="M239 570l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M151 574h176v62H151Z" stroke-width="3" fill="none"/>
+<text x="239" y="616" font-size="29">结　束</text>
+</svg>

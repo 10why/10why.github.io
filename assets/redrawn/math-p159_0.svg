@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="760" viewBox="0 0 760 380">
+<title>四阶泛对角线纵横图，相同符号所对应四数的和都是 34</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M18 18h344v344h-344Z" stroke-width="4" fill="none"/>
+<path d="M104 18L104 362" stroke-width="2" fill="none"/>
+<path d="M190 18L190 362" stroke-width="2" fill="none"/>
+<path d="M276 18L276 362" stroke-width="2" fill="none"/>
+<path d="M18 104L362 104" stroke-width="2" fill="none"/>
+<path d="M18 190L362 190" stroke-width="2" fill="none"/>
+<path d="M18 276L362 276" stroke-width="2" fill="none"/>
+<path d="M398 18h344v344h-344Z" stroke-width="4" fill="none"/>
+<path d="M484 18L484 362" stroke-width="2" fill="none"/>
+<path d="M570 18L570 362" stroke-width="2" fill="none"/>
+<path d="M656 18L656 362" stroke-width="2" fill="none"/>
+<path d="M398 104L742 104" stroke-width="2" fill="none"/>
+<path d="M398 190L742 190" stroke-width="2" fill="none"/>
+<path d="M398 276L742 276" stroke-width="2" fill="none"/>
+<text x="61" y="75" font-size="43">7</text>
+<path d="M422 42h38v38h-38Z" stroke-width="1" fill="black"/>
+<text x="147" y="75" font-size="43">12</text>
+<path d="M527 35L533.466 52.1008L551.727 52.9656L537.462 64.3992L542.282 82.0344L527 72L511.718 82.0344L516.538 64.3992L502.273 52.9656L520.534 52.1008Z" stroke-width="1" fill="black"/>
+<text x="233" y="75" font-size="43">1</text>
+<path d="M613 38L635 78L591 78Z" stroke-width="1" fill="black"/>
+<text x="319" y="75" font-size="43">14</text>
+<circle cx="699" cy="61" r="18" fill="black"/>
+<text x="61" y="161" font-size="43">2</text>
+<circle cx="441" cy="147" r="18" fill="black"/>
+<text x="147" y="161" font-size="43">13</text>
+<path d="M508 128h38v38h-38Z" stroke-width="1" fill="black"/>
+<text x="233" y="161" font-size="43">8</text>
+<path d="M613 121L619.466 138.101L637.727 138.966L623.462 150.399L628.282 168.034L613 158L597.718 168.034L602.538 150.399L588.273 138.966L606.534 138.101Z" stroke-width="1" fill="black"/>
+<text x="319" y="161" font-size="43">11</text>
+<path d="M699 124L721 164L677 164Z" stroke-width="1" fill="black"/>
+<text x="61" y="247" font-size="43">16</text>
+<path d="M441 210L463 250L419 250Z" stroke-width="1" fill="black"/>
+<text x="147" y="247" font-size="43">3</text>
+<circle cx="527" cy="233" r="18" fill="black"/>
+<text x="233" y="247" font-size="43">10</text>
+<path d="M594 214h38v38h-38Z" stroke-width="1" fill="black"/>
+<text x="319" y="247" font-size="43">5</text>
+<path d="M699 207L705.466 224.101L723.727 224.966L709.462 236.399L714.282 254.034L699 244L683.718 254.034L688.538 236.399L674.273 224.966L692.534 224.101Z" stroke-width="1" fill="black"/>
+<text x="61" y="333" font-size="43">9</text>
+<path d="M441 293L447.466 310.101L465.727 310.966L451.462 322.399L456.282 340.034L441 330L425.718 340.034L430.538 322.399L416.273 310.966L434.534 310.101Z" stroke-width="1" fill="black"/>
+<text x="147" y="333" font-size="43">6</text>
+<path d="M527 296L549 336L505 336Z" stroke-width="1" fill="black"/>
+<text x="233" y="333" font-size="43">15</text>
+<circle cx="613" cy="319" r="18" fill="black"/>
+<text x="319" y="333" font-size="43">4</text>
+<path d="M680 300h38v38h-38Z" stroke-width="1" fill="black"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2070" viewBox="0 0 700 1035">
+<title>搅拌混凝土的流向图，按是否均匀、太干或太湿作判断</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M63 20h264v54h-264Z" stroke-width="3" fill="none"/>
+<text x="195" y="57" font-size="27">取三满桶沙</text>
+<path d="M63 122h264v54h-264Z" stroke-width="3" fill="none"/>
+<text x="195" y="159" font-size="27">加一满桶水泥</text>
+<path d="M113 224h164v54h-164Z" stroke-width="3" fill="none"/>
+<text x="195" y="261" font-size="27">搅　拌</text>
+<path d="M34 365L90 328L300 328L356 365L300 402L90 402Z" stroke-width="3" fill="none"/>
+<text x="195" y="374" font-size="25">是否搅拌足够匀</text>
+<text x="385" y="351" font-size="25">否</text>
+<text x="166" y="437" font-size="25">是</text>
+<path d="M113 459h164v54h-164Z" stroke-width="3" fill="none"/>
+<text x="195" y="496" font-size="27">加　水</text>
+<path d="M113 561h164v54h-164Z" stroke-width="3" fill="none"/>
+<text x="195" y="598" font-size="27">搅　拌</text>
+<path d="M34 702L90 665L300 665L356 702L300 739L90 739Z" stroke-width="3" fill="none"/>
+<text x="195" y="711" font-size="25">是否太干</text>
+<text x="385" y="688" font-size="25">是</text>
+<text x="166" y="774" font-size="25">否</text>
+<path d="M34 858L90 821L300 821L356 858L300 895L90 895Z" stroke-width="3" fill="none"/>
+<text x="195" y="867" font-size="25">是否太湿</text>
+<text x="385" y="844" font-size="25">是</text>
+<text x="166" y="930" font-size="25">否</text>
+<path d="M113 961h164v54h-164Z" stroke-width="3" fill="none"/>
+<text x="195" y="998" font-size="27">终　止</text>
+<path d="M441 831h238v54h-238Z" stroke-width="3" fill="none"/>
+<text x="560" y="868" font-size="27">加少量沙和水泥</text>
+<path d="M478 750h164v54h-164Z" stroke-width="3" fill="none"/>
+<text x="560" y="787" font-size="27">搅　拌</text>
+<path d="M195 74L195 119" stroke-width="2.6" fill="none"/><path d="M195 119l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 176L195 221" stroke-width="2.6" fill="none"/><path d="M195 221l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 278L195 325" stroke-width="2.6" fill="none"/><path d="M195 325l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 402L195 456" stroke-width="2.6" fill="none"/><path d="M195 456l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 513L195 558" stroke-width="2.6" fill="none"/><path d="M195 558l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 615L195 662" stroke-width="2.6" fill="none"/><path d="M195 662l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 739L195 818" stroke-width="2.6" fill="none"/><path d="M195 818l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M195 895L195 958" stroke-width="2.6" fill="none"/><path d="M195 958l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M560 831L560 807" stroke-width="2.6" fill="none"/><path d="M560 807l5 13l-10 -0Z" stroke-width="1" fill="black"/>
+<path d="M356 365H637V200H237" stroke-width="3" fill="none"/>
+<path d="M237 200L199 200" stroke-width="2.6" fill="none"/><path d="M199 200l13 -5l0 10Z" stroke-width="1" fill="black"/>
+<path d="M637 340L637 305" stroke-width="2.6" fill="none"/><path d="M637 305l5 13l-10 -0Z" stroke-width="1" fill="black"/>
+<path d="M356 702H637V440H237" stroke-width="3" fill="none"/>
+<path d="M237 440L199 440" stroke-width="2.6" fill="none"/><path d="M199 440l13 -5l0 10Z" stroke-width="1" fill="black"/>
+<path d="M637 677L637 642" stroke-width="2.6" fill="none"/><path d="M637 642l5 13l-10 -0Z" stroke-width="1" fill="black"/>
+<path d="M356 858L438 858" stroke-width="2.6" fill="none"/><path d="M438 858l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<path d="M478 777L199 777" stroke-width="2.6" fill="none"/><path d="M199 777l13 -5l0 10Z" stroke-width="1" fill="black"/>
+</svg>

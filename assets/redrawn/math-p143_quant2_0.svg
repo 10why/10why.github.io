@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1452" height="900" viewBox="0 0 726 450">
+<title>《九章算术》方程术，筹算数字和阿拉伯数字对照</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M16 16h330v360h-330Z" stroke-width="4" fill="none"/>
+<path d="M126 16L126 376" stroke-width="2" fill="none"/>
+<path d="M236 16L236 376" stroke-width="2" fill="none"/>
+<path d="M16 106L346 106" stroke-width="2" fill="none"/>
+<path d="M16 196L346 196" stroke-width="2" fill="none"/>
+<path d="M16 286L346 286" stroke-width="2" fill="none"/>
+<path d="M380 16h330v360h-330Z" stroke-width="4" fill="none"/>
+<path d="M490 16L490 376" stroke-width="2" fill="none"/>
+<path d="M600 16L600 376" stroke-width="2" fill="none"/>
+<path d="M380 106L710 106" stroke-width="2" fill="none"/>
+<path d="M380 196L710 196" stroke-width="2" fill="none"/>
+<path d="M380 286L710 286" stroke-width="2" fill="none"/>
+<text x="435" y="74" font-size="40">3</text>
+<path d="M62 44L62 78" stroke-width="4" fill="none"/>
+<path d="M71 44L71 78" stroke-width="4" fill="none"/>
+<path d="M80 44L80 78" stroke-width="4" fill="none"/>
+<text x="545" y="74" font-size="40">2</text>
+<path d="M176.5 44L176.5 78" stroke-width="4" fill="none"/>
+<path d="M185.5 44L185.5 78" stroke-width="4" fill="none"/>
+<text x="655" y="74" font-size="40">1</text>
+<path d="M291 44L291 78" stroke-width="4" fill="none"/>
+<text x="435" y="164" font-size="40">2</text>
+<path d="M66.5 134L66.5 168" stroke-width="4" fill="none"/>
+<path d="M75.5 134L75.5 168" stroke-width="4" fill="none"/>
+<text x="545" y="164" font-size="40">3</text>
+<path d="M172 134L172 168" stroke-width="4" fill="none"/>
+<path d="M181 134L181 168" stroke-width="4" fill="none"/>
+<path d="M190 134L190 168" stroke-width="4" fill="none"/>
+<text x="655" y="164" font-size="40">2</text>
+<path d="M286.5 134L286.5 168" stroke-width="4" fill="none"/>
+<path d="M295.5 134L295.5 168" stroke-width="4" fill="none"/>
+<text x="435" y="254" font-size="40">1</text>
+<path d="M71 224L71 258" stroke-width="4" fill="none"/>
+<text x="545" y="254" font-size="40">1</text>
+<path d="M181 224L181 258" stroke-width="4" fill="none"/>
+<text x="655" y="254" font-size="40">3</text>
+<path d="M282 224L282 258" stroke-width="4" fill="none"/>
+<path d="M291 224L291 258" stroke-width="4" fill="none"/>
+<path d="M300 224L300 258" stroke-width="4" fill="none"/>
+<text x="435" y="344" font-size="40">39</text>
+<path d="M32 320L62 320" stroke-width="4" fill="none"/>
+<path d="M32 331L62 331" stroke-width="4" fill="none"/>
+<path d="M32 342L62 342" stroke-width="4" fill="none"/>
+<path d="M78 314L112 314" stroke-width="4" fill="none"/>
+<path d="M81.5 314L81.5 348" stroke-width="4" fill="none"/>
+<path d="M90.5 314L90.5 348" stroke-width="4" fill="none"/>
+<path d="M99.5 314L99.5 348" stroke-width="4" fill="none"/>
+<path d="M108.5 314L108.5 348" stroke-width="4" fill="none"/>
+<text x="545" y="344" font-size="40">34</text>
+<path d="M142 320L172 320" stroke-width="4" fill="none"/>
+<path d="M142 331L172 331" stroke-width="4" fill="none"/>
+<path d="M142 342L172 342" stroke-width="4" fill="none"/>
+<path d="M191.5 314L191.5 348" stroke-width="4" fill="none"/>
+<path d="M200.5 314L200.5 348" stroke-width="4" fill="none"/>
+<path d="M209.5 314L209.5 348" stroke-width="4" fill="none"/>
+<path d="M218.5 314L218.5 348" stroke-width="4" fill="none"/>
+<text x="655" y="344" font-size="40">26</text>
+<path d="M252 325.5L282 325.5" stroke-width="4" fill="none"/>
+<path d="M252 336.5L282 336.5" stroke-width="4" fill="none"/>
+<path d="M298 314L332 314" stroke-width="4" fill="none"/>
+<path d="M315 314L315 348" stroke-width="4" fill="none"/>
+<text x="71" y="424" font-size="26">左行</text>
+<text x="181" y="424" font-size="26">中行</text>
+<text x="291" y="424" font-size="26">右行</text>
+<text x="545" y="424" font-size="24">用阿拉伯数字代替筹算数字</text>
+</svg>

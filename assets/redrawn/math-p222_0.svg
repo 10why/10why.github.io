@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2148" height="1176" viewBox="0 0 1074 588">
+<title>勾股数组 (3, 4, 5)、(5, 12, 13)、(8, 15, 17) 的边长与正方形面积</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<defs><pattern id="slant" patternUnits="userSpaceOnUse" width="10" height="10"><path d="M0 10L10 0" stroke-width="1.7" fill="none"/></pattern></defs>
+<path d="M81 350L137 350L137 406L81 406Z" stroke-width="2.7" fill="url(#slant)"/>
+<circle style="stroke:none" cx="109" cy="378" r="17" fill="white"/>
+<text x="109" y="386.667" font-size="26">4<tspan dy="-11" font-size="18">2</tspan><tspan dy="11">&#8203;</tspan></text>
+<path d="M81 350L81 308L39 308L39 350Z" stroke-width="2.7" fill="url(#slant)"/>
+<circle style="stroke:none" cx="60" cy="329" r="17" fill="white"/>
+<text x="60" y="337.667" font-size="26">3<tspan dy="-11" font-size="18">2</tspan><tspan dy="11">&#8203;</tspan></text>
+<path d="M137 350L81 308L123 252L179 294Z" stroke-width="2.7" fill="url(#slant)"/>
+<circle style="stroke:none" cx="130" cy="301" r="17" fill="white"/>
+<text x="130" y="309.667" font-size="26">5<tspan dy="-11" font-size="18">2</tspan><tspan dy="11">&#8203;</tspan></text>
+<path d="M81 350L137 350L81 308Z" stroke-width="4" fill="none"/>
+<path d="M305 350L473 350L473 518L305 518Z" stroke-width="2.7" fill="url(#slant)"/>
+<path d="M352.0 412.5h74v42h-74Z" stroke-width="0" fill="white"/>
+<text x="389" y="446.333" font-size="37">12<tspan dy="-15" font-size="26">2</tspan><tspan dy="15">&#8203;</tspan></text>
+<path d="M305 350L305 280L235 280L235 350Z" stroke-width="2.7" fill="url(#slant)"/>
+<circle style="stroke:none" cx="270" cy="315" r="17" fill="white"/>
+<text x="270" y="323.667" font-size="26">5<tspan dy="-11" font-size="18">2</tspan><tspan dy="11">&#8203;</tspan></text>
+<path d="M473 350L305 280L375 112L543 182Z" stroke-width="2.7" fill="url(#slant)"/>
+<path d="M387.0 209.5h74v42h-74Z" stroke-width="0" fill="white"/>
+<text x="424" y="243.333" font-size="37">13<tspan dy="-15" font-size="26">2</tspan><tspan dy="15">&#8203;</tspan></text>
+<path d="M305 350L473 350L305 280Z" stroke-width="4" fill="none"/>
+<path d="M714 350L924 350L924 560L714 560Z" stroke-width="2.7" fill="url(#slant)"/>
+<path d="M782.0 433.5h74v42h-74Z" stroke-width="0" fill="white"/>
+<text x="819" y="467.333" font-size="37">15<tspan dy="-15" font-size="26">2</tspan><tspan dy="15">&#8203;</tspan></text>
+<path d="M714 350L714 238L602 238L602 350Z" stroke-width="2.7" fill="url(#slant)"/>
+<path d="M621.0 272.5h74v42h-74Z" stroke-width="0" fill="white"/>
+<text x="658" y="306.333" font-size="37">8<tspan dy="-15" font-size="26">2</tspan><tspan dy="15">&#8203;</tspan></text>
+<path d="M924 350L714 238L826 28L1036 140Z" stroke-width="2.7" fill="url(#slant)"/>
+<path d="M838.0 167.5h74v42h-74Z" stroke-width="0" fill="white"/>
+<text x="875" y="201.333" font-size="37">17<tspan dy="-15" font-size="26">2</tspan><tspan dy="15">&#8203;</tspan></text>
+<path d="M714 350L924 350L714 238Z" stroke-width="4" fill="none"/>
+</svg>

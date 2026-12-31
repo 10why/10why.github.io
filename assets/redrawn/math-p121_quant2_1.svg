@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1396" height="1260" viewBox="0 0 698 630">
+<title>甲、乙、丙、丁的糖数，四轮调整，最后每人 8 块</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<text x="119" y="58" font-size="27">同　学</text>
+<path d="M220 18L220 612" stroke-width="2" fill="none"/>
+<text x="277.5" y="58" font-size="30">甲</text>
+<path d="M335 18L335 612" stroke-width="2" fill="none"/>
+<text x="392.5" y="58" font-size="30">乙</text>
+<path d="M450 18L450 612" stroke-width="2" fill="none"/>
+<text x="507.5" y="58" font-size="30">丙</text>
+<path d="M565 18L565 612" stroke-width="2" fill="none"/>
+<text x="622.5" y="58" font-size="30">丁</text>
+<path d="M18 18H680V612H18Z" stroke-width="4" fill="none"/>
+<path d="M18 84L680 84" stroke-width="2" fill="none"/>
+<text x="119" y="139" font-size="26">最初的糖数</text>
+<path d="M18 164L680 164" stroke-width="2" fill="none"/>
+<text x="104" y="230" font-size="26">第一次调整</text>
+<path d="M206 180c-14 0 1 40 -16 40c17 0 2 40 16 40" stroke-width="2.5" fill="none"/>
+<path d="M18 276L680 276" stroke-width="2" fill="none"/>
+<text x="104" y="342" font-size="26">第二次调整</text>
+<path d="M206 292c-14 0 1 40 -16 40c17 0 2 40 16 40" stroke-width="2.5" fill="none"/>
+<path d="M18 388L680 388" stroke-width="2" fill="none"/>
+<text x="104" y="454" font-size="26">第三次调整</text>
+<path d="M206 404c-14 0 1 40 -16 40c17 0 2 40 16 40" stroke-width="2.5" fill="none"/>
+<path d="M18 500L680 500" stroke-width="2" fill="none"/>
+<text x="104" y="566" font-size="26">第四次调整</text>
+<path d="M206 516c-14 0 1 40 -16 40c17 0 2 40 16 40" stroke-width="2.5" fill="none"/>
+<text x="277.5" y="136" font-size="32">2</text>
+<text x="392.5" y="136" font-size="32">4</text>
+<text x="507.5" y="136" font-size="32">6</text>
+<text x="622.5" y="136" font-size="32">8</text>
+<text x="277.5" y="202" font-size="32">5</text>
+<text x="392.5" y="202" font-size="32">3</text>
+<text x="507.5" y="202" font-size="32">5</text>
+<text x="622.5" y="202" font-size="32">7</text>
+<text x="277.5" y="258" font-size="32">6</text>
+<text x="392.5" y="258" font-size="32">4</text>
+<text x="507.5" y="258" font-size="32">6</text>
+<text x="622.5" y="258" font-size="32">8</text>
+<text x="277.5" y="314" font-size="32">7</text>
+<text x="392.5" y="314" font-size="32">5</text>
+<text x="507.5" y="314" font-size="32">5</text>
+<text x="622.5" y="314" font-size="32">7</text>
+<text x="277.5" y="370" font-size="32">8</text>
+<text x="392.5" y="370" font-size="32">6</text>
+<text x="507.5" y="370" font-size="32">6</text>
+<text x="622.5" y="370" font-size="32">8</text>
+<text x="277.5" y="426" font-size="32">8</text>
+<text x="392.5" y="426" font-size="32">7</text>
+<text x="507.5" y="426" font-size="32">6</text>
+<text x="622.5" y="426" font-size="32">7</text>
+<text x="277.5" y="482" font-size="32">8</text>
+<text x="392.5" y="482" font-size="32">8</text>
+<text x="507.5" y="482" font-size="32">6</text>
+<text x="622.5" y="482" font-size="32">8</text>
+<text x="277.5" y="538" font-size="32">8</text>
+<text x="392.5" y="538" font-size="32">8</text>
+<text x="507.5" y="538" font-size="32">7</text>
+<text x="622.5" y="538" font-size="32">7</text>
+<text x="277.5" y="594" font-size="32">8</text>
+<text x="392.5" y="594" font-size="32">8</text>
+<text x="507.5" y="594" font-size="32">8</text>
+<text x="622.5" y="594" font-size="32">8</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1378" height="864" viewBox="0 0 689 432">
+<title>单峰曲线，x* 处质量最好，试验点 x₁ 的结果低于 x₂</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M47 365L650 365" stroke-width="2.6" fill="none"/><path d="M650 365l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<path d="M78 391L78 24" stroke-width="2.6" fill="none"/><path d="M78 24l5 13l-10 -0Z" stroke-width="1" fill="black"/>
+<text x="52" y="390" font-size="31" font-style="italic">O</text>
+<text x="653" y="403" font-size="35" font-style="italic">x</text>
+<text x="46" y="42" font-size="35" font-style="italic">y</text>
+<path d="M226 365L226 202" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="226" cy="202" r="3" fill="black"/>
+<text x="226" y="404" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M78 202L226 202" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<text x="47" y="211" font-size="31" font-style="italic">y<tspan dy="7" font-size="22">1</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M372 365L372 91" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="372" cy="91" r="3" fill="black"/>
+<text x="372" y="404" font-size="31" font-style="italic">x*</text>
+<path d="M78 91L372 91" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<text x="47" y="100" font-size="31" font-style="italic">y*</text>
+<path d="M462 365L462 130" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="462" cy="130" r="3" fill="black"/>
+<text x="462" y="404" font-size="31" font-style="italic">x<tspan dy="7" font-size="22">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M78 130L462 130" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<text x="47" y="139" font-size="31" font-style="italic">y<tspan dy="7" font-size="22">2</tspan><tspan dy="-7">&#8203;</tspan></text>
+<path d="M582 365L582 209" stroke-width="2.3" stroke-dasharray="7 7" fill="none"/>
+<circle cx="582" cy="209" r="3" fill="black"/>
+<text x="582" y="404" font-size="31" font-style="italic">1</text>
+<path d="M78 264C144 258 189 243 226 202S323 91 372 91S437 111 462 130S534 203 582 209" stroke-width="4" fill="none"/>
+</svg>

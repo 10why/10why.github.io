@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="1670" viewBox="0 0 358 835">
+<title>表一，操作码与运算性质</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M18 18h322v748h-322Z" stroke-width="4" fill="none"/>
+<path d="M165 18L165 766" stroke-width="2" fill="none"/>
+<path d="M18 86L340 86" stroke-width="2" fill="none"/>
+<path d="M18 154L340 154" stroke-width="2" fill="none"/>
+<path d="M18 222L340 222" stroke-width="2" fill="none"/>
+<path d="M18 290L340 290" stroke-width="2" fill="none"/>
+<path d="M18 358L340 358" stroke-width="2" fill="none"/>
+<path d="M18 426L340 426" stroke-width="2" fill="none"/>
+<path d="M18 494L340 494" stroke-width="2" fill="none"/>
+<path d="M18 562L340 562" stroke-width="2" fill="none"/>
+<path d="M18 630L340 630" stroke-width="2" fill="none"/>
+<path d="M18 698L340 698" stroke-width="2" fill="none"/>
+<text x="91.5" y="63" font-size="29">操作码</text>
+<text x="252.5" y="63" font-size="29">运算性质</text>
+<text x="91.5" y="131" font-size="32">13</text>
+<text x="252.5" y="131" font-size="32">取　数</text>
+<text x="91.5" y="199" font-size="32">11</text>
+<text x="252.5" y="199" font-size="32">加　法</text>
+<text x="91.5" y="267" font-size="32">10</text>
+<text x="252.5" y="267" font-size="32">存　数</text>
+<text x="91.5" y="335" font-size="32">14</text>
+<text x="252.5" y="335" font-size="32">除　法</text>
+<text x="91.5" y="403" font-size="32">05</text>
+<text x="252.5" y="403" font-size="32">印　刷</text>
+<text x="91.5" y="471" font-size="32">01</text>
+<text x="252.5" y="471" font-size="32">停　机</text>
+<text x="91.5" y="539" font-size="32">12</text>
+<text x="252.5" y="539" font-size="32">减　法</text>
+<circle cx="91.5" cy="585" r="1.4" fill="black"/>
+<circle cx="91.5" cy="596" r="1.4" fill="black"/>
+<circle cx="91.5" cy="607" r="1.4" fill="black"/>
+<circle cx="252.5" cy="585" r="1.4" fill="black"/>
+<circle cx="252.5" cy="596" r="1.4" fill="black"/>
+<circle cx="252.5" cy="607" r="1.4" fill="black"/>
+<circle cx="91.5" cy="653" r="1.4" fill="black"/>
+<circle cx="91.5" cy="664" r="1.4" fill="black"/>
+<circle cx="91.5" cy="675" r="1.4" fill="black"/>
+<circle cx="252.5" cy="653" r="1.4" fill="black"/>
+<circle cx="252.5" cy="664" r="1.4" fill="black"/>
+<circle cx="252.5" cy="675" r="1.4" fill="black"/>
+<circle cx="91.5" cy="721" r="1.4" fill="black"/>
+<circle cx="91.5" cy="732" r="1.4" fill="black"/>
+<circle cx="91.5" cy="743" r="1.4" fill="black"/>
+<circle cx="252.5" cy="721" r="1.4" fill="black"/>
+<circle cx="252.5" cy="732" r="1.4" fill="black"/>
+<circle cx="252.5" cy="743" r="1.4" fill="black"/>
+<text x="179" y="811" font-size="27">（表一）</text>
+</svg>

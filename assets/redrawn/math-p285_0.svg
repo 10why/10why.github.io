@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1422" height="1520" viewBox="0 0 711 760">
+<title>棋盘上的平移和对称，S U₁(A) 位于 (6,7)，U₁ S(A) 位于 (6,9)</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M66 698L66 28" stroke-width="3" fill="none"/>
+<path d="M66 698L688 698" stroke-width="3" fill="none"/>
+<text x="38" y="36" font-size="30" font-style="italic">U</text>
+<text x="688" y="737" font-size="30" font-style="italic">T</text>
+<text x="37" y="737" font-size="30" font-style="italic">O</text>
+<path d="M66 628L626 628" stroke-width="2" fill="none"/>
+<text x="36" y="638" font-size="29">1</text>
+<path d="M66 558L626 558" stroke-width="2" fill="none"/>
+<text x="36" y="568" font-size="29">2</text>
+<path d="M66 488L626 488" stroke-width="2" fill="none"/>
+<text x="36" y="498" font-size="29">3</text>
+<path d="M66 418L626 418" stroke-width="2" fill="none"/>
+<text x="36" y="428" font-size="29">4</text>
+<path d="M66 348L626 348" stroke-width="2" fill="none"/>
+<text x="36" y="358" font-size="29">5</text>
+<path d="M66 278L626 278" stroke-width="2" fill="none"/>
+<text x="36" y="288" font-size="29">6</text>
+<path d="M66 208L626 208" stroke-width="2" fill="none"/>
+<text x="36" y="218" font-size="29">7</text>
+<path d="M66 138L626 138" stroke-width="2" fill="none"/>
+<text x="36" y="148" font-size="29">8</text>
+<path d="M66 68L626 68" stroke-width="2" fill="none"/>
+<text x="36" y="78" font-size="29">9</text>
+<path d="M136 698L136 418" stroke-width="2" fill="none"/>
+<path d="M136 348L136 68" stroke-width="2" fill="none"/>
+<text x="136" y="737" font-size="29">1</text>
+<path d="M206 698L206 418" stroke-width="2" fill="none"/>
+<path d="M206 348L206 68" stroke-width="2" fill="none"/>
+<text x="206" y="737" font-size="29">2</text>
+<path d="M276 698L276 418" stroke-width="2" fill="none"/>
+<path d="M276 348L276 68" stroke-width="2" fill="none"/>
+<text x="276" y="737" font-size="29">3</text>
+<path d="M346 698L346 418" stroke-width="2" fill="none"/>
+<path d="M346 348L346 68" stroke-width="2" fill="none"/>
+<text x="346" y="737" font-size="29">4</text>
+<path d="M416 698L416 418" stroke-width="2" fill="none"/>
+<path d="M416 348L416 68" stroke-width="2" fill="none"/>
+<text x="416" y="737" font-size="29">5</text>
+<path d="M486 698L486 418" stroke-width="2" fill="none"/>
+<path d="M486 348L486 68" stroke-width="2" fill="none"/>
+<text x="486" y="737" font-size="29">6</text>
+<path d="M556 698L556 418" stroke-width="2" fill="none"/>
+<path d="M556 348L556 68" stroke-width="2" fill="none"/>
+<text x="556" y="737" font-size="29">7</text>
+<path d="M626 698L626 68" stroke-width="2.2" fill="none"/>
+<text x="626" y="737" font-size="29">8</text>
+<path d="M276 698L416 558" stroke-width="2" fill="none"/>
+<path d="M276 558L416 698" stroke-width="2" fill="none"/>
+<path d="M276 208L416 68" stroke-width="2" fill="none"/>
+<path d="M276 68L416 208" stroke-width="2" fill="none"/>
+<path d="M22 383L662 383" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<text x="679" y="391" font-size="26" font-style="italic">l</text>
+<circle cx="136" cy="558" r="13" fill="white"/>
+<text x="164" y="546" font-size="25" font-style="italic">P</text>
+<path d="M127 567L145 549" stroke-width="2.4" fill="none"/>
+<path d="M127 549L145 567" stroke-width="2.4" fill="none"/>
+<circle cx="136" cy="208" r="13" fill="white"/>
+<text x="164" y="196" font-size="25" font-style="italic">P′</text>
+<path d="M127 217L145 199" stroke-width="2.4" fill="none"/>
+<path d="M127 199L145 217" stroke-width="2.4" fill="none"/>
+<circle cx="206" cy="628" r="13" fill="black"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="264.5" y="613" font-size="24" font-style="italic">T₋<tspan dy="5" font-size="17">4</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<circle cx="206" cy="418" r="13" fill="black"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="264.5" y="403" font-size="24" font-style="italic">U<tspan dy="5" font-size="17">3</tspan><tspan dy="-5">&#8203;</tspan>T₋<tspan dy="5" font-size="17">4</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<circle cx="486" cy="628" r="13" fill="black"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="511" y="613" font-size="24" font-style="italic">A</text>
+<path d="M476 568L496 548" stroke-width="3.5" fill="none"/>
+<path d="M476 548L496 568" stroke-width="3.5" fill="none"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="543" font-size="24" font-style="italic">U<tspan dy="5" font-size="17">1</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<path d="M476 498L496 478" stroke-width="3.5" fill="none"/>
+<path d="M476 478L496 498" stroke-width="3.5" fill="none"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="473" font-size="24" font-style="italic">U<tspan dy="5" font-size="17">2</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<path d="M476 428L496 408" stroke-width="3.5" fill="none"/>
+<path d="M476 408L496 428" stroke-width="3.5" fill="none"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="403" font-size="24" font-style="italic">U<tspan dy="5" font-size="17">3</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<circle cx="486" cy="208" r="13" fill="white"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="193" font-size="24" font-style="italic">S U<tspan dy="5" font-size="17">1</tspan><tspan dy="-5">&#8203;</tspan>(A)</text>
+<circle cx="486" cy="138" r="13" fill="black"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="123" font-size="24" font-style="italic">A′ = S(A)</text>
+<circle cx="486" cy="68" r="13" fill="white"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:6" x="554.5" y="53" font-size="24" font-style="italic">U<tspan dy="5" font-size="17">1</tspan><tspan dy="-5">&#8203;</tspan>S(A)</text>
+</svg>

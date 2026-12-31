@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1376" height="1148" viewBox="0 0 688 574">
+<title>按斜线给正有理数排队，依次经过 1、2、1/2、1/3、2/2、3 等</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M101 59L131 59" stroke-width="2.6" fill="none"/><path d="M131 59l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<path d="M143.302 88.6985L88.6985 143.302" stroke-width="2.6" fill="none"/><path d="M88.6985 143.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<path d="M59 215L59 245" stroke-width="2.6" fill="none"/><path d="M59 245l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M88.6985 257.302L143.302 202.698" stroke-width="2.6" fill="none"/><path d="M143.302 202.698l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M202.698 143.302L257.302 88.6985" stroke-width="2.6" fill="none"/><path d="M257.302 88.6985l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M329 59L359 59" stroke-width="2.6" fill="none"/><path d="M359 59l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<path d="M371.302 88.6985L316.698 143.302" stroke-width="2.6" fill="none"/><path d="M316.698 143.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<path d="M257.302 202.698L202.698 257.302" stroke-width="2.6" fill="none"/><path d="M202.698 257.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<path d="M143.302 316.698L88.6985 371.302" stroke-width="2.6" fill="none"/><path d="M88.6985 371.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<path d="M59 443L59 473" stroke-width="2.6" fill="none"/><path d="M59 473l-5 -13l10 -0Z" stroke-width="1" fill="black"/>
+<path d="M88.6985 485.302L143.302 430.698" stroke-width="2.6" fill="none"/><path d="M143.302 430.698l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M202.698 371.302L257.302 316.698" stroke-width="2.6" fill="none"/><path d="M257.302 316.698l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M316.698 257.302L371.302 202.698" stroke-width="2.6" fill="none"/><path d="M371.302 202.698l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M430.698 143.302L485.302 88.6985" stroke-width="2.6" fill="none"/><path d="M485.302 88.6985l-5.65685 12.7279l-7.07107 -7.07107Z" stroke-width="1" fill="black"/>
+<path d="M557 59L587 59" stroke-width="2.6" fill="none"/><path d="M587 59l-13 5l0 -10Z" stroke-width="1" fill="black"/>
+<path d="M599.302 88.6985L544.698 143.302" stroke-width="2.6" fill="none"/><path d="M544.698 143.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<path d="M485.302 202.698L430.698 257.302" stroke-width="2.6" fill="none"/><path d="M430.698 257.302l5.65685 -12.7279l7.07107 7.07107Z" stroke-width="1" fill="black"/>
+<circle cx="59" cy="59" r="39" fill="white"/>
+<text x="59" y="70" font-size="33">1</text>
+<circle cx="173" cy="59" r="39" fill="white"/>
+<text x="173" y="70" font-size="33">2</text>
+<circle cx="59" cy="173" r="39" fill="white"/>
+<text x="59" y="167" font-size="27">1</text><path d="M43.5 173L74.5 173" stroke-width="2" fill="none"/><text x="59" y="199" font-size="27">2</text>
+<circle cx="59" cy="287" r="39" fill="white"/>
+<text x="59" y="281" font-size="27">1</text><path d="M43.5 287L74.5 287" stroke-width="2" fill="none"/><text x="59" y="313" font-size="27">3</text>
+<circle cx="173" cy="173" r="39" fill="white"/>
+<text x="173" y="167" font-size="27">2</text><path d="M157.5 173L188.5 173" stroke-width="2" fill="none"/><text x="173" y="199" font-size="27">2</text>
+<circle cx="287" cy="59" r="39" fill="white"/>
+<text x="287" y="70" font-size="33">3</text>
+<circle cx="401" cy="59" r="39" fill="white"/>
+<text x="401" y="70" font-size="33">4</text>
+<circle cx="287" cy="173" r="39" fill="white"/>
+<text x="287" y="167" font-size="27">3</text><path d="M271.5 173L302.5 173" stroke-width="2" fill="none"/><text x="287" y="199" font-size="27">2</text>
+<circle cx="173" cy="287" r="39" fill="white"/>
+<text x="173" y="281" font-size="27">2</text><path d="M157.5 287L188.5 287" stroke-width="2" fill="none"/><text x="173" y="313" font-size="27">3</text>
+<circle cx="59" cy="401" r="39" fill="white"/>
+<text x="59" y="395" font-size="27">1</text><path d="M43.5 401L74.5 401" stroke-width="2" fill="none"/><text x="59" y="427" font-size="27">4</text>
+<circle cx="59" cy="515" r="39" fill="white"/>
+<text x="59" y="509" font-size="27">1</text><path d="M43.5 515L74.5 515" stroke-width="2" fill="none"/><text x="59" y="541" font-size="27">5</text>
+<circle cx="173" cy="401" r="39" fill="white"/>
+<text x="173" y="395" font-size="27">2</text><path d="M157.5 401L188.5 401" stroke-width="2" fill="none"/><text x="173" y="427" font-size="27">4</text>
+<circle cx="287" cy="287" r="39" fill="white"/>
+<text x="287" y="281" font-size="27">3</text><path d="M271.5 287L302.5 287" stroke-width="2" fill="none"/><text x="287" y="313" font-size="27">3</text>
+<circle cx="401" cy="173" r="39" fill="white"/>
+<text x="401" y="167" font-size="27">4</text><path d="M385.5 173L416.5 173" stroke-width="2" fill="none"/><text x="401" y="199" font-size="27">2</text>
+<circle cx="515" cy="59" r="39" fill="white"/>
+<text x="515" y="70" font-size="33">5</text>
+<circle cx="629" cy="59" r="39" fill="white"/>
+<text x="629" y="70" font-size="33">6</text>
+<circle cx="515" cy="173" r="39" fill="white"/>
+<text x="515" y="167" font-size="27">5</text><path d="M499.5 173L530.5 173" stroke-width="2" fill="none"/><text x="515" y="199" font-size="27">2</text>
+<circle cx="401" cy="287" r="39" fill="white"/>
+<text x="401" y="281" font-size="27">4</text><path d="M385.5 287L416.5 287" stroke-width="2" fill="none"/><text x="401" y="313" font-size="27">3</text>
+</svg>

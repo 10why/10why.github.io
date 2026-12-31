@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="888" viewBox="0 0 510 444">
+<title>五国第一颗人造卫星重量表</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>path,circle{stroke:#151515;stroke-linecap:round;stroke-linejoin:round}circle{stroke-width:3}text{fill:#111;text-anchor:middle;font-family:"Times New Roman","Songti SC","Noto Serif CJK SC",serif}</style>
+<path d="M18 18h474v408h-474Z" stroke-width="4" fill="none"/>
+<path d="M199 18L199 426" stroke-width="2" fill="none"/>
+<path d="M18 86L492 86" stroke-width="2" fill="none"/>
+<path d="M18 154L492 154" stroke-width="2" fill="none"/>
+<path d="M18 222L492 222" stroke-width="2" fill="none"/>
+<path d="M18 290L492 290" stroke-width="2" fill="none"/>
+<path d="M18 358L492 358" stroke-width="2" fill="none"/>
+<text x="108.5" y="63" font-size="29">国　别</text>
+<text x="345.5" y="63" font-size="29">重　量（公斤）</text>
+<text x="108.5" y="131" font-size="32">中　国</text>
+<text x="345.5" y="131" font-size="32">173.00</text>
+<text x="108.5" y="199" font-size="32">苏　联</text>
+<text x="345.5" y="199" font-size="32">83.60</text>
+<text x="108.5" y="267" font-size="32">法　国</text>
+<text x="345.5" y="267" font-size="32">38.00</text>
+<text x="108.5" y="335" font-size="32">日　本</text>
+<text x="345.5" y="335" font-size="32">9.40</text>
+<text x="108.5" y="403" font-size="32">美　国</text>
+<text x="345.5" y="403" font-size="32">8.22</text>
+</svg>
