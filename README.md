@@ -20,4 +20,4 @@
 
 感谢 [option-K](https://github.com/option-K/shiwan-ge-weishenme-1980-modern) 和 [mazingyu](https://github.com/mazingyu/shiwan-ge-weishenme-1980s) 提供的基础成果。
 
-原书文字与插图的版权属于原作者及出版社。项目软件代码的许可见 [LICENSE](LICENSE)。
+原书版权归少年儿童出版社所有。
